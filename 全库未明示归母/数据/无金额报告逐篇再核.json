@@ -1,0 +1,1031 @@
+{
+  "reviewed_report_ids": [
+    "8",
+    "44",
+    "218",
+    "241",
+    "343",
+    "377",
+    "426",
+    "517",
+    "1049",
+    "1192",
+    "1241",
+    "1319",
+    "1320",
+    "1323",
+    "1324",
+    "1406",
+    "1559",
+    "1579",
+    "1690",
+    "1691",
+    "1696",
+    "1830",
+    "1880",
+    "1884",
+    "2046",
+    "2180",
+    "2299",
+    "1718560",
+    "3341802",
+    "3356253",
+    "4577272",
+    "4578500",
+    "4586224",
+    "4597924",
+    "6040041",
+    "7905760",
+    "11015004",
+    "16272683",
+    "16272978",
+    "16273023",
+    "16273140",
+    "16273142",
+    "16273275",
+    "16273695",
+    "16273697",
+    "16273796",
+    "16273797",
+    "16273800",
+    "16273815",
+    "16475485",
+    "17698112",
+    "18862127",
+    "18862130",
+    "18862132",
+    "18862134",
+    "18862139",
+    "18862142",
+    "19807651",
+    "19918464",
+    "19918605",
+    "19918839",
+    "19919287",
+    "19919347",
+    "19920185",
+    "19920556",
+    "19923505",
+    "19923701",
+    "19924038"
+  ],
+  "reviewed_reports": 68,
+  "correction_count": 1,
+  "remaining_no_target_profit_amount_reports": 67,
+  "corrections": [
+    {
+      "report_id": "4578500",
+      "company": "东方雨虹",
+      "broker_recorded": "高盛",
+      "report_date": "2026-08-20",
+      "profit_amount_present": true,
+      "unknown": true,
+      "unresolved_any_relevant_profit": true,
+      "shareholder_layer_unresolved": true,
+      "original_profit_meaning_unresolved": true,
+      "metric_family_known": false,
+      "conclusion": "第1页明确给出2026年二季度净利润2.12亿元、核心利润3.37亿元人民币。净利润并非只有增长比例；两项属于不同口径，原文未说明是否扣除少数股东损益，核心利润调整桥也未列出。",
+      "unknown_reason": "第1页二季度净利润2.12亿元及核心利润3.37亿元未说明股东归属；没有本篇税后总额到少数损益再到该两项的完整分配链。",
+      "unresolved_periods": [
+        "2026年二季度"
+      ],
+      "type": [
+        "净利润（股东层级未标）",
+        "核心利润（调整及股东层级未标）"
+      ],
+      "profit_pattern": "净利润（股东层级未标）；核心利润（调整及股东层级未标）",
+      "evidence": [
+        {
+          "physical_page": 1,
+          "original_text": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+          "context": "研究报告目标公司东方雨虹本期业绩，非同业；金额跨物理文本换行，原文同比括号不改变前面的金额性质。"
+        }
+      ],
+      "rows": [
+        {
+          "original_label": "净利润",
+          "printed_amount": "2.12",
+          "period": "2026年二季度",
+          "physical_page": 1,
+          "table_role": "正文业绩说明",
+          "unit": "亿元",
+          "currency": "人民币",
+          "type": "净利润（股东层级未标）",
+          "metric_family_known": false,
+          "shareholder_layer_unresolved": true,
+          "unknown": true,
+          "evidence": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+          "original_profit_meaning_unresolved": true
+        },
+        {
+          "original_label": "核心利润",
+          "printed_amount": "3.37",
+          "period": "2026年二季度",
+          "physical_page": 1,
+          "table_role": "正文业绩说明",
+          "unit": "亿元",
+          "currency": "人民币",
+          "type": "核心利润（调整及股东层级未标）",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": true,
+          "unknown": true,
+          "evidence": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+          "original_profit_meaning_unresolved": false
+        }
+      ],
+      "allocation_chains": [],
+      "anomaly": [
+        "旧无金额判断遗漏跨行“净利润/核心利润 为人民币2.12亿/3.37亿元”；已用原件目视纠正。"
+      ],
+      "pdf_sha256": "493b12f66b4134ab27afd52459133c92c41546eaf1fbcd87457570e61f839610",
+      "review_image": "nonbare_original_checks/4578500_final_p1.png"
+    }
+  ],
+  "half1": {
+    "review_scope": "profit_amount_present=false前34篇；native全页、金额上下文及净利/EPS/比例区分；4578500首页已渲染目视确认",
+    "reviewed_report_ids": [
+      "8",
+      "44",
+      "218",
+      "241",
+      "343",
+      "377",
+      "426",
+      "517",
+      "1049",
+      "1192",
+      "1241",
+      "1319",
+      "1320",
+      "1323",
+      "1324",
+      "1406",
+      "1559",
+      "1579",
+      "1690",
+      "1691",
+      "1696",
+      "1830",
+      "1880",
+      "1884",
+      "2046",
+      "2180",
+      "2299",
+      "1718560",
+      "3341802",
+      "3356253",
+      "4577272",
+      "4578500",
+      "4586224",
+      "4597924"
+    ],
+    "corrections": [
+      {
+        "report_id": "4578500",
+        "company": "东方雨虹",
+        "broker_recorded": "高盛",
+        "report_date": "2026-08-20",
+        "profit_amount_present": true,
+        "unknown": true,
+        "unresolved_any_relevant_profit": true,
+        "shareholder_layer_unresolved": true,
+        "original_profit_meaning_unresolved": true,
+        "metric_family_known": false,
+        "conclusion": "第1页明确给出2026年二季度净利润2.12亿元、核心利润3.37亿元人民币。净利润并非只有增长比例；两项属于不同口径，原文未说明是否扣除少数股东损益，核心利润调整桥也未列出。",
+        "unknown_reason": "第1页二季度净利润2.12亿元及核心利润3.37亿元未说明股东归属；没有本篇税后总额到少数损益再到该两项的完整分配链。",
+        "unresolved_periods": [
+          "2026年二季度"
+        ],
+        "type": [
+          "净利润（股东层级未标）",
+          "核心利润（调整及股东层级未标）"
+        ],
+        "profit_pattern": "净利润（股东层级未标）；核心利润（调整及股东层级未标）",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+            "context": "研究报告目标公司东方雨虹本期业绩，非同业；金额跨物理文本换行，原文同比括号不改变前面的金额性质。"
+          }
+        ],
+        "rows": [
+          {
+            "original_label": "净利润",
+            "printed_amount": "2.12",
+            "period": "2026年二季度",
+            "physical_page": 1,
+            "table_role": "正文业绩说明",
+            "unit": "亿元",
+            "currency": "人民币",
+            "type": "净利润（股东层级未标）",
+            "metric_family_known": false,
+            "shareholder_layer_unresolved": true,
+            "unknown": true,
+            "evidence": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+            "original_profit_meaning_unresolved": true
+          },
+          {
+            "original_label": "核心利润",
+            "printed_amount": "3.37",
+            "period": "2026年二季度",
+            "physical_page": 1,
+            "table_role": "正文业绩说明",
+            "unit": "亿元",
+            "currency": "人民币",
+            "type": "核心利润（调整及股东层级未标）",
+            "metric_family_known": true,
+            "shareholder_layer_unresolved": true,
+            "unknown": true,
+            "evidence": "东方雨虹于8月19日盘后公布2026年二季度业绩。总体而言，二季度净利润/核心利润为人民币2.12亿/3.37亿元（同比-43%/同比+1%），低于高盛预测，主要受到高额减值损失的拖累。",
+            "original_profit_meaning_unresolved": false
+          }
+        ],
+        "allocation_chains": [],
+        "anomaly": [
+          "旧无金额判断遗漏跨行“净利润/核心利润 为人民币2.12亿/3.37亿元”；已用原件目视纠正。"
+        ],
+        "pdf_sha256": "493b12f66b4134ab27afd52459133c92c41546eaf1fbcd87457570e61f839610",
+        "review_image": "nonbare_original_checks/4578500_final_p1.png"
+      }
+    ],
+    "unchanged_report_ids": [
+      "8",
+      "44",
+      "218",
+      "241",
+      "343",
+      "377",
+      "426",
+      "517",
+      "1049",
+      "1192",
+      "1241",
+      "1319",
+      "1320",
+      "1323",
+      "1324",
+      "1406",
+      "1559",
+      "1579",
+      "1690",
+      "1691",
+      "1696",
+      "1830",
+      "1880",
+      "1884",
+      "2046",
+      "2180",
+      "2299",
+      "1718560",
+      "3341802",
+      "3356253",
+      "4577272",
+      "4586224",
+      "4597924"
+    ]
+  },
+  "half2": {
+    "reviewed_reports": 34,
+    "extra_target_profit_amount_found": 0,
+    "review_rule": "目标公司自身净利润/净亏损金额；EPS、百分比、EBITDA/营业利润和分部盈利分别保留其原含义。图无点值不读纵轴刻度充原数。",
+    "reports": [
+      {
+        "report_id": "6040041",
+        "company": "本钢板材",
+        "broker_recorded": "中国资本市场研究院",
+        "all_pages_text_reviewed": 5,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "正文讨论营收、经营现金流、产品生产；未定位目标公司净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " 半年报研究 公司研究 2026 年9 月8 日 本钢板材:营收环比修复，半年度经营质量稳步提 升，高端化产品增长筑牢发展底座 市场数据  经营现金流大幅改善，生产制造多维突破。公司发布2026 年半 市场数据日期 2026-09-08 年报，上半年实现营业收入223.36 亿元，同比下降9.56%，其中 收盘价（元） 2.43 第二季度营收环比实现显著增长，单季度实现营业收入119.57 亿 总股本（亿股） 41.08 元，环比增长15.22%，呈现逐季修复态势。现金流方面，公司上 流通A 股本（亿股） 37.08 半年经营性现金流为7.07 亿元，同比增长90.13%，主要系采购 流通B 股本（亿股） 4 端现金支出有效压降所致。在钢铁行业供需矛盾突出、市场持续 总市值（亿元） 93."
+          }
+        ],
+        "visual_checked_pages": [
+          4
+        ],
+        "pdf_sha256": "f858e14b2a0aaa655b6415c8207c85d4d6039567258467d6f8a40787482a176c"
+      },
+      {
+        "report_id": "7905760",
+        "company": "传音控股",
+        "broker_recorded": "摩根大通",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "本篇仅宣布暂停评级、目标价及预测，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "036.SS, 688036 CH 股价（2026 年9 月16 日）： 52.41 元 暂停发布评级、目标价和预期 出于管理政策原因，摩根大通已经移除对该股的评级、目标价和 证券研究报告 预测。此前发布的评级、目标价和预测不应再被用作投资依据。 科技 “未评级”标注并非建议或评级。 证券分析师: 刘叶 AC (86-21) 6106-6200 ye.liu@jpmorgan.com 登记编号: S1730521090001 证券分析师: 冯令天 "
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "b8198023e2d03c46efb774e5694d695138d9eb18bce9de2b49f1ccc09250fd7e"
+      },
+      {
+        "report_id": "11015004",
+        "company": "宁德时代",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 11,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "正文为储能系统与技术活动；财务摘要给每股盈利，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 6,
+            "original_text": "-A, we value power batteries at 11x 2026-27E EBITDA and BESS using a discounted 2030E EV/EBITDA approach with an 18x exit multiple. For CATL-H, we use a global framework, valuing power batteries at 20x EV/EBITDA and BESS at a "
+          },
+          {
+            "physical_page": 6,
+            "original_text": " EBITDA and BESS using a discounted 2030E EV/EBITDA approach with an 18x exit multiple. For CATL-H, we use a global framework, valuing power batteries at 20x EV/EBITDA and BESS at a 25x 2030E exit multiple, reﬂecting CATL’s su"
+          },
+          {
+            "physical_page": 6,
+            "original_text": "framework, valuing power batteries at 20x EV/EBITDA and BESS at a 25x 2030E exit multiple, reﬂecting CATL’s superior ROIC, global leadership, and scarcity value. This yields 12-month TPs of HK$947/Rmb565 and implies a 54% H-sh"
+          },
+          {
+            "physical_page": 7,
+            "original_text": "12,248.9 787,315.3 企业价值: Rmb1.2tr / $177.9bn EBITDA (Rmb mn) 100,832.9 136,728.3 169,419.5 196,913.8 3个⽉⽇均成交量: 每股盈利 (Rmb) 16.04 20.19 24.77 28.88 Rmb12.0bn / $1.8bn 市盈率 (X) 18.5 15.1 12.3 10.5 中国 市净率 (X) 4.0 3.5 3.1 2.7 China "
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "708daa722718915318ae82d45f781fab0cdc0a7837e84a57955b4af82fb03f3e"
+      },
+      {
+        "report_id": "16272683",
+        "company": "比亚迪",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 9,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "第4页图片财务摘要已目视核对，仅收入/EBITDA/EPS等，没有Net income金额。",
+        "evidence": [
+          {
+            "physical_page": 6,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [
+          4
+        ],
+        "pdf_sha256": "72d5097ad8e2247d3ab42f16982e0c3ab9d1a7d34a6f62bbdd3c9182b90cb551"
+      },
+      {
+        "report_id": "16272978",
+        "company": "绿联科技",
+        "broker_recorded": "国海证券",
+        "all_pages_text_reviewed": 19,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "绿联充电业务专题；第1页封面、第15页风险标题已目视确认，业务与渠道金额不是净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " 证券研究报告 消费电子 2026年05月31日 绿联科技(301606.SZ)专题报告系列一：如何看待充电业务 1921830 的内生增长动能 芦冠宇(证券分析师) S0350521110002 lugy@ghzq.com.cn"
+          }
+        ],
+        "visual_checked_pages": [
+          1,
+          15
+        ],
+        "pdf_sha256": "cb9c20df54bbccb4f2fb29020d60c8edc1dbc1e2822628e97761d34694bdcb82"
+      },
+      {
+        "report_id": "16273023",
+        "company": "中信证券",
+        "broker_recorded": "国信证券",
+        "all_pages_text_reviewed": 4,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "H股定增募集资金160亿元是资本融资额，不是净利润。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " 证券研究报告| 2026年05月29日 优于大市中信证券（600030.SH）——H 股定增快评 资本助力，全球化布局领先 公司研究·公司快评 非银金融·证券Ⅱ 投资评级：优于大市（维持） 证券分析师： 孔祥 021-60375452 kongxiang@guosen.com.cn 执证编码：S0980523060004 证券分析师： 王德坤 021-61761035 wangdekun@guosen.com.cn 执证编码：S0980524070008 事项： 公司公告：中信证券拟向特定对象—中信金控发行H 股股票，募资总额为人民币160 亿元，全部由中信金 控以现金方式认购。本次发行价格为23.13 港元/股，较5 月28 日收盘价折价率为8.0%。此次资金将主要 用于夯实公司资"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "e4948d370b0a9aefa798b2720e45540a611ab86ad339294ec255a3f8143c8886"
+      },
+      {
+        "report_id": "16273140",
+        "company": "天原股份",
+        "broker_recorded": "环球富盛",
+        "all_pages_text_reviewed": 4,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "定增4.79亿元等为融资规模和产销量；第2页目视仅空白页及页脚。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " Charles Zhuang 庄怀超 SFC CE: BTE209 微信: zhuangcharles; 电话: (852) 9748 7114; 环球富盛理财有限公司 28 May 2026 天原股份Yibin Tianyuan Group (002386.SZ) 西南最大的优势氯碱企业，加快打造“氯-钛-磷-铁-锂”一体化产业链 Largest chlor-alkali company in Southwest & Integration 'chlorine-titanium-phosphorus-iron-lithium' industrial chain 最新动态 ➢ 公司拟定向增发不超过4.79 亿元。公司本次向特定对象发行股票募集资金总额预计不超过47,880.00 万元，在扣"
+          }
+        ],
+        "visual_checked_pages": [
+          2
+        ],
+        "pdf_sha256": "25123b6fb655e6d510b27b999613b5343854c5a89261ab391d08a8b2c86608c6"
+      },
+      {
+        "report_id": "16273142",
+        "company": "司尔特",
+        "broker_recorded": "环球富盛",
+        "all_pages_text_reviewed": 3,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "矿山与新能源建设、矿石销量等经营数据，不是净利润。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " Charles Zhuang 庄怀超 SFC CE: BTE209 微信: zhuangcharles; 电话: (852) 9748 7114; 环球富盛理财有限公司 28 May 2026 司尔特Anhui Sierte Fertilizer Industry (002538.SZ) 磷复肥行业领先企业，全面加快矿山和新能源项目建设 Phosphate compound fertilizer leader & Accelerating the construction of mining and new energy projects 最新动态 ➢ 全面加快矿山和新能源项目建设。公司推动化肥、矿山、新能源“三驾马车”并驾齐驱、同向发力。1. 开阳县永温磷矿采矿许可证批准的生产规模为30"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "c569d1ef7995a02cc59e642b5741489de286df8cabe722ccc477dc14d599802e"
+      },
+      {
+        "report_id": "16273275",
+        "company": "比亚迪",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 8,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "智驾发布会预期，未定位净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 5,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "c62c6f160fc01f17b7f8705a59e1630894270679e9ed439f88167e73e8887040"
+      },
+      {
+        "report_id": "16273695",
+        "company": "石头科技",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "科技大会经营要点与估值用每股盈利，没有净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "699c14250a299eaedba9d78c47dd08e6789b77577ed2e093c4ad48aaa547f429"
+      },
+      {
+        "report_id": "16273697",
+        "company": "科伦药业",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "临床试验数据；第2页图片财务摘要已目视，只有EPS而无Net income金额。",
+        "evidence": [
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [
+          2
+        ],
+        "pdf_sha256": "eb449d7f4dca5719775c6ed9455b9e8f8229ebf40102611ba7fa22f8ece39b64"
+      },
+      {
+        "report_id": "16273796",
+        "company": "比亚迪",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "科技大会与销量/智驾经营要点，没有净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "757277052ee1fb26f96f8e148b898c864a6a11b2b41ffde011387c7cc5b881b0"
+      },
+      {
+        "report_id": "16273797",
+        "company": "福耀玻璃",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "大会要点讨论产品均价及利润率，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "维持760万套（包括出口和本地生产）的全年美国销售目标。 美国工厂去年收入人民币70亿元，营业利润率为13%， 今年的目标是二期工厂 高盛与其研究报告所分析的企业存在业务关系，并且继续寻求发展这些关系。因此，投资者应当考虑到本公司可能 存在可能影响本报告客观性的利益冲突，不应视本报告为作出投资决策的唯一因素。 有关分析师的申明和其他重要 信息，见信息披露附录，或参阅www.gs.com/research/hedge.html。 由非美国附属公司"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "价格面临的风险和估值方法 投资观点：福耀玻璃是全球销售规模最大的汽车玻璃生产商之一，公司的营业利润率在此 前的多个需求周期中始终保持在15%以上，领先于竞争对手。我们对福耀玻璃A股和H股 的评级均为买入，因为我们预计：(1) 能源价格下降和产能利用率提高之后公司利润率将 明显改善；(2) 国产汽车出口和海外业务拓展将构成有利因素；(3) 投资回报具吸引力， 2026年预期派息率约为60%、股息收益率为4%。主要推动因素包括：海外工厂产能爬 坡，"
+          },
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "4bf692c4de692b47cb8b3adf489623e5257e1c988a3a59f9bf9745e9885a8178"
+      },
+      {
+        "report_id": "16273800",
+        "company": "九号公司",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 5,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "大会要点讨论电动两轮车需求、利润率，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "558d77731be4a446bc9e0d99ea9415b9fa8e7c4eebe3d1860a79310f029d5aa1"
+      },
+      {
+        "report_id": "16273815",
+        "company": "海利得",
+        "broker_recorded": "环球富盛",
+        "all_pages_text_reviewed": 3,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "新材料/产能与市场规模金额不是净利润；未定位净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": " Charles Zhuang 庄怀超 SFC CE: BTE209 微信: zhuangcharles; 电话: (852) 9748 7114; 环球富盛理财有限公司 22 May 2026 海利得Zhejiang Hailide New Material (002206.SZ) 涤纶工业长丝行业领军企业，加快推进新材料战略布局 Leading enterprise in polyester industrial filament & Accelerating advancement of new materials strategy 最新动态 ➢ 涤纶工业长丝行业的领军企业。公司作为涤纶工业长丝行业的领军企业之一，具有较高的市场占有率和品牌影 响力，具备涤纶丝产能32 万吨。公司涤纶工"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "ca2a9179c33fc88fce67ef22223941724e95cab486207e42afb33c00aa1efc95"
+      },
+      {
+        "report_id": "16475485",
+        "company": "甘李药业",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "临床试验与目标价调整，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 4,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "29e0565c1ca4f49e927abb1a8d7ecb5d4a82937736bb39c8f3c38b751817deeb"
+      },
+      {
+        "report_id": "17698112",
+        "company": "中微公司",
+        "broker_recorded": "华兴证券",
+        "all_pages_text_reviewed": 2,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "摘要只列营业收入、每股收益、PE/PB/ROE；不把EPS乘股本推成原文明示净利润。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "MBmn) 9,065 12,385 17,075 23,904 32,988 研究团队 每股收益 (RMB) 2.60 3.39 5.05 6.08 7.91 王国晗, 分析师 市盈率 (x) 40.0 42.8 55.1 45.8 35.2 证书编号：S1680524080001 市净率 (x) 3.3 4.2 10.4 8.8 7.3 电话：+86 21 6015 6827 股本回报率 (%) 8.2 9.8 18.9 19.1 20.6"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "e3d34c79804f6361cd1ce793a10ac4195dc97d131356d3defd0d8df779956cc5"
+      },
+      {
+        "report_id": "18862127",
+        "company": "影石创新",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 8,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "第3页Net income柱状图已目视，无点值标签；刻度1000–10000为Rmb m纵轴，不当作公司利润原数。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "ch. With improving opex ratio, we expect the net income to grow at 81% CAGR in 2026-28E. Maintain Buy with TP unchanged at Rmb311 (implied 42x 2027E PE vs. +82% NI YoY in 2027-28E). 图表 1: Insta360 Antigravity A1: 360 camera + dron"
+          },
+          {
+            "physical_page": 3,
+            "original_text": "sta360 revenues mix by 2028E 图表 5: Insta360: net income and OPM trend 10,000 Rmb m 30% 9,000 Others 8,000 25% Accessories 0% 19% 7,000 20% 6,000 Drone 5,000 15% 6% 2028E revenues at 4,000 camera Rmb47.3bn Action 10% 55% 3,000 360 "
+          },
+          {
+            "physical_page": 3,
+            "original_text": ",000 - 0% 2025 2026E 2027E 2028E 2029E 2030E Net income OPM (RHS) 资料来源：高盛全球投资研究部 资料来源：公司数据, 高盛全球投资研究部 Price Target Risks and Methodology Valuation: Our 12-month target price of Rmb311 is based on 20x 2030E P/E, discounted back to "
+          },
+          {
+            "physical_page": 4,
+            "original_text": " 33,015.4 47,299.9 企业价值: Rmb85.3bn / $12.5bn EBITDA (Rmb mn) 898.3 1,643.9 3,388.6 5,553.5 3个⽉⽇均成交量: 每股盈利 (Rmb) 2.37 3.75 7.49 12.23 Rmb259.0mn / $37.8mn 市盈率 (X) 103.3 57.4 28.7 17.6 中国 市净率 (X) 16.4 12.1 8.8 6.1 ⼤中华区科技 股息收益率 ("
+          }
+        ],
+        "visual_checked_pages": [
+          3
+        ],
+        "pdf_sha256": "a30a16acb710943af4321c0757bc734f738bb1fba2adff54d09662f8b17dbbfd"
+      },
+      {
+        "report_id": "18862130",
+        "company": "中微公司",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "英文大会经营要点及EPS摘要，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": "22,324.8 27,641.3 企业价值: Rmb266.8bn / $39.2bn EBITDA (Rmb mn) 2,248.2 4,432.4 6,994.2 9,216.7 3个⽉⽇均成交量: 每股盈利 (Rmb) 3.37 6.47 9.27 12.01 Rmb4.5bn / $651.7mn 市盈率 (X) 64.1 67.8 47.3 36.5 中国 市净率 (X) 5.9 10.3 8.6 7.1 ⼤中华区科技 股息收益率 (%"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "n) 2,248.2 4,432.4 6,994.2 9,216.7 3个⽉⽇均成交量: 每股盈利 (Rmb) 3.37 6.47 9.27 12.01 Rmb4.5bn / $651.7mn 市盈率 (X) 64.1 67.8 47.3 36.5 中国 市净率 (X) 5.9 10.3 8.6 7.1 ⼤中华区科技 股息收益率 (%) 0.2 0.2 0.2 0.3 并购概率: 3 净负债/EBITDA (X) (剔除租赁) (3.2) (1"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "⼤中华区科技 股息收益率 (%) 0.2 0.2 0.2 0.3 并购概率: 3 净负债/EBITDA (X) (剔除租赁) (3.2) (1.1) (1.5) (0.8) 租赁是否计⼊净负债和企业价值: No CROCI (%) 17.4 24.6 26.6 27.1 ⾃由现⾦流收益率 (%) 0.3 (0.6) 2.2 (0.8) 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 1."
+          },
+          {
+            "physical_page": 2,
+            "original_text": " 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 1.48 1.22 1.58 2.19 资料来源：公司数据、高盛研究预测、FactSet（股价截至2026年5月18日收盘) 2026年5月19日 2"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "6605ded973e455f87db4627fb070496181073b4c07e4dbbe3f9b9a7fca5976bb"
+      },
+      {
+        "report_id": "18862132",
+        "company": "影石创新",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "英文大会经营要点及EPS摘要，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": " 33,015.4 47,299.9 企业价值: Rmb82.2bn / $12.1bn EBITDA (Rmb mn) 898.3 1,643.9 3,388.6 5,553.5 3个⽉⽇均成交量: 每股盈利 (Rmb) 2.37 3.75 7.49 12.23 Rmb260.4mn / $38.0mn 市盈率 (X) 103.3 55.4 27.7 17.0 中国 市净率 (X) 16.4 11.6 8.4 5.8 ⼤中华区科技 股息收益率 ("
+          },
+          {
+            "physical_page": 2,
+            "original_text": " mn) 898.3 1,643.9 3,388.6 5,553.5 3个⽉⽇均成交量: 每股盈利 (Rmb) 2.37 3.75 7.49 12.23 Rmb260.4mn / $38.0mn 市盈率 (X) 103.3 55.4 27.7 17.0 中国 市净率 (X) 16.4 11.6 8.4 5.8 ⼤中华区科技 股息收益率 (%) 0.1 0.2 0.4 0.6 并购概率: 3 净负债/EBITDA (X) (剔除租赁) (1.0)"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "⼤中华区科技 股息收益率 (%) 0.1 0.2 0.4 0.6 并购概率: 3 净负债/EBITDA (X) (剔除租赁) (1.0) (0.6) (1.2) (1.3) 租赁是否计⼊净负债和企业价值: CROCI (%) 39.7 27.6 52.2 76.4 Yes ⾃由现⾦流收益率 (%) 1.1 0.3 4.0 4.5 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 0.21 "
+          },
+          {
+            "physical_page": 2,
+            "original_text": " 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 0.21 0.11 0.46 2.96 资料来源：公司数据、高盛研究预测、FactSet（股价截至2026年5月19日收盘) 2026年5月19日 2"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "30531da10e07d2374b8d34ea9c7ff66a09cd8a857c57ab3ff345023b16bc8691"
+      },
+      {
+        "report_id": "18862134",
+        "company": "京东方A",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "英文大会经营要点及EPS摘要，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": "ice of Rmb4.79, which is based on 2026E EV / EBITDA. Our target EV / EBITDA multiple of 4.9x is set in line with the company’s avg. -1std, reﬂecting the cyclical panel industry. Key upside/ downside risks: 1) faster-/slower-th"
+          },
+          {
+            "physical_page": 2,
+            "original_text": " based on 2026E EV / EBITDA. Our target EV / EBITDA multiple of 4.9x is set in line with the company’s avg. -1std, reﬂecting the cyclical panel industry. Key upside/ downside risks: 1) faster-/slower-than-expected ﬂexible OLED"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "1,421.6 255,181.1 企业价值: Rmb304.8bn / $44.3bn EBITDA (Rmb mn) 45,777.3 46,039.6 47,798.8 51,350.6 3个⽉⽇均成交量: 每股盈利 (Rmb) 0.14 0.16 0.21 0.28 Rmb2.6bn / $383.9mn 市盈率 (X) 28.8 26.4 20.6 15.3 中国 市净率 (X) 1.2 1.2 1.1 1.1 ⼤中华区科技 股息收益率 "
+          },
+          {
+            "physical_page": 2,
+            "original_text": "5,777.3 46,039.6 47,798.8 51,350.6 3个⽉⽇均成交量: 每股盈利 (Rmb) 0.14 0.16 0.21 0.28 Rmb2.6bn / $383.9mn 市盈率 (X) 28.8 26.4 20.6 15.3 中国 市净率 (X) 1.2 1.2 1.1 1.1 ⼤中华区科技 股息收益率 (%) 1.2 1.1 0.5 0.7 并购概率: 3 净负债/EBITDA (X) (剔除租赁) 1.6 1.4 1."
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "d9df1cf7cc9f683485f15cfc5db4870c1fce75b6f2ea8c2ac81f0d61a3fe01a7"
+      },
+      {
+        "report_id": "18862139",
+        "company": "领益智造",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "英文大会经营要点及EPS摘要，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": "81,964.3 96,472.8 企业价值: Rmb125.4bn / $18.4bn EBITDA (Rmb mn) 5,221.5 7,247.1 10,269.3 12,614.6 3个⽉⽇均成交量: 每股盈利 (Rmb) 0.32 0.44 0.73 0.90 Rmb2.0bn / $285.7mn 市盈率 (X) 34.0 38.6 23.1 18.7 中国 市净率 (X) 3.2 4.6 3.9 3.3 ⼤中华区科技 股息收益率 (%"
+          },
+          {
+            "physical_page": 2,
+            "original_text": " 5,221.5 7,247.1 10,269.3 12,614.6 3个⽉⽇均成交量: 每股盈利 (Rmb) 0.32 0.44 0.73 0.90 Rmb2.0bn / $285.7mn 市盈率 (X) 34.0 38.6 23.1 18.7 中国 市净率 (X) 3.2 4.6 3.9 3.3 ⼤中华区科技 股息收益率 (%) 0.4 0.3 0.6 0.7 并购概率: 3 净负债/EBITDA (X) (剔除租赁) 2.0 0.9 1."
+          },
+          {
+            "physical_page": 2,
+            "original_text": "⼤中华区科技 股息收益率 (%) 0.4 0.3 0.6 0.7 并购概率: 3 净负债/EBITDA (X) (剔除租赁) 2.0 0.9 1.2 0.5 租赁是否计⼊净负债和企业价值: No CROCI (%) 16.7 15.7 18.8 19.4 ⾃由现⾦流收益率 (%) (0.5) 3.2 (3.7) 5.2 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 0.05 0.07 "
+          },
+          {
+            "physical_page": 2,
+            "original_text": " 3/263/26 6/26E6/26E 9/26E9/26E 12/26E12/26E 每股盈利 (Rmb) 0.05 0.07 0.15 0.16 资料来源：公司数据、高盛研究预测、FactSet（股价截至2026年5月19日收盘) 2026年5月20日 2"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "c41d932f1c060447d680ceb0bbe88f5519c8d470deddf562e06aa12b249af725"
+      },
+      {
+        "report_id": "18862142",
+        "company": "罗博特科",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 5,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "英文Net income只有2026–28E CAGR173%及2032E同比39%，为增速而非金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "emain positive on RoboTechnik and expect its net income to grow at a 173% CAGR over 2026-28E, driven by: (1) the rising adoption of CPO technology in AI server connections, (2) expansion into OCS module automated manufacturing pro"
+          },
+          {
+            "physical_page": 2,
+            "original_text": "7E NI YoY and OPM), with RoboTechnik’s 2032E net income YoY at 39% and 2032E OPM at 24%. Key downside risks: Fiercer-than-expected market competition; lower-than-expected optical connection end demand; worse-than-expected photovol"
+          },
+          {
+            "physical_page": 2,
+            "original_text": ".4 3,374.5 5,971.9 企业价值: Rmb94.8bn / $13.9bn EBITDA (Rmb mn) 60.8 327.3 743.0 1,315.7 3个⽉⽇均成交量: 每股盈利 (Rmb) (0.41) 0.83 3.11 6.17 Rmb3.7bn / $545.4mn 市盈率 (X) NM NM NM 90.6 中国 市净率 (X) 18.4 52.7 43.2 31.8 ⼤中华区科技 股息收益率 (%) 0.0 0.0"
+          },
+          {
+            "physical_page": 2,
+            "original_text": " (Rmb mn) 60.8 327.3 743.0 1,315.7 3个⽉⽇均成交量: 每股盈利 (Rmb) (0.41) 0.83 3.11 6.17 Rmb3.7bn / $545.4mn 市盈率 (X) NM NM NM 90.6 中国 市净率 (X) 18.4 52.7 43.2 31.8 ⼤中华区科技 股息收益率 (%) 0.0 0.0 0.1 0.3 并购概率: 3 净负债/EBITDA (X) (剔除租赁) 17.9 3.6 0"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "e62ed5b98a1b3c3ffe82497d872c66441f71ec3d4b82b5682e6a95fc0219c69a"
+      },
+      {
+        "report_id": "19807651",
+        "company": "福耀玻璃",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "目标公司净利润只有同比/相对预测偏离百分比；第2页4350万元盈利和620万欧元亏损分别为国内/欧洲铝件分部，不替代整家公司净利润。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "软且营业费用增加；中性 福耀玻璃公布的2026年三季度业绩低于预期，收入/毛利/EBIT/净利润较高盛预测分别 侯雪婷 +86(21)2401-8694 | 低6%/8%/15%/23%。与预期不符的主要方面：(1) 三季度收入同比增长2.5%，较高 tina.hou@goldmansachs.cn 盛预测低6%，主要由于汽车生产持续疲软，三季度中国/全球汽车产量同比下滑 高盛（中国）证券有限责任公司 杜筠6%/1%；(2) 毛利较高盛预测"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "推高了销售费用；公司预计保险公司将在 2026年四季度和2027年初完成后续赔付；(4) 净利润同比下滑10%，较高盛预测低 23%，主要归因于三季度人民币2.64亿元的汇兑损失。 展望四季度，我们预计收入将同比增长13%/环比增长16%，受到产量同比增长趋势在 去年低基数下改善以及产品均价上涨的推动；EBIT将同比增长21%/环比增长22%，得 益于更低的运费成本以及保险公司后续赔付带来更低的销售费用。展望2026年全年， 我们预计：(1"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "长8%，EBIT利润率同比上升0.5个百分点至 22.5%，主要得益于毛利率提高；(4) 净利润同比下滑6%，受到人民币升值带来的汇 兑损失拖累。 预测调整：我们在业绩发布后将2026-28年每股盈利预测下调了5%至10%，以计入： 1) 更低的收入，主要原因是中国汽车产量下滑；2) 人民币升值带来的汇兑损失。因 此，我们将福耀玻璃A/H股12个月目标价格下调至人民币61元/59港元（原目标价人民 币65元/64港元），基于16倍的2026"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "滑6%，受到人民币升值带来的汇 兑损失拖累。 预测调整：我们在业绩发布后将2026-28年每股盈利预测下调了5%至10%，以计入： 1) 更低的收入，主要原因是中国汽车产量下滑；2) 人民币升值带来的汇兑损失。因 此，我们将福耀玻璃A/H股12个月目标价格下调至人民币61元/59港元（原目标价人民 币65元/64港元），基于16倍的2026/27年预期混合每股盈利，隐含10%/7%的上行空 间。维持中性评级。 资产负债表和现金流：福耀玻璃202"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "9abf40ddb2735cd67e176a91abe4d03bc09fa6d2d9e6ea76b541c88f655dfd55"
+      },
+      {
+        "report_id": "19918464",
+        "company": "药明康德",
+        "broker_recorded": "招银国际",
+        "all_pages_text_reviewed": 2,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "经调整non-IFRS净利润68.4%/18.8%/14.4%为同比增速，无利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "续经营业务收入 同比增长41.4%/ 18.7%/ 15.7%），经调整non-IFRS 净利润同比增长68.4%/ 18.8%/ 14.4%，对应最新收盘价的经调整PE 分别为18.1x/ 15.3x/ 13.3x。 敬请参阅尾页之免责声明 1 请到彭博 (搜索代码: RESP CMBR <GO>)或http:// www.cmbi.com.hk 下载更多招银国际环球市场研究报告"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "99af5c02220575863a5fed4ccdd115ec88041684532abf88e787ec22d6525309"
+      },
+      {
+        "report_id": "19918605",
+        "company": "中国人保",
+        "broker_recorded": "兴业证券",
+        "all_pages_text_reviewed": 2,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "净利润字样在相关研究标题；本篇开放日正文为保费、承保与投资经营情况，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "开放日点评：量稳质提夯实负 债基盘，稳健精细强化投资韧性 相关研究 【兴证非银】中国人保：净利润受投资 投资要点 拖累承压，COR 同比优化-2026.05.07 【兴证非银】中国人保：净利润受投资 ⚫ 事件 拖累增速放缓，财险承保利润亮眼- 2026.04.10 2026 年11 月6 日中国人保&中国财险举办2026 投资者开放日活动，主题为在“十五 【兴证非银】中国人保：中国人保资本 五”新征途上培育新动能、开拓新市场、构筑新优势，展"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "受投资 投资要点 拖累承压，COR 同比优化-2026.05.07 【兴证非银】中国人保：净利润受投资 ⚫ 事件 拖累增速放缓，财险承保利润亮眼- 2026.04.10 2026 年11 月6 日中国人保&中国财险举办2026 投资者开放日活动，主题为在“十五 【兴证非银】中国人保：中国人保资本 五”新征途上培育新动能、开拓新市场、构筑新优势，展示公司新阶段的发展新方向。 市场开放日点评：非车“报行合一”+出 海战略推进打造第二增长曲线- "
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "be09daeb00efb7fdd3acff6a35495c4a4cc8f4a13535432e58946e038bd0ccb7"
+      },
+      {
+        "report_id": "19918839",
+        "company": "科沃斯",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 6,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "大会要点与EPS估值，未给净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": "级为卖出。 估值：我们的12个月目标价格为人民币55元，基于17倍退出市盈率乘以2028年每股盈利 预测，并以9.5%的股权成本贴现回2027年。 上行风险：1) 宏观经济好于预期，从而支撑需求复苏快于预期；2) 产品开发/拓展情况好 于预期；3) 竞争趋于缓和。 2026年5月19日 2"
+          },
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "180fc01d1c8e12d4717bcb4c560fa33de33c03d74c32f3460a8a8ddb5d132bbd"
+      },
+      {
+        "report_id": "19919287",
+        "company": "华域汽车",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "目标公司净利润率2.8%/3.9%是比率；净利润预测低于市场未给金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "原材料成本上涨以及海外盈利能力改善之际公司仍面临来自整车厂的 持续压力；(3) 2026年净利润率将降至2.8%（2025年为3.9%），营业费用率保持相对 稳定。总体而言，我们仍预计2026年收入增长放缓且利润率下行。 估值：2025年四季度业绩公布后，我们将2026-28年每股盈利预测上调了5%-7%，以 反映收入和利润率预测的上调。我们将12个月目标价上调了5%至人民币15.4元（仍基 于9倍的2026年预期市盈率），下跌空间20%。"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "26年收入增长放缓且利润率下行。 估值：2025年四季度业绩公布后，我们将2026-28年每股盈利预测上调了5%-7%，以 反映收入和利润率预测的上调。我们将12个月目标价上调了5%至人民币15.4元（仍基 于9倍的2026年预期市盈率），下跌空间20%。维持卖出评级。 电话会要点 n 业务详情：2025年四季度，新项目和新客户（尤其是海外客户）带动内外饰件/金 属成型和模具/功能件/电子电器件收入分别同比增长5%/9%/7%/18%，但热加工"
+          },
+          {
+            "physical_page": 4,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "ab535363c32b9bef105aaedbbdbbef0f98d0b2a342dd0dcb30202eaafcae04e9"
+      },
+      {
+        "report_id": "19919347",
+        "company": "新罗酒店",
+        "broker_recorded": "海通国际",
+        "all_pages_text_reviewed": 8,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "给收入与营业利润（2022–25年及1Q26），营业利润不能改称净利润；没有净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "022-2025 年收入分别为4.9 万亿、3.6 万亿、3.9 万亿和4.1 万亿韩元，营业利润分别为783 亿、912 亿、 -52 亿和135 亿韩元，1Q26 收入1.1 万亿韩元、营业利润204 亿韩元。 市区免税店去年盈利率已达high single digit，1Q26 进一步改善，2026 年全年预计维持当前水平附近。公司同时表 示，代购佣金自疫情期间高位持续回落，1Q26 进一步下调，后续仍有继续优化空间。管理层称，降佣并未明"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "别为783 亿、912 亿、 -52 亿和135 亿韩元，1Q26 收入1.1 万亿韩元、营业利润204 亿韩元。 市区免税店去年盈利率已达high single digit，1Q26 进一步改善，2026 年全年预计维持当前水平附近。公司同时表 示，代购佣金自疫情期间高位持续回落，1Q26 进一步下调，后续仍有继续优化空间。管理层称，降佣并未明显影响 销售额，TR 业务营收在佣金下降过程中仍保持增长。 机场免税店的主要压力来自租金机制与客单价"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "e15066c2416ad40a89d8402fe131573ec9973c6331685da172fa99b173c972fa"
+      },
+      {
+        "report_id": "19920185",
+        "company": "九号公司",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 5,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "管理层电话会经营要点与EPS估值，无净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 3,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "c2dce5ac495cf6a54903941dd15b4e8e16e19349b8d34d02213e4cedfc2f94e1"
+      },
+      {
+        "report_id": "19920556",
+        "company": "美的集团",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "第3页图片财务摘要已目视，仅EPS、收入、EBITDA等，无净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 2,
+            "original_text": "/H股12个月目标价格为人民币99元/113港元，基于16倍退出市盈率乘以 2028年预期每股盈利并以9.5%的股权成本贴现回2027年。 主要风险：1) 全球宏观经济走弱对白电需求的冲击大于预期；2) 原材料成本上升，影响 产品利润率；3) 高端化战略执行风险；4) 中低端市场竞争加剧。 2026年5月11日 2"
+          },
+          {
+            "physical_page": 4,
+            "original_text": "分位表示公司的财务回报较高。估值倍数基于一只 股票的预期市盈率、市净率、股价/股息、EV/EBITDA、EV/FCF、EV/DACF（EV/经债务调整的现金流）（金融股仅采用市盈率、市净率和股价/股息）， 较高的百分位表示公司的估值倍数较高。综合状况百分位为增长百分位、财务回报百分位和（100% - 估值倍数百分位）的平均值。 财务回报和估值倍数使用高盛分析师在财政年度末对未来至少3个季度的预测。增长使用未来至少7个季度的财政年度预测与未来至少3个"
+          }
+        ],
+        "visual_checked_pages": [
+          3
+        ],
+        "pdf_sha256": "eb33efdfa57fcbb0142d402600e06246a67b32f38865d7afda40ce3a84e77d74"
+      },
+      {
+        "report_id": "19923505",
+        "company": "中微公司",
+        "broker_recorded": "华兴证券",
+        "all_pages_text_reviewed": 2,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "摘要仅营业收入、EPS、PE/PB/ROE，无净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "RMBmn) 6,264 9,065 12,385 16,707 21,218 研究团队 每股收益 (RMB) 2.88 2.60 3.46 5.85 8.06 王国晗, 分析师 市盈率 (x) 50.7 59.6 62.4 52.4 38.0 证书编号：S1680524080001 市净率 (x) 5.1 4.9 6.2 7.7 6.6 电话：+86 21 6015 6827 股本回报率 (%) 10.0 8.2 10.0 14.7 17.4"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "49fe3229f306789cc085bce8607dfe7c63fb8a22ff09d24e8799d63b5f7e8328"
+      },
+      {
+        "report_id": "19923701",
+        "company": "美的集团",
+        "broker_recorded": "交银国际",
+        "all_pages_text_reviewed": 4,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "净利润100%用于回馈股东是派息/回购比例，不是利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "心赛道、稳健推进的经营策略展现出高度的务实性。 此外，公司提供了具备吸引力的股东回报（拟将净利润的100%以股息和回购 的形式回馈股东，当前股价对应2026 年预期股息率约5%），这为公司的估值 提供了坚实的支撑。综上，我们维持2026 年收入同比中单位数增长、净利率 稳定的预期不变，维持目标价及买入评级。  ToC 业务继续推进全球化，目标海外收入过半：公司正提升全球覆盖度与 完善海外本地产能布局，管理层目标至2028 年海外收入占比突"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "5%），这为公司的估值 提供了坚实的支撑。综上，我们维持2026 年收入同比中单位数增长、净利率 稳定的预期不变，维持目标价及买入评级。  ToC 业务继续推进全球化，目标海外收入过半：公司正提升全球覆盖度与 完善海外本地产能布局，管理层目标至2028 年海外收入占比突破50%， 并指引OBM 业务在海外收入的占比将提升至50%以上（2025 年：45+%） ，对应复合增速达中双位数；随着OBM 业务规模的扩大，其盈利能力也 将相应改善。"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "cc7b8215a01f1a79bf48b354390576b73ae4ddb60d8ce1b01a589b56a0377492"
+      },
+      {
+        "report_id": "19924038",
+        "company": "福莱特",
+        "broker_recorded": "高盛",
+        "all_pages_text_reviewed": 7,
+        "profit_amount_present_after_review": false,
+        "change_required": false,
+        "conclusion": "人民币9.66亿元/11.82亿元等明确标为EBITDA，不改作净利润金额。",
+        "evidence": [
+          {
+            "physical_page": 1,
+            "original_text": "ST 福莱特 (6865.HK/601865.SS) 北美业务占比上升推动2025年四季度EBITDA高于预期， LNG价格走高之际谨慎看待盈利能力前景；重申卖出评级 福莱特公布2025年四季度EBITDA为人民币9.66亿元，高于人民币2.71亿/6.32亿元的 王梦雯 +86(21)2401-8932 | 高盛预测/Visible Alpha共识预测。我们认为，2025年四季度业绩强于预期主要归因于 mengwen.wang@goldmansa"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "于预期， LNG价格走高之际谨慎看待盈利能力前景；重申卖出评级 福莱特公布2025年四季度EBITDA为人民币9.66亿元，高于人民币2.71亿/6.32亿元的 王梦雯 +86(21)2401-8932 | 高盛预测/Visible Alpha共识预测。我们认为，2025年四季度业绩强于预期主要归因于 mengwen.wang@goldmansachs.cn 北美市场业务占比上升（北美业务毛利率较高，2025年为27%，而整体毛利率为 高盛（中国）"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "化天然气成本维持在相对稳定 水平。 盈利预测调整和估值：业绩公布后，我们将福莱特2026年EBITDA预测上调至人民币 11.82亿元，以反映产能增加约20%、海外业务占比变化后产品均价预测上调15%、以 及液化天然气成本上升的负面影响带来部分抵消作用。我们将2027-30年EBITDA预测 平均下调4%，以反映我们大宗商品团队对液化天然气价格在更长时期内处于更高水平 的预测。我们将福莱特H/A股12个月目标价从6.6港元/人民币10.2元调整至6"
+          },
+          {
+            "physical_page": 1,
+            "original_text": "预测上调15%、以 及液化天然气成本上升的负面影响带来部分抵消作用。我们将2027-30年EBITDA预测 平均下调4%，以反映我们大宗商品团队对液化天然气价格在更长时期内处于更高水平 的预测。我们将福莱特H/A股12个月目标价从6.6港元/人民币10.2元调整至6.3港元/人 民币9.7元（基于5倍/8倍的2027年预期EV/EBITDA并以9.7%/11.1%的股权成本贴现回 2026年）。我们对盈利能力前景保持谨慎，重申对福莱特A/H股的卖出"
+          }
+        ],
+        "visual_checked_pages": [],
+        "pdf_sha256": "abef0e199956e5253c1bfe8bb49b9a05f6db0d08f433258e41bba80ebaada1d2"
+      }
+    ]
+  }
+}

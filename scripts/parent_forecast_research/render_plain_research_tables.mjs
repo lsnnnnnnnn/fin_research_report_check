@@ -85,7 +85,7 @@ for (const table of tables) {
   used.format.font = {name: 'Arial', size: 10, color: '#000000'};
   used.format.wrapText = true;
   used.format.verticalAlignment = 'top';
-  const bodyHeight = /全库/.test(table.name) ? 90 : 80;
+  const bodyHeight = table.compactRows ? 20 : (/全库/.test(table.name) ? 90 : 80);
   used.format.rowHeight = bodyHeight;
   const header = sheet.getRangeByIndexes(0, 0, 1, table.headers.length);
   header.format.font = {name: 'Arial', size: 10, bold: true, color: '#000000'};
@@ -98,7 +98,9 @@ for (const table of tables) {
       sheet.getRangeByIndexes(1, col, table.rows.length, 1).setNumberFormat('yyyy-mm-dd');
       sheet.getRangeByIndexes(1, col, table.rows.length, 1).format.horizontalAlignment = 'center';
     } else if (table.rows.length && !/代码|报告ID|编号|identifier|_id$/i.test(name) && table.rows.some(row => typeof row[col] === 'number')) {
-      sheet.getRangeByIndexes(1, col, table.rows.length, 1).setNumberFormat('0.################');
+      const numericValues = table.rows.map(row => row[col]).filter(value => typeof value === 'number');
+      const format = numericValues.every(Number.isInteger) ? '#,##0' : (/百分比/.test(name) ? '0.00' : '0.################');
+      sheet.getRangeByIndexes(1, col, table.rows.length, 1).setNumberFormat(format);
     }
   });
   table.rows.forEach((row, index) => {

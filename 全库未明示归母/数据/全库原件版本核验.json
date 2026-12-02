@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "match": 17643,
+    "catalog_missing_sha": 90,
+    "catalog_actual_mismatch_evidence_matches_actual": 3
+  },
+  "catalog_evidence_differences": [
+    {
+      "report_id": "2349",
+      "source": "whole_original_geometry",
+      "evidence_sha": "bdc8bec00adfd39d2b080f1ea0e670002d3cea9dfd846e157e9e4f1455dfd00a",
+      "catalog_sha": "3491a3cb9aa664c8104b474efdd4087e35278ce0c85738399580dd17dc944d15",
+      "actual_sha": "bdc8bec00adfd39d2b080f1ea0e670002d3cea9dfd846e157e9e4f1455dfd00a"
+    },
+    {
+      "report_id": "2355",
+      "source": "whole_original_geometry",
+      "evidence_sha": "9cb8e263235ce9e0c02ae98e8b1e8f6798fd8a3baada0992f7cbbd1040e3a1fb",
+      "catalog_sha": "a5ba831e646a2d3b6ca68696ce7271bd127597bf1defbf1fa66eb21a15c70fde",
+      "actual_sha": "9cb8e263235ce9e0c02ae98e8b1e8f6798fd8a3baada0992f7cbbd1040e3a1fb"
+    },
+    {
+      "report_id": "2381",
+      "source": "whole_original_geometry",
+      "evidence_sha": "49ca6a6ffa6e3d06955f78bb5944ce3dee695fd204f9683261712d8ea25ae8a3",
+      "catalog_sha": "6996616007d13ee35fa011bd10cc058d37db25a6d0c7659a383b19982abbeabb",
+      "actual_sha": "49ca6a6ffa6e3d06955f78bb5944ce3dee695fd204f9683261712d8ea25ae8a3"
+    }
+  ],
+  "catalog_missing_sha_actual_checked": 90,
+  "catalog_missing_sha_actual_match": 90,
+  "catalog_missing_sha_actual_differences": []
+}

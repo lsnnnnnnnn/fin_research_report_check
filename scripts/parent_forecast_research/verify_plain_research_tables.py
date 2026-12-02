@@ -82,6 +82,18 @@ def main():
         for metadata, table in zip(sheets, tables):
             target = relationships[metadata.get("{" + NS["r"] + "}id")]
             sheet_path = target.lstrip("/") if target.startswith("/") else posixpath.normpath(posixpath.join("xl", target))
+            # New tables use native fixed hyperlinks; historical deliveries used
+            # HYPERLINK formulas. Verify either representation against the target.
+            sheet_root = ET.fromstring(z.read(sheet_path))
+            rel_path = posixpath.join(posixpath.dirname(sheet_path), '_rels', posixpath.basename(sheet_path) + '.rels')
+            native_rels = {}
+            if rel_path in z.namelist():
+                native_rels = {e.get('Id'): e.get('Target') for e in ET.fromstring(z.read(rel_path))
+                               if e.get('Type', '').endswith('/hyperlink')}
+            native_links = {}
+            for e in sheet_root.findall('s:hyperlinks/s:hyperlink', NS):
+                target = native_rels.get(e.get('{' + NS['r'] + '}id'), '')
+                native_links[e.get('ref')] = target + ('#' + e.get('location') if e.get('location') else '')
             rows = [table["headers"]] + table["rows"]
             width = len(table["headers"])
             checked = 0
@@ -118,7 +130,9 @@ def main():
                     if ri and is_link(header, wanted):
                         escaped = wanted.replace('"', '""')
                         wanted_formula = f'HYPERLINK("{escaped}","{escaped}")'
-                        assert formula is not None and (formula.text or "").lstrip("=") == wanted_formula, f"{table['name']}!{cell}: hyperlink"
+                        formula_ok = formula is not None and (formula.text or "").lstrip("=") == wanted_formula
+                        native_ok = native_links.get(cell) == wanted and formula is None and v == wanted
+                        assert formula_ok or native_ok, f"{table['name']}!{cell}: hyperlink"
                         total_links += 1
                         if not re.match(r"https?:", wanted, re.I):
                             links.add((workbook.parent / wanted.split("#", 1)[0]).resolve())

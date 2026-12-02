@@ -1,0 +1,989 @@
+[
+  {
+    "report_id": "203",
+    "company": "龙佰集团",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": false,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": false,
+    "reason": "历史与未来同页税前/带符号所得税/带符号少数损益→调整后净利在各项原印舍入区间内兼容；同报告全文未见需另行解释而遗漏的自身季度/历史裸名金额。调整项目明细未完全公开，不把该调整后指标等同普通归母。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后的税前利润 2,912 1,578 2,779 2,982 3,190 融资活动现金流 (1,209) 338 (2,856) (3,032) (3,213)；所得税 (672) (396) (697) (748) (800) ；少数股东损益 (72) 63 64 66 68 ；调整后的净利润 2,169 1,245 2,146 2,300 2,458 ",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[-1.0, 0.0, 0.0, 0.0, 0.0]"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true
+  },
+  {
+    "report_id": "210",
+    "company": "常熟银行",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": true,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": true,
+    "reason": "历史FY24A/FY25A调整后净利3984/4393不能用本表税前−所得税−少数直接复算，差171/174百万元；未来FY26–28闭合或原印舍入区间兼容。该同一行位于少数损益之后，且未来链锚定分配后指标；可说明为调整后股东利润，但历史调整桥未列。root将统一此缺口是否纳入主unknown，本审计不把它说成全期间闭合。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后税前利润 4,845 5,315 5,807 6,434 7,131 借款 28,058 36,363 49,951 63,127 85,339；所得税 (772) (851) (930) (1,030) (1,143) 其他负债 12,524 11,571 11,612 11,815 12,171；少数股东损益 (260) (245) (193) (193) (193) 总负债 335,913 369,618 411,555 459,921 520,512；调整后净利润 3,984 4,393 4,684 5,211 5,795 股东权益 28,648 31,380 35,535 39,698 44,335",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[-171.0, -174.0, 0.0, 0.0, 0.0]"
+      },
+      {
+        "page": 4,
+        "quote": "报告的每股收益0.89/0.97；调整后每股收益0.93/1.01；调整后净利3984/4393。",
+        "explanation": "历史报告值和调整值明确存在差别，171/174不能用固定容差抹去；需保留缺失调整桥。"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true,
+    "root_counting_rule_decision": "主unknown false，已定位分摊后调整利润；调整额未列明另记，不等于股东层级不明。",
+    "adjustment_reconciliation_unknown": true
+  },
+  {
+    "report_id": "296",
+    "company": "海油工程",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": false,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": false,
+    "reason": "历史与未来同页税前/带符号所得税/带符号少数损益→调整后净利在各项原印舍入区间内兼容；同报告全文未见需另行解释而遗漏的自身季度/历史裸名金额。调整项目明细未完全公开，不把该调整后指标等同普通归母。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后的税前利润 2,678 2,526 2,585 2,707 2,910 融资活动现金流 (776) (1,175) (1,196) (1,240) (1,312)；所得税 (491) (415) (424) (444) (477) ；少数股东损益 (25) (27) (27) (27) (27) ；调整后的净利润 2,161 2,084 2,133 2,236 2,405 ",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[1.0, 0.0, 1.0, 0.0, 1.0]"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true
+  },
+  {
+    "report_id": "729",
+    "company": "国瓷材料",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": false,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": false,
+    "reason": "历史与未来同页税前/带符号所得税/带符号少数损益→调整后净利在各项原印舍入区间内兼容；同报告全文未见需另行解释而遗漏的自身季度/历史裸名金额。调整项目明细未完全公开，不把该调整后指标等同普通归母。",
+    "evidence": [
+      {
+        "page": 6,
+        "quote": "调整后的税前利润 761 760 1,029 1,429 1,722 融资活动现金流 (431) (312) (158) (221) (267)；所得税 (93) (90) (122) (169) (204) ；少数股东损益 (63) (60) (60) (60) (60) ；调整后的净利润 605 610 847 1,200 1,458 ",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[0.0, 0.0, 0.0, 0.0, 0.0]"
+      },
+      {
+        "page": 4,
+        "quote": "净利润*：预测调整后847/1200/1458；第6页调整后净利847/1200/1458。",
+        "explanation": "当前向量逐年与同篇分配后调整净利同值，比较表原预测与市场共识保留同一指标来源/模型版本，不把裸名*当普通未调整净利。"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true
+  },
+  {
+    "report_id": "2455",
+    "company": "三棵树",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": false,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": false,
+    "reason": "历史与未来同页税前/带符号所得税/带符号少数损益→调整后净利在各项原印舍入区间内兼容；同报告全文未见需另行解释而遗漏的自身季度/历史裸名金额。调整项目明细未完全公开，不把该调整后指标等同普通归母。",
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "调整后的税前利润 262 977 1,168 1,377 1,564 融资活动现金流 85 (1,630) (177) (187) (197)；所得税 51 (219) (262) (308) (350) ；少数股东损益 19 17 20 24 27 ；调整后的净利润 332 775 927 1,092 1,241 ",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[0.0, 0.0, -1.0, 1.0, 0.0]"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true
+  },
+  {
+    "report_id": "416122",
+    "company": "常熟银行",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": true,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": true,
+    "reason": "历史FY24A/FY25A调整后净利3984/4393不能用本表税前−所得税−少数直接复算，差171/174百万元；未来FY26–28闭合或原印舍入区间兼容。该同一行位于少数损益之后，且未来链锚定分配后指标；可说明为调整后股东利润，但历史调整桥未列。root将统一此缺口是否纳入主unknown，本审计不把它说成全期间闭合。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后税前利润 4,845 5,315 5,796 6,396 7,082 借款 28,058 36,363 52,083 70,232 96,313；所得税 (772) (851) (929) (1,026) (1,136) 其他负债 12,524 11,571 11,612 11,815 12,171；少数股东损益 (260) (245) (193) (193) (193) 总负债 335,913 369,618 410,118 459,814 519,950；调整后净利润 3,984 4,393 4,674 5,178 5,753 股东权益 28,648 31,380 35,530 39,667 44,266",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[-171.0, -174.0, 0.0, -1.0, 0.0]"
+      },
+      {
+        "page": 4,
+        "quote": "报告的每股收益0.89/0.97；调整后每股收益0.93/1.01；调整后净利3984/4393。",
+        "explanation": "历史报告值和调整值明确存在差别，171/174不能用固定容差抹去；需保留缺失调整桥。"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true,
+    "root_counting_rule_decision": "主unknown false，已定位分摊后调整利润；调整额未列明另记，不等于股东层级不明。",
+    "adjustment_reconciliation_unknown": true
+  },
+  {
+    "report_id": "439917",
+    "company": "渝农商行",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown_suggested": false,
+    "adjustment_reconciliation_missing": false,
+    "requires_root_counting_rule": false,
+    "conservative_alternative_unknown": false,
+    "reason": "历史与未来同页税前/带符号所得税/带符号少数损益→调整后净利在各项原印舍入区间内兼容；同报告全文未见需另行解释而遗漏的自身季度/历史裸名金额。调整项目明细未完全公开，不把该调整后指标等同普通归母。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后税前利润 12,817 13,709 15,116 16,271 17,601 借款 411,200 464,718 472,620 480,205 469,455；所得税 (1,028) (1,289) (1,824) (1,962) (2,114) 其他负债 189,966 209,528 206,067 230,869 272,915；少数股东损益 (276) (292) (325) (325) (325) 总负债 1,381,333 1,526,448 1,654,391 1,803,234 1,975,548；调整后净利润 11,513 12,128 12,968 13,985 15,163 股东权益 131,694 137,127 146,480 156,575 167,543",
+        "explanation": "当前原PDF已读取；原印各列残差（税前+已带符号税项+已带符号分配项−净利）为[0.0, 0.0, -1.0, -1.0, -1.0]"
+      }
+    ],
+    "source_scope": "整篇目标公司原文所有已定位利润金额；仅EPS/比率不当金额；正文同业利润不混。",
+    "not_standard_parent": true
+  },
+  {
+    "report_id": "8560809",
+    "company": "渝农商行",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "全篇只有摘要及附录的调整后净利润金额；银行正文出现的净利息收入不是净利润。FY24A至FY28E均为同一少数损益分配后的调整利润行；FY28E差1百万元在3个整数输入及1个整数输出各自舍入区间内可相容。未发现独立季度/历史裸名净利润金额。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后税前利润                  12,817    13,709    15,152    16,384    17,754 借款                                            411,200   464,718   522,860   530,672   519,601",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 4,
+        "quote": "所得税                               (1,028)     (1,289)     (1,836)     (1,980)     (2,142) 其他负债                                       189,966   209,528   230,343   228,258   226,405",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 4,
+        "quote": "少数股东损益                        (276)      (292)      (319)      (319)      (319) 总负债                                         1,381,333  1,526,448  1,680,849  1,834,508  2,012,847",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 4,
+        "quote": "调整后净利润                    11,513    12,128    12,997    14,085    15,294 股东权益                                       131,694   137,127   148,362   158,302   169,089",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "12817",
+        "printed_tax_signed": "-1028",
+        "printed_minority_signed": "-276",
+        "printed_net_profit": "11513",
+        "calculated": "11513",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "13709",
+        "printed_tax_signed": "-1289",
+        "printed_minority_signed": "-292",
+        "printed_net_profit": "12128",
+        "calculated": "12128",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "15152",
+        "printed_tax_signed": "-1836",
+        "printed_minority_signed": "-319",
+        "printed_net_profit": "12997",
+        "calculated": "12997",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "16384",
+        "printed_tax_signed": "-1980",
+        "printed_minority_signed": "-319",
+        "printed_net_profit": "14085",
+        "calculated": "14085",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "17754",
+        "printed_tax_signed": "-2142",
+        "printed_minority_signed": "-319",
+        "printed_net_profit": "15294",
+        "calculated": "15293",
+        "printed_minus_calculated": "1",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "8e6518aa18ac20931df1bcededbefec1067f38c3336d9153f3e1ef671d546bb4"
+  },
+  {
+    "report_id": "8602365",
+    "company": "常熟银行",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": true,
+    "adjustment_reconciliation_unknown": true,
+    "reason": "知道本篇列的是调整后净利润；未来FY26E–FY28E可由税前、税费及少数损益对应，但FY24A及FY25A分别残差171/174百万元，不能称全部历史分配链复算通过。全文未列该历史调整的项目/金额；同表报告EPS与调整EPS不同。这是调整桥未展示，并无直接证据证明历史股东层级换成集团层级。若总规则接受同一行跨年语义，则可解释为少数损益分配后的调整利润而不计层级未知；本轮统一规则以同一行跨年指标语义和未来分配链锚定其股东分配后属性，因此主unknown=false；仅另列调整桥未公开。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后税前利润                      4,845     5,315     5,866     6,433     7,102 借款                                                  28,058    36,363    32,109    42,699    57,763",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 4,
+        "quote": "所得税                                  (772)     (851)     (940)    (1,031)    (1,138) 其他负债                                             12,524    11,571    14,508    15,234    16,123",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 4,
+        "quote": "少数股东损益                          (260)     (245)     (258)     (258)     (258) 总负债                                              335,913  369,618  394,199  437,597  487,903",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 4,
+        "quote": "调整后净利润                        3,984     4,393     4,668     5,145     5,706 股东权益                                             28,648    31,380    36,033    39,683    44,242",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      },
+      {
+        "page": 4,
+        "quote": "报告的每股收益 0.89 0.97 1.02 1.10 1.22；调整后每股收益 0.93 1.01 1.02 1.10 1.22",
+        "explanation": "历史列确有报告/调整口径差异，未来相同；不可凭EPS×股数替代缺失调整项目。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "4845",
+        "printed_tax_signed": "-772",
+        "printed_minority_signed": "-260",
+        "printed_net_profit": "3984",
+        "calculated": "3813",
+        "printed_minus_calculated": "171",
+        "rounding_interval_compatible": false,
+        "ownership_explained_by_numerical_chain": false,
+        "explanation": "171/174百万元远超各整数项舍入区间，没有列出的调整桥可还原此数。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "5315",
+        "printed_tax_signed": "-851",
+        "printed_minority_signed": "-245",
+        "printed_net_profit": "4393",
+        "calculated": "4219",
+        "printed_minus_calculated": "174",
+        "rounding_interval_compatible": false,
+        "ownership_explained_by_numerical_chain": false,
+        "explanation": "171/174百万元远超各整数项舍入区间，没有列出的调整桥可还原此数。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "5866",
+        "printed_tax_signed": "-940",
+        "printed_minority_signed": "-258",
+        "printed_net_profit": "4668",
+        "calculated": "4668",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "6433",
+        "printed_tax_signed": "-1031",
+        "printed_minority_signed": "-258",
+        "printed_net_profit": "5145",
+        "calculated": "5144",
+        "printed_minus_calculated": "1",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后净利润",
+        "printed_pre_tax": "7102",
+        "printed_tax_signed": "-1138",
+        "printed_minority_signed": "-258",
+        "printed_net_profit": "5706",
+        "calculated": "5706",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "59e88784d927b17b7ce407f5ae4be80246af567ed9c3caf0d48b7e8dd5adb2d0",
+    "row_ownership_ambiguity": "未找到不同股东层级的直接反证；历史因缺调整桥而不满足逐列数值闭合，但这不是股东层级反证。原表同一调整后净利行处在少数股东损益之后，未来列能闭合，是支持全年同一股东分配后指标的语义证据；按主汇总已确定规则，该证据可解释历史股东分配后口径，主unknown=false。",
+    "unknown_if_accept_same_row_ownership_semantics": false,
+    "alternative_supported_classification": "分摊少数损益后的调整利润；历史调整桥未展示，不能按普通归母使用。"
+  },
+  {
+    "report_id": "16273011",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "本篇p3摘要与p10五年损益表调整后净利润同数，FY24A至FY28E逐年完整税项/少数损益链闭合。p7的2025年1季度调整后净利只写同比约10%及剔除股权激励后约30%，没有单列季度净利金额，不能把这些增长率算新的未知利润金额。",
+    "evidence": [
+      {
+        "page": 10,
+        "quote": "调整后的税前利润                        761    760   1,023   1,188   1,353 融资活动现金流                                    (431)    (312)    (157)    (183)    (209)",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 10,
+        "quote": "所得税                                           (93)     (90)    (121)    (141)    (160)   其中：支付的股息                             (159)    (248)    (151)    (178)    (204)",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 10,
+        "quote": "少数股东损益                                   (63)     (60)     (60)     (60)     (60)   其中：发行股份数/(回购数)                                -           -           -           -           -",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 10,
+        "quote": "调整后的净利润                          605    610    842    987   1,133   其中：发行的净债务/(偿还额)                (152)    (106)      0      0      0",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      },
+      {
+        "page": 7,
+        "quote": "2025年1季度扣除非经常性项目的调整后净利润同比增长约10%，剔除股权激励费用后同比增长约30%",
+        "explanation": "季度只报增长率，未报绝对净利金额。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 10,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "761",
+        "printed_tax_signed": "-93",
+        "printed_minority_signed": "-63",
+        "printed_net_profit": "605",
+        "calculated": "605",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 10,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "760",
+        "printed_tax_signed": "-90",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "610",
+        "calculated": "610",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 10,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1023",
+        "printed_tax_signed": "-121",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "842",
+        "calculated": "842",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 10,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1188",
+        "printed_tax_signed": "-141",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "987",
+        "calculated": "987",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 10,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1353",
+        "printed_tax_signed": "-160",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "1133",
+        "calculated": "1133",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "4649432f81ec9388c0bc91433ce5e67cc23778079723c9c9b468b7c0096e7b68"
+  },
+  {
+    "report_id": "19918319",
+    "company": "龙佰集团",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "本篇p2摘要与p4五年损益表调整后净利润同数；全部历史和预测位于少数损益之后，逐列复算只有FY24A差1百万元，原印整数精度区间可容纳。正文仅称盈利预期同比增速，未另给裸名季度净利金额。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后的税前利润                        2,912    1,578    2,779    2,982    3,190 融资活动现金流                                   (1,209)    338  (2,856)  (3,032)  (3,213)",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 4,
+        "quote": "所得税                                       (672)    (396)    (697)    (748)    (800)   其中：支付的股息                           (2,945)  (1,982)  (2,455)  (2,630)  (2,811)",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 4,
+        "quote": "少数股东损益                                  (72)      63      64      66      68   其中：发行股份数/(回购数)                               -           -           -           -           -",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 4,
+        "quote": "调整后的净利润                          2,169    1,245    2,146    2,300    2,458   其中：发行的净债务/(偿还额)             13,754  14,037      0      0      0",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2912",
+        "printed_tax_signed": "-672",
+        "printed_minority_signed": "-72",
+        "printed_net_profit": "2169",
+        "calculated": "2168",
+        "printed_minus_calculated": "1",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1578",
+        "printed_tax_signed": "-396",
+        "printed_minority_signed": "63",
+        "printed_net_profit": "1245",
+        "calculated": "1245",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2779",
+        "printed_tax_signed": "-697",
+        "printed_minority_signed": "64",
+        "printed_net_profit": "2146",
+        "calculated": "2146",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2982",
+        "printed_tax_signed": "-748",
+        "printed_minority_signed": "66",
+        "printed_net_profit": "2300",
+        "calculated": "2300",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "3190",
+        "printed_tax_signed": "-800",
+        "printed_minority_signed": "68",
+        "printed_net_profit": "2458",
+        "calculated": "2458",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "30cc4d7a1e237a3bb86f91045f842be40e69d0cdad734115ca681835c6aa4f4e"
+  },
+  {
+    "report_id": "19919091",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "本篇p2摘要与p4五年损益表调整后净利润同数，全部年度逐列税项/少数损益链闭合。p1提到2026Q3净利润同比+16%、净利率12%，但没有单列该季度净利润金额；8,500万和2,300万明确为费用增额，不能误当净利润。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后的税前利润                        761    760    961   1,284   1,504 融资活动现金流                                    (431)    (312)    (147)    (198)    (233)",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 4,
+        "quote": "所得税                                           (93)     (90)    (114)    (152)    (178)   其中：支付的股息                             (159)    (248)    (142)    (193)    (228)",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 4,
+        "quote": "少数股东损益                                   (63)     (60)     (60)     (60)     (60)   其中：发行股份数/(回购数)                                -           -           -           -           -",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 4,
+        "quote": "调整后的净利润                          605    610    787   1,072   1,266   其中：发行的净债务/(偿还额)                (152)    (106)      0      0      0",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      },
+      {
+        "page": 1,
+        "quote": "净利润同比增幅仅为16%；股权激励以及整合SDI造成管理费用增加8,500万元，财务费用因汇兑损失而增加2,300万元",
+        "explanation": "净利同比只有比例；两笔万元金额是费用，不构成另一个净利润金额。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "761",
+        "printed_tax_signed": "-93",
+        "printed_minority_signed": "-63",
+        "printed_net_profit": "605",
+        "calculated": "605",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "760",
+        "printed_tax_signed": "-90",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "610",
+        "calculated": "610",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "961",
+        "printed_tax_signed": "-114",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "787",
+        "calculated": "787",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1284",
+        "printed_tax_signed": "-152",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "1072",
+        "calculated": "1072",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1504",
+        "printed_tax_signed": "-178",
+        "printed_minority_signed": "-60",
+        "printed_net_profit": "1266",
+        "calculated": "1266",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "516fc2267c0264f9de7084dc570c8118e70b123826833e12cdd08703fb1592ee"
+  },
+  {
+    "report_id": "19920119",
+    "company": "中国中免",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "本篇p3摘要与p5完整五年损益表调整后净利润同数，全部历史和预测逐列可与税项/少数损益对应，FY27E差1百万元在整数原印精度内。p1“大中华地区DFS...今年迄今盈利约5,000万元”是明确指定DFS业务的另一主体/业务整合收益，不是上市公司净利润额，应另记主体而不混入公司归母判断。",
+    "evidence": [
+      {
+        "page": 5,
+        "quote": "调整后的税前利润                       6,148    5,307    6,303    6,822    7,290 融资活动现金流                                  (4,367)  (3,182)   (1,761)  (1,918)  (2,061)",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 5,
+        "quote": "所得税                                      (1,286)  (1,618)  (1,576)  (1,705)  (1,823)   其中：支付的股息                          (3,556)  (3,101)   (1,761)  (1,918)  (2,061)",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 5,
+        "quote": "少数股东损益                               (595)    (103)    (378)    (380)    (377)   其中：发行股份数/(回购数)                 16     95       0      0      0",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 5,
+        "quote": "调整后的净利润                          4,267    3,586    4,349    4,736    5,090   其中：发行的净债务/(偿还额)                 (83)    398       0      0      0",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      },
+      {
+        "page": 1,
+        "quote": "大中华地区DFS整合好于预期，该业务已实现盈利（今年迄今盈利约为5,000万元）",
+        "explanation": "这笔明确归属DFS业务，不与中国中免上市公司整体调整后利润金额混为一行。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 5,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "6148",
+        "printed_tax_signed": "-1286",
+        "printed_minority_signed": "-595",
+        "printed_net_profit": "4267",
+        "calculated": "4267",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 5,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "5307",
+        "printed_tax_signed": "-1618",
+        "printed_minority_signed": "-103",
+        "printed_net_profit": "3586",
+        "calculated": "3586",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 5,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "6303",
+        "printed_tax_signed": "-1576",
+        "printed_minority_signed": "-378",
+        "printed_net_profit": "4349",
+        "calculated": "4349",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 5,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "6822",
+        "printed_tax_signed": "-1705",
+        "printed_minority_signed": "-380",
+        "printed_net_profit": "4736",
+        "calculated": "4737",
+        "printed_minus_calculated": "-1",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 5,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "7290",
+        "printed_tax_signed": "-1823",
+        "printed_minority_signed": "-377",
+        "printed_net_profit": "5090",
+        "calculated": "5090",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "aecd9ff70c3337d854b42d62765a8b64d7296dfa45a8b20a8d1a2502e290e988"
+  },
+  {
+    "report_id": "19920698",
+    "company": "康龙化成",
+    "broker": "摩根大通",
+    "suggested_unknown": false,
+    "metric_family_known": true,
+    "shareholder_layer_unknown": false,
+    "original_profit_meaning_unresolved": false,
+    "unresolved_any_relevant_profit": false,
+    "adjustment_reconciliation_missing": false,
+    "adjustment_reconciliation_unknown": false,
+    "reason": "本篇p2摘要与p4五年损益表调整后净利润同数；少数股东损益为正数，表示按原表带符号加项处理，全部历史和预测可闭合/原印舍入相容。p1只给调整后净利复合增速21%，没有另给需要判断的季度净利金额。",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "调整后的税前利润                      2,091   1,913    2,323    2,941    3,677 融资活动现金流                                  (4,797)     377   1,274     1,956   1,368",
+        "explanation": "原印调整后税前利润，取左侧本公司5个财年列，不混入右栏资产负债数。"
+      },
+      {
+        "page": 4,
+        "quote": "所得税                                     (377)   (358)    (441)    (559)    (699)   其中：支付的股息                           (405)     (375)   (210)      (476)   (599)",
+        "explanation": "税费保留括号负号。"
+      },
+      {
+        "page": 4,
+        "quote": "少数股东损益                           79    109      94     119     149   其中：发行股份数/(回购数)                  0       0      0        0      0",
+        "explanation": "这是损益表当期少数股东损益，不是右栏少数股东权益余额。"
+      },
+      {
+        "page": 4,
+        "quote": "调整后的净利润                         1,793   1,664    1,976    2,502    3,127   其中：发行的净债务/(偿还额)             (3,771)    1,096   1,000     2,000   1,500",
+        "explanation": "原印调整后净利润位于少数损益行之后；这只能支持调整后股东利润，不能自动变普通归母。"
+      }
+    ],
+    "all_period_allocation_proofs": [
+      {
+        "period_printed": "FY24A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2091",
+        "printed_tax_signed": "-377",
+        "printed_minority_signed": "79",
+        "printed_net_profit": "1793",
+        "calculated": "1793",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY25A",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "1913",
+        "printed_tax_signed": "-358",
+        "printed_minority_signed": "109",
+        "printed_net_profit": "1664",
+        "calculated": "1664",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY26E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2323",
+        "printed_tax_signed": "-441",
+        "printed_minority_signed": "94",
+        "printed_net_profit": "1976",
+        "calculated": "1976",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY27E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "2941",
+        "printed_tax_signed": "-559",
+        "printed_minority_signed": "119",
+        "printed_net_profit": "2502",
+        "calculated": "2501",
+        "printed_minus_calculated": "1",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      },
+      {
+        "period_printed": "FY28E",
+        "physical_page": 4,
+        "unit": "百万元",
+        "original_label": "调整后的净利润",
+        "printed_pre_tax": "3677",
+        "printed_tax_signed": "-699",
+        "printed_minority_signed": "149",
+        "printed_net_profit": "3127",
+        "calculated": "3127",
+        "printed_minus_calculated": "0",
+        "rounding_interval_compatible": true,
+        "ownership_explained_by_numerical_chain": true,
+        "explanation": "每个整数输入和输出均保留各自半单位舍入区间；兼容不等于把差额任意改成零。"
+      }
+    ],
+    "adjusted_metric_not_standard_parent": true,
+    "reviewed_at": "2026-12-02",
+    "pdf_sha256": "fba2488af35eefee60a8cfaacefe3bb1b8e587a18d0db7584c79951b2984c292"
+  }
+]

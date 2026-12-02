@@ -1,0 +1,70 @@
+{
+  "sha256": "b94a443f7ff698992702dfa640ccd67c39e1726882bd8126f53fb26893541859",
+  "sheets": [
+    {
+      "sheet": "机构用法",
+      "rows": 68,
+      "columns": 12,
+      "cells_checked": 828
+    },
+    {
+      "sheet": "已确认作者用法",
+      "rows": 104,
+      "columns": 15,
+      "cells_checked": 1575
+    },
+    {
+      "sheet": "仍未确认",
+      "rows": 127,
+      "columns": 12,
+      "cells_checked": 1536
+    },
+    {
+      "sheet": "逐篇结论",
+      "rows": 202,
+      "columns": 12,
+      "cells_checked": 2436
+    },
+    {
+      "sheet": "原文与计算",
+      "rows": 673,
+      "columns": 17,
+      "cells_checked": 11458
+    },
+    {
+      "sheet": "跨篇对照原文",
+      "rows": 28,
+      "columns": 10,
+      "cells_checked": 290
+    },
+    {
+      "sheet": "机构按月",
+      "rows": 130,
+      "columns": 7,
+      "cells_checked": 917
+    },
+    {
+      "sheet": "作者按月",
+      "rows": 178,
+      "columns": 8,
+      "cells_checked": 1432
+    },
+    {
+      "sheet": "署名未连接身份",
+      "rows": 158,
+      "columns": 9,
+      "cells_checked": 1431
+    },
+    {
+      "sheet": "无目标公司利润金额",
+      "rows": 68,
+      "columns": 8,
+      "cells_checked": 552
+    }
+  ],
+  "hyperlinks_checked": 1428,
+  "distinct_local_PDFs_checked": 293,
+  "all_cells_match": true,
+  "string_amounts_and_identifiers_preserved": true,
+  "background_fills_added": false
+}

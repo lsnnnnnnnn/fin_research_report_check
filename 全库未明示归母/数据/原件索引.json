@@ -1,0 +1,2932 @@
+{
+  "8": {
+    "report_id": "8",
+    "company": "思源电气",
+    "broker": "高盛",
+    "report_date": "2026-06-17",
+    "path": "全库未明示归母/原件/8.pdf",
+    "sha256": "dc4ce0b2a555bb9fe2bf9f25279e3a94a50c32e75d2aec8db3df2d5b8b34049d",
+    "bytes": 437889,
+    "purpose": "保留报告"
+  },
+  "9": {
+    "report_id": "9",
+    "company": "亿纬锂能",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-15",
+    "path": "全库未明示归母/原件/9.pdf",
+    "sha256": "32b61ffa2f4a479aba7d3fdb0b9aa79771b36cf3dc67529941562bf5475e7bec",
+    "bytes": 348310,
+    "purpose": "保留报告"
+  },
+  "34": {
+    "report_id": "34",
+    "company": "春风动力",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-15",
+    "path": "全库未明示归母/原件/34.pdf",
+    "sha256": "f6be74f0c7e8d8fb6bc46f2416234cb2e1ae3d639c9fd38bcb5800510ccf1f32",
+    "bytes": 353124,
+    "purpose": "保留报告"
+  },
+  "44": {
+    "report_id": "44",
+    "company": "绿联科技",
+    "broker": "国海证券",
+    "report_date": "2026-06-16",
+    "path": "全库未明示归母/原件/44.pdf",
+    "sha256": "6c9b921779953f9ebfdd5c92b5b82d665043b445b51fd97e592faa8001b1c2c1",
+    "bytes": 1025081,
+    "purpose": "保留报告"
+  },
+  "112": {
+    "report_id": "112",
+    "company": "华勤技术",
+    "broker": "摩根大通",
+    "report_date": "2026-06-24",
+    "path": "全库未明示归母/原件/112.pdf",
+    "sha256": "7bb4abcfdd8d238b0e48c63a9600ef4cb359a95b104adfe3604274fa854e750c",
+    "bytes": 794147,
+    "purpose": "保留报告"
+  },
+  "117": {
+    "report_id": "117",
+    "company": "三未信安",
+    "broker": "国投证券",
+    "report_date": "2026-06-25",
+    "path": "原件/05_归母未定/三未信安_国投证券_117.pdf",
+    "sha256": "19a095cc82efd723eaaf44ba50cbc197a2503f58e2b99436b7e983bed5355199",
+    "bytes": 543627,
+    "purpose": "保留报告"
+  },
+  "202": {
+    "report_id": "202",
+    "company": "科士达",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-25",
+    "path": "全库未明示归母/原件/202.pdf",
+    "sha256": "a5ce0410dc79d5a009ed1a729d529589f3654790dd119509c45c34fee3878ea8",
+    "bytes": 388622,
+    "purpose": "保留报告"
+  },
+  "203": {
+    "report_id": "203",
+    "company": "龙佰集团",
+    "broker": "摩根大通",
+    "report_date": "2026-06-25",
+    "path": "全库未明示归母/原件/203.pdf",
+    "sha256": "924767f83092c35ca04c4011a2cb3d19478e035cc3c74439a239c2a53badc125",
+    "bytes": 804238,
+    "purpose": "保留报告"
+  },
+  "210": {
+    "report_id": "210",
+    "company": "常熟银行",
+    "broker": "摩根大通",
+    "report_date": "2026-06-25",
+    "path": "全库未明示归母/原件/210.pdf",
+    "sha256": "5d64f6fc4f0268830f3ee37c1084fed060015e4055f9d1e1e5a8a89fd0d0360d",
+    "bytes": 781090,
+    "purpose": "保留报告"
+  },
+  "215": {
+    "report_id": "215",
+    "company": "三孚股份",
+    "broker": "环球富盛",
+    "report_date": "2026-06-26",
+    "path": "全库未明示归母/原件/215.pdf",
+    "sha256": "c1d3a1e5be04492d7b6309342b4c6da96bde5e1b6449dbc43d6652f432eb8eb2",
+    "bytes": 445511,
+    "purpose": "保留报告"
+  },
+  "218": {
+    "report_id": "218",
+    "company": "九号公司",
+    "broker": "高盛",
+    "report_date": "2026-06-26",
+    "path": "全库未明示归母/原件/218.pdf",
+    "sha256": "03103b54a5bef04f3cae1192bf04f693092435c59a97984050d76d16eecfe4c1",
+    "bytes": 306321,
+    "purpose": "保留报告"
+  },
+  "229": {
+    "report_id": "229",
+    "company": "鼎捷数智",
+    "broker": "国投证券",
+    "report_date": "2026-06-18",
+    "path": "原件/03_归属推定/鼎捷数智_国投证券_229.pdf",
+    "sha256": "9f264ba86786fd95d4f023c47c7ebf896aebc1650a8bb86749177492e3a9cd2f",
+    "bytes": 414964,
+    "purpose": "保留报告"
+  },
+  "241": {
+    "report_id": "241",
+    "company": "华域汽车",
+    "broker": "高盛",
+    "report_date": "2026-06-22",
+    "path": "全库未明示归母/原件/241.pdf",
+    "sha256": "64833628de153325020f64edf7c7e669200b9cb98afe3f556d818bad5a99faa7",
+    "bytes": 328114,
+    "purpose": "保留报告"
+  },
+  "285": {
+    "report_id": "285",
+    "company": "键邦股份",
+    "broker": "国投证券",
+    "report_date": "2026-06-20",
+    "path": "原件/03_归属推定/键邦股份_国投证券_285.pdf",
+    "sha256": "4a1a2b350f448fd40f15e9f5fe3f17eb77acbfdb268b0d414e14c5a10aff82dd",
+    "bytes": 443546,
+    "purpose": "保留报告"
+  },
+  "294": {
+    "report_id": "294",
+    "company": "阳光电源",
+    "broker": "摩根士丹利",
+    "report_date": "2026-06-18",
+    "path": "全库未明示归母/原件/294.pdf",
+    "sha256": "e670989bfebbe756c9cf01b3a7feb2f081536f7327c77112563a7af5b1ba7be4",
+    "bytes": 684591,
+    "purpose": "保留报告"
+  },
+  "296": {
+    "report_id": "296",
+    "company": "海油工程",
+    "broker": "摩根大通",
+    "report_date": "2026-06-18",
+    "path": "全库未明示归母/原件/296.pdf",
+    "sha256": "820da085229aa99ff6f19c86d66e49378f73507ce3f564996114369f94428750",
+    "bytes": 783182,
+    "purpose": "保留报告"
+  },
+  "297": {
+    "report_id": "297",
+    "company": "长电科技",
+    "broker": "摩根大通",
+    "report_date": "2026-06-16",
+    "path": "全库未明示归母/原件/297.pdf",
+    "sha256": "da53865788115c495d3541924cca2fd87a9f377f44fc8545d3f9daf51743f5e2",
+    "bytes": 982138,
+    "purpose": "保留报告"
+  },
+  "343": {
+    "report_id": "343",
+    "company": "比亚迪",
+    "broker": "杰弗瑞",
+    "report_date": "2026-06-25",
+    "path": "全库未明示归母/原件/343.pdf",
+    "sha256": "d7eff12f52c7f9bf856ba5656f140b7759b7993417f0b7f84f325db83f39d075",
+    "bytes": 4401226,
+    "purpose": "保留报告"
+  },
+  "377": {
+    "report_id": "377",
+    "company": "德邦股份",
+    "broker": "汇丰前海证券",
+    "report_date": "2026-06-23",
+    "path": "全库未明示归母/原件/377.pdf",
+    "sha256": "1f3a1d0849705a8166214a93f0a37a4d6fc6847f6de64ff1aa3211fd0d61c1ef",
+    "bytes": 453543,
+    "purpose": "保留报告"
+  },
+  "396": {
+    "report_id": "396",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-26",
+    "path": "全库未明示归母/原件/396.pdf",
+    "sha256": "ba78f19c25a68ef5702739adf0c8180a5f29242e23a96583fbb3f1bdb12dc388",
+    "bytes": 356699,
+    "purpose": "保留报告"
+  },
+  "425": {
+    "report_id": "425",
+    "company": "艾德生物",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/425.pdf",
+    "sha256": "62bd6b5107aaf29f0af6e71c0bfee34af35b1377c88a80d1bea6326505b9b34b",
+    "bytes": 354522,
+    "purpose": "保留报告"
+  },
+  "426": {
+    "report_id": "426",
+    "company": "金域医学",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/426.pdf",
+    "sha256": "96ef7baaab68f76e97739188ffd6b0cf835da97ffe5d26a35454aa784cce5fd3",
+    "bytes": 358166,
+    "purpose": "保留报告"
+  },
+  "451": {
+    "report_id": "451",
+    "company": "爱尔眼科",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-30",
+    "path": "全库未明示归母/原件/451.pdf",
+    "sha256": "cf421bc621f0570e5e632cedb35b30e125992340b3f26489a00142ceb03d3b75",
+    "bytes": 403076,
+    "purpose": "保留报告"
+  },
+  "471": {
+    "report_id": "471",
+    "company": "雅克科技",
+    "broker": "中信建投",
+    "report_date": "2026-07-06",
+    "path": "原件/05_归母未定/雅克科技_中信建投_471.pdf",
+    "sha256": "68b800252bfe0af9c5037e480afdddca67bc68c426ddda3661638691d6e384ee",
+    "bytes": 843583,
+    "purpose": "保留报告"
+  },
+  "514": {
+    "report_id": "514",
+    "company": "爱博医疗",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/514.pdf",
+    "sha256": "f62b22039c50faec8c88a796bdcf28c0e1b0cbfaf6e2cdf061f521392a77523f",
+    "bytes": 621569,
+    "purpose": "保留报告"
+  },
+  "515": {
+    "report_id": "515",
+    "company": "福耀玻璃",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/515.pdf",
+    "sha256": "b50beb7d5201c739a5b2fa786592d0a749a4011d89341a0804b238cea6f0ecca",
+    "bytes": 387339,
+    "purpose": "保留报告"
+  },
+  "516": {
+    "report_id": "516",
+    "company": "大参林",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/516.pdf",
+    "sha256": "7e3a0396f9008065cab9e617324276c39024e1af47c11e3760b330c5ca2ffd31",
+    "bytes": 394031,
+    "purpose": "保留报告"
+  },
+  "517": {
+    "report_id": "517",
+    "company": "光峰科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-03",
+    "path": "全库未明示归母/原件/517.pdf",
+    "sha256": "2063a85b9f815619bb93b54bb9a217b5f62ac1613c07d4eff52ca6a9838354eb",
+    "bytes": 328604,
+    "purpose": "保留报告"
+  },
+  "534": {
+    "report_id": "534",
+    "company": "银轮股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/534.pdf",
+    "sha256": "a1263454e2d4a1dcd656ee1f659cfe1a61bb52172c66589619ee3d18247f26eb",
+    "bytes": 6273900,
+    "purpose": "保留报告"
+  },
+  "535": {
+    "report_id": "535",
+    "company": "华海药业",
+    "broker": "高盛",
+    "report_date": "2026-07-06",
+    "path": "原件/05_归母未定/华海药业_高盛_535.pdf",
+    "sha256": "c66f2bee05e66e869de797ceb3de4b1bd79deacafda4bc229aec18d14cfad6ae",
+    "bytes": 350411,
+    "purpose": "保留报告"
+  },
+  "600": {
+    "report_id": "600",
+    "company": "松发股份",
+    "broker": "高盛",
+    "report_date": "2026-07-08",
+    "path": "全库未明示归母/原件/600.pdf",
+    "sha256": "77a6dbf53c57eb31c5ecf00b37ed8342306858e0937db009f6eae831377324e9",
+    "bytes": 743416,
+    "purpose": "保留报告"
+  },
+  "603": {
+    "report_id": "603",
+    "company": "中国中免",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-07",
+    "path": "全库未明示归母/原件/603.pdf",
+    "sha256": "46f2f76eb20009027c2a3251387364a1e124cfe717480df54153eb7f0cf6862a",
+    "bytes": 381356,
+    "purpose": "保留报告"
+  },
+  "655": {
+    "report_id": "655",
+    "company": "科达利",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-16",
+    "path": "全库未明示归母/原件/655.pdf",
+    "sha256": "5e07287f281590a73797071ac6694067fbdc6a132a210725b1d417a3c0395f8e",
+    "bytes": 357944,
+    "purpose": "保留报告"
+  },
+  "703": {
+    "report_id": "703",
+    "company": "徐工机械",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-26",
+    "path": "全库未明示归母/原件/703.pdf",
+    "sha256": "636da7b257bcaea63eee8298f054eee9dc4cee5c5a97ff2cb20d321ecf443575",
+    "bytes": 390678,
+    "purpose": "保留报告"
+  },
+  "729": {
+    "report_id": "729",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/729.pdf",
+    "sha256": "b24e51c6c8cf096581d1bf4bd83822325033acc9e33a99e9bb45f455bf587783",
+    "bytes": 870298,
+    "purpose": "保留报告"
+  },
+  "800": {
+    "report_id": "800",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-07",
+    "path": "全库未明示归母/原件/800.pdf",
+    "sha256": "e1a66447e3d958b8579ce52d9ef4eb828ca18f43f7219e9f736aef5b816db247",
+    "bytes": 358579,
+    "purpose": "保留报告"
+  },
+  "801": {
+    "report_id": "801",
+    "company": "大秦铁路",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-07",
+    "path": "全库未明示归母/原件/801.pdf",
+    "sha256": "5f2e2686b4eda1d3466ff3c185d88f2fc512cda5d5617443c8db182b2059794b",
+    "bytes": 352648,
+    "purpose": "保留报告"
+  },
+  "895": {
+    "report_id": "895",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-08",
+    "path": "全库未明示归母/原件/895.pdf",
+    "sha256": "ff98002dc849cad8176b055f4475460c19df2dca91200f78f1bd64d5f644256f",
+    "bytes": 407069,
+    "purpose": "保留报告"
+  },
+  "903": {
+    "report_id": "903",
+    "company": "璞泰来",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-08",
+    "path": "全库未明示归母/原件/903.pdf",
+    "sha256": "82d7b90143f1352311af3d60d3223bb80069f296077d685bbec4c23f6bc005d7",
+    "bytes": 396311,
+    "purpose": "保留报告"
+  },
+  "906": {
+    "report_id": "906",
+    "company": "诺德股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-12",
+    "path": "全库未明示归母/原件/906.pdf",
+    "sha256": "934944a7d3bb1dd39c30806f1e853ce3cfa484aecf5a505163ff50adf27e9537",
+    "bytes": 356681,
+    "purpose": "保留报告"
+  },
+  "924": {
+    "report_id": "924",
+    "company": "蓝晓科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-09",
+    "path": "全库未明示归母/原件/924.pdf",
+    "sha256": "c99689b169436a9e1b3a13902725a47fdf7b98710865fd38b68bef5e0ca714d0",
+    "bytes": 4118122,
+    "purpose": "保留报告"
+  },
+  "1049": {
+    "report_id": "1049",
+    "company": "绿联科技",
+    "broker": "国海证券",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1049.pdf",
+    "sha256": "ac8f180b4a4293096d22b6ff578c0a39e89ba5364e923c908871ef658de307b7",
+    "bytes": 652676,
+    "purpose": "保留报告"
+  },
+  "1054": {
+    "report_id": "1054",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-10",
+    "path": "全库未明示归母/原件/1054.pdf",
+    "sha256": "403665b78e0dc55abcfe3943167afd4de04c817752d03d74eb71e5c2b5cc08e3",
+    "bytes": 358391,
+    "purpose": "保留报告"
+  },
+  "1103": {
+    "report_id": "1103",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-02",
+    "path": "全库未明示归母/原件/1103.pdf",
+    "sha256": "beb1872603ba0372586c88272fc641d74c4bb398707f7c3f5e6f52b187819a75",
+    "bytes": 367920,
+    "purpose": "保留报告"
+  },
+  "1121": {
+    "report_id": "1121",
+    "company": "海光信息",
+    "broker": "摩根士丹利",
+    "report_date": "2026-07-03",
+    "path": "全库未明示归母/原件/1121.pdf",
+    "sha256": "07afce0e12dae7d94c6514c52888b3a9996e35d2c29e742802fca4d845bd944d",
+    "bytes": 1046614,
+    "purpose": "保留报告"
+  },
+  "1192": {
+    "report_id": "1192",
+    "company": "本钢板材",
+    "broker": "中国资本市场研究院",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1192.pdf",
+    "sha256": "19284bd84d1a41c8b0a0f132cf9c2792c20df1263e12a7c3f67a659732deb169",
+    "bytes": 238800,
+    "purpose": "保留报告"
+  },
+  "1195": {
+    "report_id": "1195",
+    "company": "国轩高科",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1195.pdf",
+    "sha256": "2056fd4ac6859eb9933ce2f6d237a31fe0b504516d56dbb84440aaf0a86338e0",
+    "bytes": 348271,
+    "purpose": "保留报告"
+  },
+  "1196": {
+    "report_id": "1196",
+    "company": "科华数据",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1196.pdf",
+    "sha256": "299e32ebabcbf38fc39cff2bf6d0b3c1913803b10cae89bb26912889afd3dbb3",
+    "bytes": 382239,
+    "purpose": "保留报告"
+  },
+  "1197": {
+    "report_id": "1197",
+    "company": "玲珑轮胎",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1197.pdf",
+    "sha256": "842a468db7642d47893efb4dec157ec57da0e54dcb0f189696d8b46a0810cd24",
+    "bytes": 353595,
+    "purpose": "保留报告"
+  },
+  "1200": {
+    "report_id": "1200",
+    "company": "通威股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-14",
+    "path": "全库未明示归母/原件/1200.pdf",
+    "sha256": "443fb68f303c28ec10dc96f5e69e80a8562280097dc2af0935c2dd1b234d25ab",
+    "bytes": 380317,
+    "purpose": "保留报告"
+  },
+  "1219": {
+    "report_id": "1219",
+    "company": "金域医学",
+    "broker": "高盛",
+    "report_date": "2026-07-14",
+    "path": "原件/05_归母未定/金域医学_高盛_1219.pdf",
+    "sha256": "0e908a527cb5fc8a088ca2066bcf8d4d6b104931b7577eaa1c7926c156367727",
+    "bytes": 355907,
+    "purpose": "保留报告"
+  },
+  "1241": {
+    "report_id": "1241",
+    "company": "甘李药业",
+    "broker": "高盛",
+    "report_date": "2026-06-30",
+    "path": "全库未明示归母/原件/1241.pdf",
+    "sha256": "253046c87102c8722f2553ed284d1c44e369718bcf868fe5e29e1386265d262a",
+    "bytes": 359109,
+    "purpose": "保留报告"
+  },
+  "1319": {
+    "report_id": "1319",
+    "company": "迈瑞医疗",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/1319.pdf",
+    "sha256": "e6640ad6aa3d483ae607a7f69f41d52dc8a4b4c0be630daf288af8db7e05f87c",
+    "bytes": 363169,
+    "purpose": "保留报告"
+  },
+  "1320": {
+    "report_id": "1320",
+    "company": "新产业",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/1320.pdf",
+    "sha256": "da98f719530dfd19acc6a8b3e1d32b862a4aff2d0451334ca81aa04f99b39d69",
+    "bytes": 355622,
+    "purpose": "保留报告"
+  },
+  "1323": {
+    "report_id": "1323",
+    "company": "大参林",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/1323.pdf",
+    "sha256": "25e1f11382de3f2877a5ccf00848f203b772f57a42fbd22543f0c1b9cbf7fce3",
+    "bytes": 355589,
+    "purpose": "保留报告"
+  },
+  "1324": {
+    "report_id": "1324",
+    "company": "老百姓",
+    "broker": "高盛",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/原件/1324.pdf",
+    "sha256": "e60aa04abcf10e4ca2ae548360a5a75a47cecbdba92393c685bd415a69ec7c97",
+    "bytes": 355470,
+    "purpose": "保留报告"
+  },
+  "1366": {
+    "report_id": "1366",
+    "company": "立讯精密",
+    "broker": "摩根大通",
+    "report_date": "2026-06-26",
+    "path": "全库未明示归母/原件/1366.pdf",
+    "sha256": "e05f2d47c08c9cbfd0f6ea86e57f35fca18fe10014e801792bcd5df3d6c2dec9",
+    "bytes": 837465,
+    "purpose": "保留报告"
+  },
+  "1406": {
+    "report_id": "1406",
+    "company": "中欣氟材",
+    "broker": "环球富盛",
+    "report_date": "2026-06-15",
+    "path": "全库未明示归母/原件/1406.pdf",
+    "sha256": "4c4fdee7b2c1187a1a8ff2d2c3707ec9596271c9d7aafa0be1fa39ae0dde86b2",
+    "bytes": 492409,
+    "purpose": "保留报告"
+  },
+  "1427": {
+    "report_id": "1427",
+    "company": "洽洽食品",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-13",
+    "path": "全库未明示归母/原件/1427.pdf",
+    "sha256": "f825af5c8239272635fdfc3c05c3a657a2a172e2d8ba14108ca74db5efb72acb",
+    "bytes": 353039,
+    "purpose": "保留报告"
+  },
+  "1429": {
+    "report_id": "1429",
+    "company": "九号公司",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-13",
+    "path": "全库未明示归母/原件/1429.pdf",
+    "sha256": "c7d7210796ed8a2eacc91be9d0d806475ed3ad9e9c7546081eca1c2f8f5f5765",
+    "bytes": 753090,
+    "purpose": "保留报告"
+  },
+  "1437": {
+    "report_id": "1437",
+    "company": "大悦城",
+    "broker": "中信建投",
+    "report_date": "2026-07-16",
+    "path": "原件/05_归母未定/大悦城_中信建投_1437.pdf",
+    "sha256": "7bc3e119aa749cd59cf76293252b3412dbdd0349808abaf5d722b18a4a9a9b46",
+    "bytes": 575050,
+    "purpose": "保留报告"
+  },
+  "1532": {
+    "report_id": "1532",
+    "company": "三只松鼠",
+    "broker": "中信建投",
+    "report_date": "2026-06-14",
+    "path": "原件/05_归母未定/三只松鼠_中信建投_1532.pdf",
+    "sha256": "0e6f705fd7a48f773f2823c8555c97e39adcdf706acf0e3a0e6affcecd633a21",
+    "bytes": 593702,
+    "purpose": "保留报告"
+  },
+  "1533": {
+    "report_id": "1533",
+    "company": "仙乐健康",
+    "broker": "中信建投",
+    "report_date": "2026-06-14",
+    "path": "原件/05_归母未定/仙乐健康_中信建投_1533.pdf",
+    "sha256": "42c87952f935d7aeae3b5ac3ecb92ab208ee15757d041a5f201728c335ac3585",
+    "bytes": 644430,
+    "purpose": "保留报告"
+  },
+  "1559": {
+    "report_id": "1559",
+    "company": "杭华股份",
+    "broker": "环球富盛",
+    "report_date": "2026-06-12",
+    "path": "全库未明示归母/原件/1559.pdf",
+    "sha256": "ecfbb0c2a2066af48d230fe94af6c285a4f600613d406bf6e705da30a43f2931",
+    "bytes": 505467,
+    "purpose": "保留报告"
+  },
+  "1573": {
+    "report_id": "1573",
+    "company": "华润三九",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-15",
+    "path": "全库未明示归母/原件/1573.pdf",
+    "sha256": "319cd557a1c1922285df4eaad00a654797ba9f11ba4a3d53708f45dea37d51eb",
+    "bytes": 359075,
+    "purpose": "保留报告"
+  },
+  "1574": {
+    "report_id": "1574",
+    "company": "蓝晓科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-15",
+    "path": "全库未明示归母/原件/1574.pdf",
+    "sha256": "1806899961c11145152d894248460b0cb980f5a4f95a06eade86ffa9ce266d62",
+    "bytes": 394190,
+    "purpose": "保留报告"
+  },
+  "1576": {
+    "report_id": "1576",
+    "company": "隆基绿能",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-15",
+    "path": "全库未明示归母/原件/1576.pdf",
+    "sha256": "805d7e3e9f907ae819599f0f9f31bf7e58172b5c8be70534a314b92476aecf54",
+    "bytes": 379000,
+    "purpose": "保留报告"
+  },
+  "1577": {
+    "report_id": "1577",
+    "company": "中国中免",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-15",
+    "path": "全库未明示归母/原件/1577.pdf",
+    "sha256": "2147d96f7d3c9d5a19e465c107359c12ed4faf143fa658578c7a649c0ea99d19",
+    "bytes": 377338,
+    "purpose": "保留报告"
+  },
+  "1578": {
+    "report_id": "1578",
+    "company": "纽威股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-15",
+    "path": "全库未明示归母/原件/1578.pdf",
+    "sha256": "391fe43fdd9a522ef405fa7ab4a5bdc78131f6a44a9499adf7d766043dfaecb1",
+    "bytes": 725672,
+    "purpose": "保留报告"
+  },
+  "1579": {
+    "report_id": "1579",
+    "company": "宋城演艺",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-16",
+    "path": "全库未明示归母/原件/1579.pdf",
+    "sha256": "151d7bbf82853474e72b6bc25fb034401c7142286a09e5e9c944a3ce2fcdb881",
+    "bytes": 330107,
+    "purpose": "保留报告"
+  },
+  "1673": {
+    "report_id": "1673",
+    "company": "恩捷股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/1673.pdf",
+    "sha256": "242c2eeae8f73822e21a376171afc2d77a752b28061a81e7ab58a590254a1ff4",
+    "bytes": 357404,
+    "purpose": "保留报告"
+  },
+  "1674": {
+    "report_id": "1674",
+    "company": "三一重工",
+    "broker": "瑞银证券",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/1674.pdf",
+    "sha256": "f4293e37819440268aacf80c31ead561f0f8f849b723b6e29cb480b13e2d7ec0",
+    "bytes": 389521,
+    "purpose": "保留报告"
+  },
+  "1677": {
+    "report_id": "1677",
+    "company": "爱尔眼科",
+    "broker": "高盛",
+    "report_date": "2026-06-11",
+    "path": "全库未明示归母/原件/1677.pdf",
+    "sha256": "ac72a550e264c980d0dec5f7863f23cd01dcb36d3e21a876b3a9f58fc7802f60",
+    "bytes": 349435,
+    "purpose": "保留报告"
+  },
+  "1690": {
+    "report_id": "1690",
+    "company": "大金重工",
+    "broker": "高盛",
+    "report_date": "2026-06-12",
+    "path": "全库未明示归母/原件/1690.pdf",
+    "sha256": "027172a0c434a01afc62b427642c31621c7bc41cca60560f952a95687e70f5f1",
+    "bytes": 251480,
+    "purpose": "保留报告"
+  },
+  "1691": {
+    "report_id": "1691",
+    "company": "瑞达期货",
+    "broker": "国信证券",
+    "report_date": "2026-06-12",
+    "path": "全库未明示归母/原件/1691.pdf",
+    "sha256": "9d4e96a742a6ff1547b3051b4d4f82620aa2145e1698b9e62df704824c865451",
+    "bytes": 346873,
+    "purpose": "保留报告"
+  },
+  "1696": {
+    "report_id": "1696",
+    "company": "亚星化学",
+    "broker": "环球富盛",
+    "report_date": "2026-06-12",
+    "path": "全库未明示归母/原件/1696.pdf",
+    "sha256": "f286a33a4435ff1098811f17f9241bcf8f2132f8373ce6a5b8b280a6b65e71c4",
+    "bytes": 481989,
+    "purpose": "保留报告"
+  },
+  "1712": {
+    "report_id": "1712",
+    "company": "圣泉集团",
+    "broker": "瑞银证券",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/1712.pdf",
+    "sha256": "9839cb94b13002534606f6fa92239d87339e3a3707c9418f4f868de8ac7a474f",
+    "bytes": 528513,
+    "purpose": "保留报告"
+  },
+  "1718": {
+    "report_id": "1718",
+    "company": "广钢气体",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-11",
+    "path": "全库未明示归母/原件/1718.pdf",
+    "sha256": "e3b86142a77fc130bfa9cd613835ec10a984dadeb9711dd0b58a5b1e1229951d",
+    "bytes": 507492,
+    "purpose": "保留报告"
+  },
+  "1759": {
+    "report_id": "1759",
+    "company": "海创药业",
+    "broker": "国投证券",
+    "report_date": "2026-07-21",
+    "path": "原件/03_归属推定/海创药业_国投证券_1759.pdf",
+    "sha256": "7dc73acb3418974889be0b6b50551f50bab18dd92272e890e2e7c3c9da709dda",
+    "bytes": 376991,
+    "purpose": "保留报告"
+  },
+  "1778": {
+    "report_id": "1778",
+    "company": "阳光电源",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-09",
+    "path": "全库未明示归母/原件/1778.pdf",
+    "sha256": "947e00e57c921d97ea6cfcdebbe6362e0e995d7bd16e2f8e52dd6a1dd050eb26",
+    "bytes": 388659,
+    "purpose": "保留报告"
+  },
+  "1779": {
+    "report_id": "1779",
+    "company": "大秦铁路",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-09",
+    "path": "全库未明示归母/原件/1779.pdf",
+    "sha256": "272878e74ae0f0b90bd17575bb891c62a8d16c0481da0da4c3a28fa327799a17",
+    "bytes": 437240,
+    "purpose": "保留报告"
+  },
+  "1780": {
+    "report_id": "1780",
+    "company": "华特气体",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-11",
+    "path": "全库未明示归母/原件/1780.pdf",
+    "sha256": "b308b4e91a46c37415bfbf805f77eaff432d87ada0a76ac5fa96370204c6185e",
+    "bytes": 518047,
+    "purpose": "保留报告"
+  },
+  "1794": {
+    "report_id": "1794",
+    "company": "爱尔眼科",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-10",
+    "path": "全库未明示归母/原件/1794.pdf",
+    "sha256": "a1dff5304ddac44a0ef823ef41896e1b7ebeedf3334c8f04dc5c3339684b2087",
+    "bytes": 354282,
+    "purpose": "保留报告"
+  },
+  "1799": {
+    "report_id": "1799",
+    "company": "东方电缆",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-10",
+    "path": "全库未明示归母/原件/1799.pdf",
+    "sha256": "6634d90815514d33673464ebebb10817b51c7edd00746d83d8e3bfa1d26592b9",
+    "bytes": 343873,
+    "purpose": "保留报告"
+  },
+  "1830": {
+    "report_id": "1830",
+    "company": "中船特气",
+    "broker": "环球富盛",
+    "report_date": "2026-06-11",
+    "path": "全库未明示归母/原件/1830.pdf",
+    "sha256": "c66b47ea31db36e1cf7149bb4994d998c890f1415b1cdccdb246b03ba0521032",
+    "bytes": 476026,
+    "purpose": "保留报告"
+  },
+  "1880": {
+    "report_id": "1880",
+    "company": "招商积余",
+    "broker": "高盛",
+    "report_date": "2026-07-21",
+    "path": "原件/05_归母未定/招商积余_高盛_1880.pdf",
+    "sha256": "31c8d0067eba06d35053611aaa6422ea8d7925579ab6d362a2ddf1d9839604ff",
+    "bytes": 333346,
+    "purpose": "保留报告"
+  },
+  "1884": {
+    "report_id": "1884",
+    "company": "中国平安",
+    "broker": "长江证券",
+    "report_date": "2026-07-22",
+    "path": "全库未明示归母/原件/1884.pdf",
+    "sha256": "c11251c84c7f9cee2971cbe826ab68b2ade2848b30a2180c8903d5a36f5e77e2",
+    "bytes": 533607,
+    "purpose": "保留报告"
+  },
+  "1888": {
+    "report_id": "1888",
+    "company": "贵州茅台",
+    "broker": "高盛",
+    "report_date": "2026-07-20",
+    "path": "全库未明示归母/原件/1888.pdf",
+    "sha256": "db5d84bf056e5f926a5d9846537fc39dcd82133234738be5a86f4c12010ac528",
+    "bytes": 858951,
+    "purpose": "保留报告"
+  },
+  "1915": {
+    "report_id": "1915",
+    "company": "京沪高铁",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-17",
+    "path": "全库未明示归母/原件/1915.pdf",
+    "sha256": "43ce6ef74bdfab95d79b4cc9ede2643e82613eb70933804a1308823480f322b9",
+    "bytes": 377711,
+    "purpose": "保留报告"
+  },
+  "2023": {
+    "report_id": "2023",
+    "company": "圣兆药物",
+    "broker": "山西证券",
+    "report_date": "2026-07-23",
+    "path": "全库未明示归母/原件/2023.pdf",
+    "sha256": "ad7c5cf3d2f814883fdd99d5c045634d26b93ce372a98d0732ace5d33602a9b5",
+    "bytes": 540142,
+    "purpose": "保留报告"
+  },
+  "2028": {
+    "report_id": "2028",
+    "company": "应流股份",
+    "broker": "高盛",
+    "report_date": "2026-07-21",
+    "path": "原件/05_归母未定/应流股份_高盛_2028.pdf",
+    "sha256": "81317eca99b18a6caf146f86d31327ccb10b870f3bb11b658022980a989e63a1",
+    "bytes": 540223,
+    "purpose": "保留报告"
+  },
+  "2036": {
+    "report_id": "2036",
+    "company": "杰瑞股份",
+    "broker": "摩根大通",
+    "report_date": "2026-07-23",
+    "path": "全库未明示归母/原件/2036.pdf",
+    "sha256": "c6d7526f76c1a6c5b80b8d544f7ce833def158d50ec83cf39de2b519364999d8",
+    "bytes": 856561,
+    "purpose": "保留报告"
+  },
+  "2042": {
+    "report_id": "2042",
+    "company": "北方华创",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-17",
+    "path": "全库未明示归母/原件/2042.pdf",
+    "sha256": "a387bf1093d4909ab7b4feea4a7c72f1dc30f7fca6b70b42969060d893dd70c4",
+    "bytes": 391170,
+    "purpose": "保留报告"
+  },
+  "2043": {
+    "report_id": "2043",
+    "company": "科博达",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-17",
+    "path": "全库未明示归母/原件/2043.pdf",
+    "sha256": "410a4f70d190c9ad40ddc5dae69f7249bd73640ce4f1a1edf0abe7d6f5f57c64",
+    "bytes": 632594,
+    "purpose": "保留报告"
+  },
+  "2046": {
+    "report_id": "2046",
+    "company": "华明装备",
+    "broker": "高盛",
+    "report_date": "2026-07-22",
+    "path": "全库未明示归母/原件/2046.pdf",
+    "sha256": "f2a91d717ea2819c63b42069a4d4465442e8adaeaf9991c539a152f8e4c6acca",
+    "bytes": 1980017,
+    "purpose": "保留报告"
+  },
+  "2065": {
+    "report_id": "2065",
+    "company": "杰瑞股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-22",
+    "path": "全库未明示归母/原件/2065.pdf",
+    "sha256": "48ebc3335f88d613afe3a78c3658192b70e537ced0f5a85822b19f80508569cb",
+    "bytes": 346227,
+    "purpose": "保留报告"
+  },
+  "2105": {
+    "report_id": "2105",
+    "company": "苏试试验",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-24",
+    "path": "全库未明示归母/原件/2105.pdf",
+    "sha256": "f0af1807795bff398c93f312a5b57ccb4b4bd32b0657a3b07b1582fa0c54d24c",
+    "bytes": 343244,
+    "purpose": "保留报告"
+  },
+  "2127": {
+    "report_id": "2127",
+    "company": "宁德时代",
+    "broker": "高盛",
+    "report_date": "2026-07-25",
+    "path": "全库未明示归母/原件/2127.pdf",
+    "sha256": "9f492700ffe176c6fa14eabb971a6cabb5ae0c0b2e4337399111d46bcd3550e3",
+    "bytes": 838856,
+    "purpose": "保留报告"
+  },
+  "2180": {
+    "report_id": "2180",
+    "company": "TCL中环",
+    "broker": "高盛",
+    "report_date": "2026-07-27",
+    "path": "全库未明示归母/原件/2180.pdf",
+    "sha256": "b2b61e7f4caae5d661a68960181612fcdda5030d9a09602d2878ea3750190e0a",
+    "bytes": 354572,
+    "purpose": "保留报告"
+  },
+  "2292": {
+    "report_id": "2292",
+    "company": "蓝思科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-24",
+    "path": "全库未明示归母/原件/2292.pdf",
+    "sha256": "a680dec603a622f1bc2f02af2a7e04676ccab740b7876dad95b4688d18779338",
+    "bytes": 317696,
+    "purpose": "保留报告"
+  },
+  "2299": {
+    "report_id": "2299",
+    "company": "开特股份",
+    "broker": "东莞证券",
+    "report_date": "2026-07-29",
+    "path": "全库未明示归母/原件/2299.pdf",
+    "sha256": "03bdf1cc4316d0a3bcbad5363d3e3f119603c8d0b39bf39cde60e297d28a2f04",
+    "bytes": 297634,
+    "purpose": "保留报告"
+  },
+  "2308": {
+    "report_id": "2308",
+    "company": "银轮股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-27",
+    "path": "全库未明示归母/原件/2308.pdf",
+    "sha256": "3934a4e6fcdda1e5448985d6e45d1a78882f6b25dc3ea301b835c7e205f97517",
+    "bytes": 347755,
+    "purpose": "保留报告"
+  },
+  "2313": {
+    "report_id": "2313",
+    "company": "苏泊尔",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-24",
+    "path": "全库未明示归母/原件/2313.pdf",
+    "sha256": "d82a39887cf2b11b6464b9a2170eb78996420adf7857059602162b5463c219ba",
+    "bytes": 340378,
+    "purpose": "保留报告"
+  },
+  "2315": {
+    "report_id": "2315",
+    "company": "三花智控",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-27",
+    "path": "全库未明示归母/原件/2315.pdf",
+    "sha256": "5ac64ce2c2855ee01a5ffc535eb7671e97342f364e34704f178c3ab78efeb133",
+    "bytes": 473872,
+    "purpose": "保留报告"
+  },
+  "2405": {
+    "report_id": "2405",
+    "company": "联影医疗",
+    "broker": "高盛",
+    "report_date": "2026-07-28",
+    "path": "原件/05_归母未定/联影医疗_高盛_2405.pdf",
+    "sha256": "b793319c02b5cbdd16ae80864cb50f47520db4151e0e116d47097a6e8fbecc00",
+    "bytes": 816597,
+    "purpose": "保留报告"
+  },
+  "2413": {
+    "report_id": "2413",
+    "company": "恒瑞医药",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-29",
+    "path": "全库未明示归母/原件/2413.pdf",
+    "sha256": "b6088339b2b1a631005b7116782960e06c94e8bf6887336bbe8e8f47c13fde1e",
+    "bytes": 319891,
+    "purpose": "保留报告"
+  },
+  "2421": {
+    "report_id": "2421",
+    "company": "阳光电源",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-29",
+    "path": "全库未明示归母/原件/2421.pdf",
+    "sha256": "edcaf797ba83bf0c944fee31d8ae66cffcfeaa4ede8a5edb41c1fe2137eda24f",
+    "bytes": 345165,
+    "purpose": "保留报告"
+  },
+  "2422": {
+    "report_id": "2422",
+    "company": "环旭电子",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-29",
+    "path": "全库未明示归母/原件/2422.pdf",
+    "sha256": "2954750bedf3e83ee687d94badedac7eb3d89b980dc7fbce9b47581655544ff2",
+    "bytes": 781208,
+    "purpose": "保留报告"
+  },
+  "2434": {
+    "report_id": "2434",
+    "company": "蓝思科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-07-28",
+    "path": "全库未明示归母/原件/2434.pdf",
+    "sha256": "90470652ac4053e72ce7eaec2ec822b93738388a621f1ce1515c9d7d29badb11",
+    "bytes": 353817,
+    "purpose": "保留报告"
+  },
+  "2455": {
+    "report_id": "2455",
+    "company": "三棵树",
+    "broker": "摩根大通",
+    "report_date": "2026-06-04",
+    "path": "全库未明示归母/原件/2455.pdf",
+    "sha256": "a9d74485bdf11c6d304e7219ffa81e1b5774b9ba113b692bcc29b6213312af8f",
+    "bytes": 840954,
+    "purpose": "保留报告"
+  },
+  "2496": {
+    "report_id": "2496",
+    "company": "比亚迪",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-01",
+    "path": "全库未明示归母/原件/2496.pdf",
+    "sha256": "669cf99063ee4b65d629be13e9c3a28017cf3c665300e59d1e79a2a002ba2b92",
+    "bytes": 382455,
+    "purpose": "保留报告"
+  },
+  "2497": {
+    "report_id": "2497",
+    "company": "恩捷股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-01",
+    "path": "全库未明示归母/原件/2497.pdf",
+    "sha256": "acb13ce9a637884354406bac989e1f4d6cd72e51abffcc8ffa191e6ca116ac10",
+    "bytes": 375536,
+    "purpose": "保留报告"
+  },
+  "2498": {
+    "report_id": "2498",
+    "company": "宏发股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-06-01",
+    "path": "全库未明示归母/原件/2498.pdf",
+    "sha256": "4c94dfdab91b21c79b5e09986dd57dbbef7c559bfba3144b5a7d406a4e41101b",
+    "bytes": 372870,
+    "purpose": "保留报告"
+  },
+  "21941": {
+    "report_id": "21941",
+    "company": "SK海力士",
+    "broker": "华创证券",
+    "report_date": "2026-08-01",
+    "path": "全库未明示归母/原件/21941.pdf",
+    "sha256": "85353bfc46c7f983400ec103de6d7f1848793a6803ef8ba00181cf959635ae24",
+    "bytes": 1361719,
+    "purpose": "保留报告"
+  },
+  "415326": {
+    "report_id": "415326",
+    "company": "宁波银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/415326.pdf",
+    "sha256": "391eee75290d98c6fd4e86d3fa78840b5c8720275cf9f51adedd354ff65e536a",
+    "bytes": 780306,
+    "purpose": "保留报告"
+  },
+  "416122": {
+    "report_id": "416122",
+    "company": "常熟银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/416122.pdf",
+    "sha256": "252d17a91fd940274945be763741882c8ecc92663bc40642130b1377105210ed",
+    "bytes": 775768,
+    "purpose": "保留报告"
+  },
+  "426826": {
+    "report_id": "426826",
+    "company": "北京银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/426826.pdf",
+    "sha256": "479a1a6d38a580a7c95c2ade55821bd93ef3528bb82d6085dd4df4e4fcc28664",
+    "bytes": 768224,
+    "purpose": "保留报告"
+  },
+  "427621": {
+    "report_id": "427621",
+    "company": "上海银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/427621.pdf",
+    "sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2",
+    "bytes": 771489,
+    "purpose": "保留报告"
+  },
+  "428019": {
+    "report_id": "428019",
+    "company": "杭州银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/428019.pdf",
+    "sha256": "f30503f9e7424a615dced553328df39c27b4a776b61623202828fafad083935b",
+    "bytes": 782755,
+    "purpose": "保留报告"
+  },
+  "439917": {
+    "report_id": "439917",
+    "company": "渝农商行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/439917.pdf",
+    "sha256": "f8c41782917d4f3f1408ba12adf6e3a578daf56dbff50acb01a6cfa544fe0c91",
+    "bytes": 779158,
+    "purpose": "保留报告"
+  },
+  "462106": {
+    "report_id": "462106",
+    "company": "南京银行",
+    "broker": "摩根大通",
+    "report_date": "2026-08-04",
+    "path": "全库未明示归母/原件/462106.pdf",
+    "sha256": "bd7d9e2f10d18690a20c950256496ab5ee1855e428d8330914e9301669e8dd74",
+    "bytes": 768398,
+    "purpose": "保留报告"
+  },
+  "813133": {
+    "report_id": "813133",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "report_date": "2026-08-06",
+    "path": "全库未明示归母/原件/813133.pdf",
+    "sha256": "8b3158a7d5930a689f0a0f973fbebeaa25f25c0529ff7da21c464ef4c442b98f",
+    "bytes": 664361,
+    "purpose": "保留报告"
+  },
+  "1077282": {
+    "report_id": "1077282",
+    "company": "国瓷材料",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-06",
+    "path": "全库未明示归母/原件/1077282.pdf",
+    "sha256": "d7ae00655ba93fdede5245a68fc4a102719356fba88bbf80bd36c3955ad5e1bc",
+    "bytes": 345228,
+    "purpose": "保留报告"
+  },
+  "1077283": {
+    "report_id": "1077283",
+    "company": "华荣股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-06",
+    "path": "全库未明示归母/原件/1077283.pdf",
+    "sha256": "1f01fbb1e144c67d671e5b9502d1f13eed9bd7c6f7e08bbe81aeebd240416ea3",
+    "bytes": 1006074,
+    "purpose": "保留报告"
+  },
+  "1092412": {
+    "report_id": "1092412",
+    "company": "伟测科技",
+    "broker": "摩根大通",
+    "report_date": "2026-08-07",
+    "path": "全库未明示归母/原件/1092412.pdf",
+    "sha256": "be3c111a5cecd73af71ec75f87781f346b0a0c1601122441fcf663bdc8fb7549",
+    "bytes": 1229187,
+    "purpose": "保留报告"
+  },
+  "1142029": {
+    "report_id": "1142029",
+    "company": "蓝晓科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-05",
+    "path": "全库未明示归母/原件/1142029.pdf",
+    "sha256": "f766473c726ee5cff6c66a299a03464d538d16c8e9d06f5d0278a43889654bb5",
+    "bytes": 318724,
+    "purpose": "保留报告"
+  },
+  "1718560": {
+    "report_id": "1718560",
+    "company": "思源电气",
+    "broker": "浙商证券",
+    "report_date": "2026-08-09",
+    "path": "全库未明示归母/原件/1718560.pdf",
+    "sha256": "c032fc9d2031a77de5e42c5ca004de10137b50a31cdcc4abcb5f6f91ec67bf27",
+    "bytes": 391988,
+    "purpose": "保留报告"
+  },
+  "2403506": {
+    "report_id": "2403506",
+    "company": "白云机场",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-10",
+    "path": "全库未明示归母/原件/2403506.pdf",
+    "sha256": "70a9d092c75915d886e0bed23161a5487f18edba5d42b7532b87260233cf44f8",
+    "bytes": 466025,
+    "purpose": "保留报告"
+  },
+  "2403507": {
+    "report_id": "2403507",
+    "company": "九号公司",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-10",
+    "path": "全库未明示归母/原件/2403507.pdf",
+    "sha256": "1016a795d04c2d7d6b7915a265df57e94a9d9b2b6aacf216a47fced7408e1058",
+    "bytes": 343136,
+    "purpose": "保留报告"
+  },
+  "2522623": {
+    "report_id": "2522623",
+    "company": "九号公司",
+    "broker": "高盛",
+    "report_date": "2026-08-11",
+    "path": "全库未明示归母/原件/2522623.pdf",
+    "sha256": "9480326a6ab32c866ed4da31e8f9f3c35cf426b0e6d6d883e67b8278e54f7a62",
+    "bytes": 388070,
+    "purpose": "保留报告"
+  },
+  "2524592": {
+    "report_id": "2524592",
+    "company": "伟星新材",
+    "broker": "高盛",
+    "report_date": "2026-08-10",
+    "path": "原件/05_归母未定/伟星新材_高盛_2524592.pdf",
+    "sha256": "6b54c4d16c685f0139a7eb51c647f4f9d2d342ad8bdfefac44fb87d7ea0cf1ee",
+    "bytes": 1738385,
+    "purpose": "保留报告"
+  },
+  "2524593": {
+    "report_id": "2524593",
+    "company": "工业富联",
+    "broker": "高盛",
+    "report_date": "2026-08-11",
+    "path": "原件/05_归母未定/工业富联_高盛_2524593.pdf",
+    "sha256": "b3a94f3446ab9a88a1ee6141256fcc8b32921410ee9bdf41df6ecbd74a9739af",
+    "bytes": 412438,
+    "purpose": "保留报告"
+  },
+  "3341801": {
+    "report_id": "3341801",
+    "company": "中际旭创",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-12",
+    "path": "全库未明示归母/原件/3341801.pdf",
+    "sha256": "a27c97f5c128facfaf63e6af3afcfa7ff7990c1ed993bc804d04df97591448fc",
+    "bytes": 4396486,
+    "purpose": "保留报告"
+  },
+  "3341802": {
+    "report_id": "3341802",
+    "company": "王府井",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-12",
+    "path": "全库未明示归母/原件/3341802.pdf",
+    "sha256": "e905c973d2c6dd0d69cb11666cfe2f417f91dd74712f78e0e1b5ed5987d60ffd",
+    "bytes": 295397,
+    "purpose": "保留报告"
+  },
+  "3356253": {
+    "report_id": "3356253",
+    "company": "伟星新材",
+    "broker": "高盛",
+    "report_date": "2026-08-14",
+    "path": "全库未明示归母/原件/3356253.pdf",
+    "sha256": "62b533e574eb92c754442a36e72ecda3dc439aac4e99960ccf9fac9f6b86747d",
+    "bytes": 387553,
+    "purpose": "保留报告"
+  },
+  "3356254": {
+    "report_id": "3356254",
+    "company": "新产业",
+    "broker": "高盛",
+    "report_date": "2026-08-14",
+    "path": "原件/05_归母未定/新产业_高盛_3356254.pdf",
+    "sha256": "ac86324d24823bb3c61769f8954a1f07e5ef80c2814756240ca5ff1f3da580ae",
+    "bytes": 380028,
+    "purpose": "保留报告"
+  },
+  "4119349": {
+    "report_id": "4119349",
+    "company": "立讯精密",
+    "broker": "高盛",
+    "report_date": "2026-08-17",
+    "path": "全库未明示归母/原件/4119349.pdf",
+    "sha256": "452e40a007686cdd9157f4201de5d7fdc46b58b59d235088ff2275cb9e88abe4",
+    "bytes": 862927,
+    "purpose": "保留报告"
+  },
+  "4542219": {
+    "report_id": "4542219",
+    "company": "科达利",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-14",
+    "path": "全库未明示归母/原件/4542219.pdf",
+    "sha256": "4c99aacc7ede9bb3867e3ea2a22c88834d0b14322ce55603f38ebe0b272e77e3",
+    "bytes": 350356,
+    "purpose": "保留报告"
+  },
+  "4550521": {
+    "report_id": "4550521",
+    "company": "德赛西威",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-14",
+    "path": "全库未明示归母/原件/4550521.pdf",
+    "sha256": "bb732c7f0a7efab72ec3d2a58306e28ef643f099ed84f5e3e18d65956a14339a",
+    "bytes": 347173,
+    "purpose": "保留报告"
+  },
+  "4550534": {
+    "report_id": "4550534",
+    "company": "海油工程",
+    "broker": "摩根大通",
+    "report_date": "2026-08-17",
+    "path": "全库未明示归母/原件/4550534.pdf",
+    "sha256": "6c041878ab0300be08ec69b6d2c897b9b459f735a709abdaaa567c11a2067427",
+    "bytes": 669130,
+    "purpose": "保留报告"
+  },
+  "4572005": {
+    "report_id": "4572005",
+    "company": "湖南裕能",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4572005.pdf",
+    "sha256": "a636117bc2a103bb848acc2bfbc68d6475817fbb5261c32adea109cea0d926b9",
+    "bytes": 660124,
+    "purpose": "保留报告"
+  },
+  "4572006": {
+    "report_id": "4572006",
+    "company": "德福科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4572006.pdf",
+    "sha256": "64063b4f5c5fe2ba6209dea30ae4fc023d3b67bb2fecb2783611e269d9c233c3",
+    "bytes": 619640,
+    "purpose": "保留报告"
+  },
+  "4572011": {
+    "report_id": "4572011",
+    "company": "石化油服",
+    "broker": "摩根大通",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4572011.pdf",
+    "sha256": "e5eebbbd460ef9376d4d8ef29dfcdd91087654300e6b5dbab685fdab058c3677",
+    "bytes": 765635,
+    "purpose": "保留报告"
+  },
+  "4573315": {
+    "report_id": "4573315",
+    "company": "德赛电池",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4573315.pdf",
+    "sha256": "d3a6d46088b1942771f249a344f68a57be5b11a5353d3837f19c46946fd85a1e",
+    "bytes": 396733,
+    "purpose": "保留报告"
+  },
+  "4573317": {
+    "report_id": "4573317",
+    "company": "海信家电",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4573317.pdf",
+    "sha256": "89d517f66f4a30cc00ac634dd9174a74c515a00a3eb37fecc107a7e994d4aed6",
+    "bytes": 352315,
+    "purpose": "保留报告"
+  },
+  "4573322": {
+    "report_id": "4573322",
+    "company": "春风动力",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4573322.pdf",
+    "sha256": "365462c6fd9dba1563794ec253f0af99af243aceb64b49a822e402044dcafd15",
+    "bytes": 341072,
+    "purpose": "保留报告"
+  },
+  "4573323": {
+    "report_id": "4573323",
+    "company": "鼎胜新材",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4573323.pdf",
+    "sha256": "b98090146def1b39e19b6b2da8456ce86ccde56d6abd752f30fa9df26c818a4a",
+    "bytes": 1518355,
+    "purpose": "保留报告"
+  },
+  "4573324": {
+    "report_id": "4573324",
+    "company": "容百科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-18",
+    "path": "全库未明示归母/原件/4573324.pdf",
+    "sha256": "f5e3822fd11ab5d81b0e1c06f1045da9d391968a81f0622629b7ade3c74f2620",
+    "bytes": 634439,
+    "purpose": "保留报告"
+  },
+  "4577272": {
+    "report_id": "4577272",
+    "company": "中国中免",
+    "broker": "摩根大通",
+    "report_date": "2026-08-21",
+    "path": "全库未明示归母/原件/4577272.pdf",
+    "sha256": "0083a3d29b5fdb4b31bdca6690e04f4e1409dcaac62f080c0bffef00f6b4dde0",
+    "bytes": 670100,
+    "purpose": "保留报告"
+  },
+  "4577312": {
+    "report_id": "4577312",
+    "company": "中芯国际",
+    "broker": "华兴证券",
+    "report_date": "2026-08-21",
+    "path": "原件/05_归母未定/中芯国际_华兴证券_4577312.pdf",
+    "sha256": "ac67dc7077f0bb16cc6586e1379f79b4850939b267db89e6a7e612e3e15777be",
+    "bytes": 1033360,
+    "purpose": "保留报告"
+  },
+  "4578500": {
+    "report_id": "4578500",
+    "company": "东方雨虹",
+    "broker": "高盛",
+    "report_date": "2026-08-20",
+    "path": "全库未明示归母/原件/4578500.pdf",
+    "sha256": "493b12f66b4134ab27afd52459133c92c41546eaf1fbcd87457570e61f839610",
+    "bytes": 494625,
+    "purpose": "保留报告"
+  },
+  "4584892": {
+    "report_id": "4584892",
+    "company": "法拉电子",
+    "broker": "摩根大通",
+    "report_date": "2026-08-24",
+    "path": "全库未明示归母/原件/4584892.pdf",
+    "sha256": "7291eb6c97cdf8befee2fe2765bf3ddabffc4aa30c65ea554d638bc7fc937909",
+    "bytes": 874756,
+    "purpose": "保留报告"
+  },
+  "4584893": {
+    "report_id": "4584893",
+    "company": "长电科技",
+    "broker": "摩根大通",
+    "report_date": "2026-08-24",
+    "path": "全库未明示归母/原件/4584893.pdf",
+    "sha256": "2309deb0738558c5ad68b59a8bd9057e1741a2f05e4dd87b5f27a94f92e9b711",
+    "bytes": 883676,
+    "purpose": "保留报告"
+  },
+  "4586224": {
+    "report_id": "4586224",
+    "company": "福耀玻璃",
+    "broker": "高盛",
+    "report_date": "2026-08-24",
+    "path": "全库未明示归母/原件/4586224.pdf",
+    "sha256": "e29cb42d7ded2d238de20525b350489df19e348f4d647f706e9fb69893a7e0c3",
+    "bytes": 541606,
+    "purpose": "保留报告"
+  },
+  "4586230": {
+    "report_id": "4586230",
+    "company": "光峰科技",
+    "broker": "高盛",
+    "report_date": "2026-08-24",
+    "path": "原件/05_归母未定/光峰科技_高盛_4586230.pdf",
+    "sha256": "a164bd966ba93f2d1524f16a66c1f39b8af1963217e8fe7fe7c22d6241e5fa31",
+    "bytes": 655150,
+    "purpose": "保留报告"
+  },
+  "4586338": {
+    "report_id": "4586338",
+    "company": "石头科技",
+    "broker": "高盛",
+    "report_date": "2026-08-25",
+    "path": "全库未明示归母/原件/4586338.pdf",
+    "sha256": "4dabf235c4640d6a4e56ccf259245d7aaf9e0d90bdf7439a518aa75a645d24f9",
+    "bytes": 393649,
+    "purpose": "保留报告"
+  },
+  "4590065": {
+    "report_id": "4590065",
+    "company": "潍柴动力",
+    "broker": "高盛",
+    "report_date": "2026-08-27",
+    "path": "全库未明示归母/原件/4590065.pdf",
+    "sha256": "77c11531d3c73fdf56fced1413125c46faf7ad6caa6daeafd390be5cedaddc59",
+    "bytes": 457453,
+    "purpose": "保留报告"
+  },
+  "4590070": {
+    "report_id": "4590070",
+    "company": "华东医药",
+    "broker": "高盛",
+    "report_date": "2026-08-27",
+    "path": "原件/05_归母未定/华东医药_高盛_4590070.pdf",
+    "sha256": "219831d2ddf8733c42e579f67a83283c43f7d067cab50b36c2793658645c7016",
+    "bytes": 341725,
+    "purpose": "保留报告"
+  },
+  "4595452": {
+    "report_id": "4595452",
+    "company": "华海药业",
+    "broker": "高盛",
+    "report_date": "2026-08-28",
+    "path": "原件/05_归母未定/华海药业_高盛_4595452.pdf",
+    "sha256": "6666e93efa4fc6126600f0e9fc5ff194833c5af7d7749b56372d3d48716d86bd",
+    "bytes": 329655,
+    "purpose": "保留报告"
+  },
+  "4597912": {
+    "report_id": "4597912",
+    "company": "金风科技",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597912.pdf",
+    "sha256": "63ddb62c154fc587c470ac1a51c92cfd8e39d227ddac2d393be13f771772d286",
+    "bytes": 339677,
+    "purpose": "保留报告"
+  },
+  "4597913": {
+    "report_id": "4597913",
+    "company": "双环传动",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597913.pdf",
+    "sha256": "7bdf7727e1ad8e240faec19b23309d9346f9d7df0b6b1c4c70c532a3d1579d70",
+    "bytes": 347132,
+    "purpose": "保留报告"
+  },
+  "4597915": {
+    "report_id": "4597915",
+    "company": "小商品城",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597915.pdf",
+    "sha256": "516818179690f91d174a1fda85f3dcf79690f4e30bec9929328bf0f2d53195f1",
+    "bytes": 336374,
+    "purpose": "保留报告"
+  },
+  "4597916": {
+    "report_id": "4597916",
+    "company": "均胜电子",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597916.pdf",
+    "sha256": "15b58ce2628205eae0d9b102a728cfd54adc65858e5120c1217c3c027be97c5b",
+    "bytes": 340921,
+    "purpose": "保留报告"
+  },
+  "4597917": {
+    "report_id": "4597917",
+    "company": "桐昆股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597917.pdf",
+    "sha256": "06cc73d0e2ae09e0c3d22f5867640f4d7598d62de17b010c2d6e84c49b1ae8cc",
+    "bytes": 341716,
+    "purpose": "保留报告"
+  },
+  "4597918": {
+    "report_id": "4597918",
+    "company": "星宇股份",
+    "broker": "瑞银证券",
+    "report_date": "2026-08-26",
+    "path": "全库未明示归母/原件/4597918.pdf",
+    "sha256": "d3467c1a0c5391d8443179f425d1397d513354464d9a05c37b03e5079303a501",
+    "bytes": 345949,
+    "purpose": "保留报告"
+  },
+  "4597924": {
+    "report_id": "4597924",
+    "company": "拓普集团",
+    "broker": "高盛",
+    "report_date": "2026-08-28",
+    "path": "原件/05_归母未定/拓普集团_高盛_4597924.pdf",
+    "sha256": "eacc8d343c0872c910dcd41c2740917d6a25e57b6ec0af305cf9d0a4393dcbd9",
+    "bytes": 418370,
+    "purpose": "保留报告"
+  },
+  "4599339": {
+    "report_id": "4599339",
+    "company": "卓胜微",
+    "broker": "交银国际",
+    "report_date": "2026-09-02",
+    "path": "原件/05_归母未定/卓胜微_交银国际_4599339.pdf",
+    "sha256": "f65375d46c0a557a53346ce6745e6e273f6ff69e71e2cd499cebfad0be633e63",
+    "bytes": 380914,
+    "purpose": "保留报告"
+  },
+  "4600585": {
+    "report_id": "4600585",
+    "company": "广汽集团",
+    "broker": "高盛",
+    "report_date": "2026-08-31",
+    "path": "原件/05_归母未定/广汽集团_高盛_4600585.pdf",
+    "sha256": "7594d783a5de36baae420bfccbc4f648c51a2596621ad63ef1592862131d94b4",
+    "bytes": 979570,
+    "purpose": "保留报告"
+  },
+  "4899156": {
+    "report_id": "4899156",
+    "company": "中际旭创",
+    "broker": "高盛",
+    "report_date": "2026-09-07",
+    "path": "全库未明示归母/原件/4899156.pdf",
+    "sha256": "ecc390d24dfe5d3a9c100791beea88b3cd0b780784863cc8ad0686ed59f4b23f",
+    "bytes": 929992,
+    "purpose": "保留报告"
+  },
+  "5511538": {
+    "report_id": "5511538",
+    "company": "北新建材",
+    "broker": "高盛",
+    "report_date": "2026-09-07",
+    "path": "原件/05_归母未定/北新建材_高盛_5511538.pdf",
+    "sha256": "1a45cf402030903e5de0357db59385e485dcc3f4324c3bb946f84ca7a9bf87fd",
+    "bytes": 1674165,
+    "purpose": "保留报告"
+  },
+  "5511555": {
+    "report_id": "5511555",
+    "company": "珀莱雅",
+    "broker": "高盛",
+    "report_date": "2026-09-07",
+    "path": "全库未明示归母/原件/5511555.pdf",
+    "sha256": "a61efd65c0aab98c4df0652b3889eb3df3a1984ed8a09faf2b3e1d91062b521b",
+    "bytes": 880410,
+    "purpose": "保留报告"
+  },
+  "6040036": {
+    "report_id": "6040036",
+    "company": "比亚迪",
+    "broker": "高盛",
+    "report_date": "2026-09-07",
+    "path": "全库未明示归母/原件/6040036.pdf",
+    "sha256": "394dc504dd892a449e5e2246a7ac1b9b441d108f54fda37e6d76e0f36abd868d",
+    "bytes": 530211,
+    "purpose": "保留报告"
+  },
+  "6040041": {
+    "report_id": "6040041",
+    "company": "本钢板材",
+    "broker": "中国资本市场研究院",
+    "report_date": "2026-09-08",
+    "path": "全库未明示归母/原件/6040041.pdf",
+    "sha256": "f858e14b2a0aaa655b6415c8207c85d4d6039567258467d6f8a40787482a176c",
+    "bytes": 228220,
+    "purpose": "保留报告"
+  },
+  "7374000": {
+    "report_id": "7374000",
+    "company": "中际旭创",
+    "broker": "摩根士丹利",
+    "report_date": "2026-09-11",
+    "path": "全库未明示归母/原件/7374000.pdf",
+    "sha256": "4827bfff7be27be307093b0c0065e7b774ca68b76f717e5f62fd9ac2abc3c963",
+    "bytes": 723803,
+    "purpose": "保留报告"
+  },
+  "7903097": {
+    "report_id": "7903097",
+    "company": "宏和科技",
+    "broker": "摩根士丹利",
+    "report_date": "2026-09-17",
+    "path": "全库未明示归母/原件/7903097.pdf",
+    "sha256": "f4fab4e40a95eee6d928225ca1f124ebee029032339183f7156215c433a443ef",
+    "bytes": 619125,
+    "purpose": "保留报告"
+  },
+  "7905760": {
+    "report_id": "7905760",
+    "company": "传音控股",
+    "broker": "摩根大通",
+    "report_date": "2026-09-16",
+    "path": "全库未明示归母/原件/7905760.pdf",
+    "sha256": "b8198023e2d03c46efb774e5694d695138d9eb18bce9de2b49f1ccc09250fd7e",
+    "bytes": 613201,
+    "purpose": "保留报告"
+  },
+  "8238064": {
+    "report_id": "8238064",
+    "company": "格蕾丝纺织科技有限公司",
+    "broker": "摩根士丹利",
+    "report_date": "2026-09-13",
+    "path": "原件/05_归母未定/格蕾丝纺织科技有限公司_摩根士丹利_8238064.pdf",
+    "sha256": "cfcdf4da2ac56dfb3eb1a091cef3c92954e4a4aa97b93eb65a3cb31fef797ec8",
+    "bytes": 2450463,
+    "purpose": "保留报告"
+  },
+  "8310095": {
+    "report_id": "8310095",
+    "company": "南京银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-17",
+    "path": "全库未明示归母/原件/8310095.pdf",
+    "sha256": "796d5722a8c505b3bcc10c181a6357b1248eff73c266b28db7b029ccfc68a410",
+    "bytes": 808895,
+    "purpose": "保留报告"
+  },
+  "8312867": {
+    "report_id": "8312867",
+    "company": "杭州银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-17",
+    "path": "全库未明示归母/原件/8312867.pdf",
+    "sha256": "41bc381c1d4848ac18ba96a4d516b5e2e227a4a0ea74514d70402b0925d00834",
+    "bytes": 812747,
+    "purpose": "保留报告"
+  },
+  "8555266": {
+    "report_id": "8555266",
+    "company": "珀莱雅",
+    "broker": "摩根大通",
+    "report_date": "2026-09-18",
+    "path": "全库未明示归母/原件/8555266.pdf",
+    "sha256": "eecfdd848fbf7d9f71c2175be18e616ba4d86fef37b274a765e1d1c47bf505bf",
+    "bytes": 837173,
+    "purpose": "保留报告"
+  },
+  "8556652": {
+    "report_id": "8556652",
+    "company": "宁波银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-18",
+    "path": "全库未明示归母/原件/8556652.pdf",
+    "sha256": "51c38b556be0fdf4505ab48f85935b9791a41828f22a20c04eeb5a00014aec50",
+    "bytes": 802907,
+    "purpose": "保留报告"
+  },
+  "8560809": {
+    "report_id": "8560809",
+    "company": "渝农商行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-18",
+    "path": "全库未明示归母/原件/8560809.pdf",
+    "sha256": "8e6518aa18ac20931df1bcededbefec1067f38c3336d9153f3e1ef671d546bb4",
+    "bytes": 801105,
+    "purpose": "保留报告"
+  },
+  "8602365": {
+    "report_id": "8602365",
+    "company": "常熟银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-18",
+    "path": "全库未明示归母/原件/8602365.pdf",
+    "sha256": "59e88784d927b17b7ce407f5ae4be80246af567ed9c3caf0d48b7e8dd5adb2d0",
+    "bytes": 807484,
+    "purpose": "保留报告"
+  },
+  "8918670": {
+    "report_id": "8918670",
+    "company": "北京银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-18",
+    "path": "全库未明示归母/原件/8918670.pdf",
+    "sha256": "038bd9c8149c67f2ffa087d49076f3f7016b76ae6465ba84ef39938cd2b0b116",
+    "bytes": 793582,
+    "purpose": "保留报告"
+  },
+  "9456496": {
+    "report_id": "9456496",
+    "company": "领益智造",
+    "broker": "高盛",
+    "report_date": "2026-09-19",
+    "path": "原件/05_归母未定/领益智造_高盛_9456496.pdf",
+    "sha256": "40414a7acf228934ff1df6068bc7c1c9271c5b136eb97a44677824574838b3df",
+    "bytes": 494507,
+    "purpose": "保留报告"
+  },
+  "9494354": {
+    "report_id": "9494354",
+    "company": "传音控股",
+    "broker": "高盛",
+    "report_date": "2026-09-21",
+    "path": "原件/05_归母未定/传音控股_高盛_9494354.pdf",
+    "sha256": "33cefff7c3d656e6c347def662a8dc3a566a32864762865aeeeefee8191c46a0",
+    "bytes": 451198,
+    "purpose": "保留报告"
+  },
+  "11015004": {
+    "report_id": "11015004",
+    "company": "宁德时代",
+    "broker": "高盛",
+    "report_date": "2026-09-22",
+    "path": "全库未明示归母/原件/11015004.pdf",
+    "sha256": "708daa722718915318ae82d45f781fab0cdc0a7837e84a57955b4af82fb03f3e",
+    "bytes": 437147,
+    "purpose": "保留报告"
+  },
+  "12930930": {
+    "report_id": "12930930",
+    "company": "宁德时代",
+    "broker": "高盛",
+    "report_date": "2026-09-28",
+    "path": "全库未明示归母/原件/12930930.pdf",
+    "sha256": "081dfcdf85c50226b3a9d8c061ec947fe9ced95fdde46b73f7279c5592efc3e9",
+    "bytes": 1087779,
+    "purpose": "保留报告"
+  },
+  "12982668": {
+    "report_id": "12982668",
+    "company": "润泽科技",
+    "broker": "国投证券",
+    "report_date": "2026-09-29",
+    "path": "原件/03_归属推定/润泽科技_国投证券_12982668.pdf",
+    "sha256": "0e27137e326e2496af6dcb0b3a917999ee5315d9327c608b3c3a0dc870b40639",
+    "bytes": 416785,
+    "purpose": "保留报告"
+  },
+  "15228500": {
+    "report_id": "15228500",
+    "company": "三人行",
+    "broker": "中信建投",
+    "report_date": "2026-10-08",
+    "path": "原件/05_归母未定/三人行_中信建投_15228500.pdf",
+    "sha256": "c919f6f195f05103086fbb9906e66e23771e170ab8cd719ccb40f95a1ecf3578",
+    "bytes": 830103,
+    "purpose": "保留报告"
+  },
+  "15551193": {
+    "report_id": "15551193",
+    "company": "华海药业",
+    "broker": "高盛",
+    "report_date": "2026-10-08",
+    "path": "原件/05_归母未定/华海药业_高盛_15551193.pdf",
+    "sha256": "c2e791a66b6ad9ce8b670c996c474a590f42497c40cbbeb8f5c0a87222628cf8",
+    "bytes": 332000,
+    "purpose": "保留报告"
+  },
+  "15732435": {
+    "report_id": "15732435",
+    "company": "松发股份",
+    "broker": "高盛",
+    "report_date": "2026-10-07",
+    "path": "原件/05_归母未定/松发股份_高盛_15732435.pdf",
+    "sha256": "5b2ddd5a01b2c1e0b371397bc28fb3fc3274d7edcd82157fded0f301110e3c26",
+    "bytes": 1127201,
+    "purpose": "保留报告"
+  },
+  "16272683": {
+    "report_id": "16272683",
+    "company": "比亚迪",
+    "broker": "高盛",
+    "report_date": "2026-06-01",
+    "path": "全库未明示归母/原件/16272683.pdf",
+    "sha256": "72d5097ad8e2247d3ab42f16982e0c3ab9d1a7d34a6f62bbdd3c9182b90cb551",
+    "bytes": 841498,
+    "purpose": "保留报告"
+  },
+  "16272686": {
+    "report_id": "16272686",
+    "company": "华勤技术",
+    "broker": "摩根大通",
+    "report_date": "2026-06-01",
+    "path": "全库未明示归母/原件/16272686.pdf",
+    "sha256": "53cbf1d4f181c6235a5b3239ddcabb725bd88c691b3a19dd371f1f671826ed51",
+    "bytes": 585969,
+    "purpose": "保留报告"
+  },
+  "16272768": {
+    "report_id": "16272768",
+    "company": "宁德时代",
+    "broker": "高盛",
+    "report_date": "2026-10-12",
+    "path": "全库未明示归母/原件/16272768.pdf",
+    "sha256": "ab0fc100682a0a54b0eeeaa8780461e269898920bfd363322b3b441a5f462e75",
+    "bytes": 882042,
+    "purpose": "保留报告"
+  },
+  "16272846": {
+    "report_id": "16272846",
+    "company": "先导智能",
+    "broker": "高盛",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/16272846.pdf",
+    "sha256": "b39c82dec5ce888ae431ff4f163e420cc01c33d4489e2ce53a643d2ad1da0a8d",
+    "bytes": 811526,
+    "purpose": "保留报告"
+  },
+  "16272978": {
+    "report_id": "16272978",
+    "company": "绿联科技",
+    "broker": "国海证券",
+    "report_date": "2026-05-31",
+    "path": "全库未明示归母/原件/16272978.pdf",
+    "sha256": "cb9c20df54bbccb4f2fb29020d60c8edc1dbc1e2822628e97761d34694bdcb82",
+    "bytes": 741080,
+    "purpose": "保留报告"
+  },
+  "16273011": {
+    "report_id": "16273011",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "report_date": "2026-05-27",
+    "path": "全库未明示归母/原件/16273011.pdf",
+    "sha256": "4649432f81ec9388c0bc91433ce5e67cc23778079723c9c9b468b7c0096e7b68",
+    "bytes": 991273,
+    "purpose": "保留报告"
+  },
+  "16273023": {
+    "report_id": "16273023",
+    "company": "中信证券",
+    "broker": "国信证券",
+    "report_date": "2026-05-29",
+    "path": "全库未明示归母/原件/16273023.pdf",
+    "sha256": "e4948d370b0a9aefa798b2720e45540a611ab86ad339294ec255a3f8143c8886",
+    "bytes": 238250,
+    "purpose": "保留报告"
+  },
+  "16273066": {
+    "report_id": "16273066",
+    "company": "宏发股份",
+    "broker": "UBS",
+    "report_date": "2026-10-14",
+    "path": "全库未明示归母/原件/16273066.pdf",
+    "sha256": "6c2248854c5f5a99f37b6446fc128db5de790f8a15ede20dd0488b6eab09aadd",
+    "bytes": 345328,
+    "purpose": "保留报告"
+  },
+  "16273102": {
+    "report_id": "16273102",
+    "company": "阳光电源",
+    "broker": "交银国际",
+    "report_date": "2026-05-29",
+    "path": "原件/03_归属推定/阳光电源_交银国际_16273102.pdf",
+    "sha256": "6f7e03d2255f7ac07ecdb8ad4cf890e41bff9c6f6295494a1d2d7e26a97c319a",
+    "bytes": 381497,
+    "purpose": "保留报告"
+  },
+  "16273140": {
+    "report_id": "16273140",
+    "company": "天原股份",
+    "broker": "环球富盛",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/16273140.pdf",
+    "sha256": "25123b6fb655e6d510b27b999613b5343854c5a89261ab391d08a8b2c86608c6",
+    "bytes": 481726,
+    "purpose": "保留报告"
+  },
+  "16273142": {
+    "report_id": "16273142",
+    "company": "司尔特",
+    "broker": "环球富盛",
+    "report_date": "2026-05-28",
+    "path": "全库未明示归母/原件/16273142.pdf",
+    "sha256": "c569d1ef7995a02cc59e642b5741489de286df8cabe722ccc477dc14d599802e",
+    "bytes": 479659,
+    "purpose": "保留报告"
+  },
+  "16273206": {
+    "report_id": "16273206",
+    "company": "比亚迪",
+    "broker": "高盛",
+    "report_date": "2026-10-14",
+    "path": "全库未明示归母/原件/16273206.pdf",
+    "sha256": "2daf0dda59c3a5fa268c59ef210047a351c2491e20f931a6499b8feaf3b1c23e",
+    "bytes": 853559,
+    "purpose": "保留报告"
+  },
+  "16273275": {
+    "report_id": "16273275",
+    "company": "比亚迪",
+    "broker": "高盛",
+    "report_date": "2026-05-26",
+    "path": "全库未明示归母/原件/16273275.pdf",
+    "sha256": "c62c6f160fc01f17b7f8705a59e1630894270679e9ed439f88167e73e8887040",
+    "bytes": 695427,
+    "purpose": "保留报告"
+  },
+  "16273425": {
+    "report_id": "16273425",
+    "company": "通宇通讯",
+    "broker": "高盛",
+    "report_date": "2026-05-24",
+    "path": "全库未明示归母/原件/16273425.pdf",
+    "sha256": "dc7d42a41a757ddcb9fce859a9049081fb28079fe16dd5cbd157cd9fe02c6a4c",
+    "bytes": 1380547,
+    "purpose": "保留报告"
+  },
+  "16273426": {
+    "report_id": "16273426",
+    "company": "华测导航",
+    "broker": "高盛",
+    "report_date": "2026-05-24",
+    "path": "全库未明示归母/原件/16273426.pdf",
+    "sha256": "bb067b9df708581618cd67d6729fd274715b8fed2481c006a02928d80baac027",
+    "bytes": 862691,
+    "purpose": "保留报告"
+  },
+  "16273442": {
+    "report_id": "16273442",
+    "company": "中国核建",
+    "broker": "中信建投",
+    "report_date": "2026-05-26",
+    "path": "原件/05_归母未定/中国核建_中信建投_16273442.pdf",
+    "sha256": "b878965a906506d00c6afce05327ff3e1cfc26f6452e6347fe51160adcec85c7",
+    "bytes": 711051,
+    "purpose": "保留报告"
+  },
+  "16273695": {
+    "report_id": "16273695",
+    "company": "石头科技",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/16273695.pdf",
+    "sha256": "699c14250a299eaedba9d78c47dd08e6789b77577ed2e093c4ad48aaa547f429",
+    "bytes": 348978,
+    "purpose": "保留报告"
+  },
+  "16273697": {
+    "report_id": "16273697",
+    "company": "科伦药业",
+    "broker": "高盛",
+    "report_date": "2026-05-22",
+    "path": "全库未明示归母/原件/16273697.pdf",
+    "sha256": "eb449d7f4dca5719775c6ed9455b9e8f8229ebf40102611ba7fa22f8ece39b64",
+    "bytes": 326706,
+    "purpose": "保留报告"
+  },
+  "16273796": {
+    "report_id": "16273796",
+    "company": "比亚迪",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/16273796.pdf",
+    "sha256": "757277052ee1fb26f96f8e148b898c864a6a11b2b41ffde011387c7cc5b881b0",
+    "bytes": 496497,
+    "purpose": "保留报告"
+  },
+  "16273797": {
+    "report_id": "16273797",
+    "company": "福耀玻璃",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/16273797.pdf",
+    "sha256": "4bf692c4de692b47cb8b3adf489623e5257e1c988a3a59f9bf9745e9885a8178",
+    "bytes": 472392,
+    "purpose": "保留报告"
+  },
+  "16273800": {
+    "report_id": "16273800",
+    "company": "九号公司",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/16273800.pdf",
+    "sha256": "558d77731be4a446bc9e0d99ea9415b9fa8e7c4eebe3d1860a79310f029d5aa1",
+    "bytes": 298710,
+    "purpose": "保留报告"
+  },
+  "16273815": {
+    "report_id": "16273815",
+    "company": "海利得",
+    "broker": "环球富盛",
+    "report_date": "2026-05-22",
+    "path": "全库未明示归母/原件/16273815.pdf",
+    "sha256": "ca2a9179c33fc88fce67ef22223941724e95cab486207e42afb33c00aa1efc95",
+    "bytes": 496374,
+    "purpose": "保留报告"
+  },
+  "16273874": {
+    "report_id": "16273874",
+    "company": "长鑫科技",
+    "broker": "高盛",
+    "report_date": "2026-10-19",
+    "path": "原件/05_归母未定/长鑫科技_高盛_16273874.pdf",
+    "sha256": "10afda1b80b9c06a8a827edeebb87cd38f67236a79cc61406285b9dfb2bd020f",
+    "bytes": 422267,
+    "purpose": "保留报告"
+  },
+  "16475485": {
+    "report_id": "16475485",
+    "company": "甘李药业",
+    "broker": "高盛",
+    "report_date": "2026-10-19",
+    "path": "全库未明示归母/原件/16475485.pdf",
+    "sha256": "29e0565c1ca4f49e927abb1a8d7ecb5d4a82937736bb39c8f3c38b751817deeb",
+    "bytes": 403716,
+    "purpose": "保留报告"
+  },
+  "17191249": {
+    "report_id": "17191249",
+    "company": "宁德时代",
+    "broker": "高盛",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/原件/17191249.pdf",
+    "sha256": "d6e6fc293c3f665118244b9f1461b92515fd243953b88dbd1a8cfef26111362f",
+    "bytes": 805660,
+    "purpose": "保留报告"
+  },
+  "17661202": {
+    "report_id": "17661202",
+    "company": "杰瑞股份",
+    "broker": "摩根大通",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/原件/17661202.pdf",
+    "sha256": "06381c2c73dc3711646547afc079f4f6118f64586d584a844be58976b1dd256c",
+    "bytes": 670154,
+    "purpose": "保留报告"
+  },
+  "17668584": {
+    "report_id": "17668584",
+    "company": "中国移动",
+    "broker": "摩根大通",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/原件/17668584.pdf",
+    "sha256": "1e4bf44cd9ed3ceced27db0664a06e4ad657cec4ee6b07fa35a1e2f535d3def7",
+    "bytes": 702706,
+    "purpose": "保留报告"
+  },
+  "17695651": {
+    "report_id": "17695651",
+    "company": "华峰测控",
+    "broker": "摩根大通",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/原件/17695651.pdf",
+    "sha256": "da2b8429cdc9623ec9a564ffc374bccd9faf7d12c2398b8045203f552d1059d9",
+    "bytes": 982907,
+    "purpose": "保留报告"
+  },
+  "17698112": {
+    "report_id": "17698112",
+    "company": "中微公司",
+    "broker": "华兴证券",
+    "report_date": "2026-10-22",
+    "path": "全库未明示归母/原件/17698112.pdf",
+    "sha256": "e3d34c79804f6361cd1ce793a10ac4195dc97d131356d3defd0d8df779956cc5",
+    "bytes": 979256,
+    "purpose": "保留报告"
+  },
+  "17715336": {
+    "report_id": "17715336",
+    "company": "迪安诊断",
+    "broker": "高盛",
+    "report_date": "2026-10-21",
+    "path": "原件/05_归母未定/迪安诊断_高盛_17715336.pdf",
+    "sha256": "70e49f57c764ffc2d39dddb18c29a4171aaed98a4ace81e7d7fb11af1ddcc358",
+    "bytes": 333336,
+    "purpose": "保留报告"
+  },
+  "18150916": {
+    "report_id": "18150916",
+    "company": "飞亚达",
+    "broker": "国投证券",
+    "report_date": "2026-10-22",
+    "path": "原件/03_归属推定/飞亚达_国投证券_18150916.pdf",
+    "sha256": "a4c8cab1427162b90fdfeb41d7d2789fab3ad9eac4e091877371a42e07a1cad5",
+    "bytes": 3315236,
+    "purpose": "保留报告"
+  },
+  "18862127": {
+    "report_id": "18862127",
+    "company": "影石创新",
+    "broker": "高盛",
+    "report_date": "2026-05-18",
+    "path": "原件/05_归母未定/影石创新_高盛_18862127.pdf",
+    "sha256": "a30a16acb710943af4321c0757bc734f738bb1fba2adff54d09662f8b17dbbfd",
+    "bytes": 688068,
+    "purpose": "保留报告"
+  },
+  "18862130": {
+    "report_id": "18862130",
+    "company": "中微公司",
+    "broker": "高盛",
+    "report_date": "2026-05-19",
+    "path": "全库未明示归母/原件/18862130.pdf",
+    "sha256": "6605ded973e455f87db4627fb070496181073b4c07e4dbbe3f9b9a7fca5976bb",
+    "bytes": 372715,
+    "purpose": "保留报告"
+  },
+  "18862132": {
+    "report_id": "18862132",
+    "company": "影石创新",
+    "broker": "高盛",
+    "report_date": "2026-05-19",
+    "path": "全库未明示归母/原件/18862132.pdf",
+    "sha256": "30531da10e07d2374b8d34ea9c7ff66a09cd8a857c57ab3ff345023b16bc8691",
+    "bytes": 358178,
+    "purpose": "保留报告"
+  },
+  "18862134": {
+    "report_id": "18862134",
+    "company": "京东方A",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/18862134.pdf",
+    "sha256": "d9df1cf7cc9f683485f15cfc5db4870c1fce75b6f2ea8c2ac81f0d61a3fe01a7",
+    "bytes": 362092,
+    "purpose": "保留报告"
+  },
+  "18862139": {
+    "report_id": "18862139",
+    "company": "领益智造",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/18862139.pdf",
+    "sha256": "c41d932f1c060447d680ceb0bbe88f5519c8d470deddf562e06aa12b249af725",
+    "bytes": 360567,
+    "purpose": "保留报告"
+  },
+  "18862142": {
+    "report_id": "18862142",
+    "company": "罗博特科",
+    "broker": "高盛",
+    "report_date": "2026-05-20",
+    "path": "全库未明示归母/原件/18862142.pdf",
+    "sha256": "e62ed5b98a1b3c3ffe82497d872c66441f71ec3d4b82b5682e6a95fc0219c69a",
+    "bytes": 319003,
+    "purpose": "保留报告"
+  },
+  "19807651": {
+    "report_id": "19807651",
+    "company": "福耀玻璃",
+    "broker": "高盛",
+    "report_date": "2026-10-22",
+    "path": "全库未明示归母/原件/19807651.pdf",
+    "sha256": "9abf40ddb2735cd67e176a91abe4d03bc09fa6d2d9e6ea76b541c88f655dfd55",
+    "bytes": 562378,
+    "purpose": "保留报告"
+  },
+  "19807653": {
+    "report_id": "19807653",
+    "company": "艾德生物",
+    "broker": "高盛",
+    "report_date": "2026-10-23",
+    "path": "原件/05_归母未定/艾德生物_高盛_19807653.pdf",
+    "sha256": "3b86240d2e114ea494efb456886c833965ef2c3b6b5a1a3bc95d2536840d5242",
+    "bytes": 330383,
+    "purpose": "保留报告"
+  },
+  "19861907": {
+    "report_id": "19861907",
+    "company": "海信家电",
+    "broker": "高盛",
+    "report_date": "2026-10-26",
+    "path": "全库未明示归母/原件/19861907.pdf",
+    "sha256": "c4ec877c8f55f72b667c1bcd598c33e03a5b841f10afc71c6402a62b6f9f1902",
+    "bytes": 511081,
+    "purpose": "保留报告"
+  },
+  "19861945": {
+    "report_id": "19861945",
+    "company": "乐普医疗",
+    "broker": "高盛",
+    "report_date": "2026-10-26",
+    "path": "原件/05_归母未定/乐普医疗_高盛_19861945.pdf",
+    "sha256": "035fde7ac6586c993e8c41fcab288bc60b9bc574685995068ec66a76b385effb",
+    "bytes": 352436,
+    "purpose": "保留报告"
+  },
+  "19906663": {
+    "report_id": "19906663",
+    "company": "江海股份",
+    "broker": "摩根大通",
+    "report_date": "2026-10-26",
+    "path": "全库未明示归母/原件/19906663.pdf",
+    "sha256": "db1dd9bdcd1b587969ef51fb528c3ef04c4b94c365459565f1d932653d7dcd2e",
+    "bytes": 840223,
+    "purpose": "保留报告"
+  },
+  "19906669": {
+    "report_id": "19906669",
+    "company": "中海油服",
+    "broker": "摩根大通",
+    "report_date": "2026-10-26",
+    "path": "全库未明示归母/原件/19906669.pdf",
+    "sha256": "3464c7b8bee8da29f245e3e69a1c4392c2f2b126c07e60c44c44a3783760a738",
+    "bytes": 805595,
+    "purpose": "保留报告"
+  },
+  "19906719": {
+    "report_id": "19906719",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "report_date": "2026-10-27",
+    "path": "全库未明示归母/原件/19906719.pdf",
+    "sha256": "7c5d423caf041b2aa746247d2d26675571f611db2af270ffdd7c01a50f856cb0",
+    "bytes": 693769,
+    "purpose": "保留报告"
+  },
+  "19916970": {
+    "report_id": "19916970",
+    "company": "华峰测控",
+    "broker": "摩根大通",
+    "report_date": "2026-10-29",
+    "path": "全库未明示归母/原件/19916970.pdf",
+    "sha256": "d6102fb6aaf068aea3e01f6e665184afcaef10e3efe8c9612f452ccc8d3843cb",
+    "bytes": 586131,
+    "purpose": "保留报告"
+  },
+  "19917071": {
+    "report_id": "19917071",
+    "company": "中国建筑",
+    "broker": "中信建投",
+    "report_date": "2026-10-30",
+    "path": "原件/05_归母未定/中国建筑_中信建投_19917071.pdf",
+    "sha256": "8f80003a5ef0e7873f8c02e37a93f3ac4357e7cad867123d719eeee89df7f207",
+    "bytes": 908728,
+    "purpose": "保留报告"
+  },
+  "19917118": {
+    "report_id": "19917118",
+    "company": "立讯精密",
+    "broker": "摩根大通",
+    "report_date": "2026-11-03",
+    "path": "全库未明示归母/原件/19917118.pdf",
+    "sha256": "1844afb429271e730a6826e9d9da100b39cddcc544518da1b15212433a94f9ba",
+    "bytes": 875154,
+    "purpose": "保留报告"
+  },
+  "19917800": {
+    "report_id": "19917800",
+    "company": "法拉电子",
+    "broker": "摩根大通",
+    "report_date": "2026-11-04",
+    "path": "全库未明示归母/原件/19917800.pdf",
+    "sha256": "6730847f2024ce9929fc91ccd4fea2af871a76319c5cc8fc60f02dd5a99b063a",
+    "bytes": 828331,
+    "purpose": "保留报告"
+  },
+  "19917801": {
+    "report_id": "19917801",
+    "company": "三棵树",
+    "broker": "摩根大通",
+    "report_date": "2026-11-05",
+    "path": "全库未明示归母/原件/19917801.pdf",
+    "sha256": "1815c5df592beb89e862bc8228282a8e44bfbd56349bac7340a8fcc0a06b1cc0",
+    "bytes": 826317,
+    "purpose": "保留报告"
+  },
+  "19918315": {
+    "report_id": "19918315",
+    "company": "凯莱英",
+    "broker": "摩根大通",
+    "report_date": "2026-11-05",
+    "path": "全库未明示归母/原件/19918315.pdf",
+    "sha256": "0c2b6f0d7868c4a78cd07dcd8627ced2aad6d61795aa074caec554675689c931",
+    "bytes": 825245,
+    "purpose": "保留报告"
+  },
+  "19918319": {
+    "report_id": "19918319",
+    "company": "龙佰集团",
+    "broker": "摩根大通",
+    "report_date": "2026-11-05",
+    "path": "全库未明示归母/原件/19918319.pdf",
+    "sha256": "30cc4d7a1e237a3bb86f91045f842be40e69d0cdad734115ca681835c6aa4f4e",
+    "bytes": 821189,
+    "purpose": "保留报告"
+  },
+  "19918464": {
+    "report_id": "19918464",
+    "company": "药明康德",
+    "broker": "招银国际",
+    "report_date": "2026-11-10",
+    "path": "全库未明示归母/原件/19918464.pdf",
+    "sha256": "99af5c02220575863a5fed4ccdd115ec88041684532abf88e787ec22d6525309",
+    "bytes": 333011,
+    "purpose": "保留报告"
+  },
+  "19918605": {
+    "report_id": "19918605",
+    "company": "中国人保",
+    "broker": "兴业证券",
+    "report_date": "2026-11-10",
+    "path": "全库未明示归母/原件/19918605.pdf",
+    "sha256": "be09daeb00efb7fdd3acff6a35495c4a4cc8f4a13535432e58946e038bd0ccb7",
+    "bytes": 346395,
+    "purpose": "保留报告"
+  },
+  "19918839": {
+    "report_id": "19918839",
+    "company": "科沃斯",
+    "broker": "高盛",
+    "report_date": "2026-05-19",
+    "path": "全库未明示归母/原件/19918839.pdf",
+    "sha256": "180fc01d1c8e12d4717bcb4c560fa33de33c03d74c32f3460a8a8ddb5d132bbd",
+    "bytes": 344910,
+    "purpose": "保留报告"
+  },
+  "19919091": {
+    "report_id": "19919091",
+    "company": "国瓷材料",
+    "broker": "摩根大通",
+    "report_date": "2026-11-11",
+    "path": "全库未明示归母/原件/19919091.pdf",
+    "sha256": "516fc2267c0264f9de7084dc570c8118e70b123826833e12cdd08703fb1592ee",
+    "bytes": 816133,
+    "purpose": "保留报告"
+  },
+  "19919166": {
+    "report_id": "19919166",
+    "company": "圣兆药物",
+    "broker": "山西证券",
+    "report_date": "2026-11-13",
+    "path": "全库未明示归母/原件/19919166.pdf",
+    "sha256": "80e7999bb4cbc129a7a05db8c1287940ae1223f037864aa6ba192f8b704a90c5",
+    "bytes": 432884,
+    "purpose": "保留报告"
+  },
+  "19919287": {
+    "report_id": "19919287",
+    "company": "华域汽车",
+    "broker": "高盛",
+    "report_date": "2026-04-01",
+    "path": "全库未明示归母/原件/19919287.pdf",
+    "sha256": "ab535363c32b9bef105aaedbbdbbef0f98d0b2a342dd0dcb30202eaafcae04e9",
+    "bytes": 840527,
+    "purpose": "保留报告"
+  },
+  "19919347": {
+    "report_id": "19919347",
+    "company": "新罗酒店",
+    "broker": "海通国际",
+    "report_date": "2026-05-18",
+    "path": "全库未明示归母/原件/19919347.pdf",
+    "sha256": "e15066c2416ad40a89d8402fe131573ec9973c6331685da172fa99b173c972fa",
+    "bytes": 927732,
+    "purpose": "保留报告"
+  },
+  "19920119": {
+    "report_id": "19920119",
+    "company": "中国中免",
+    "broker": "摩根大通",
+    "report_date": "2026-11-18",
+    "path": "全库未明示归母/原件/19920119.pdf",
+    "sha256": "aecd9ff70c3337d854b42d62765a8b64d7296dfa45a8b20a8d1a2502e290e988",
+    "bytes": 852804,
+    "purpose": "保留报告"
+  },
+  "19920185": {
+    "report_id": "19920185",
+    "company": "九号公司",
+    "broker": "高盛",
+    "report_date": "2026-05-14",
+    "path": "全库未明示归母/原件/19920185.pdf",
+    "sha256": "c2dce5ac495cf6a54903941dd15b4e8e16e19349b8d34d02213e4cedfc2f94e1",
+    "bytes": 295392,
+    "purpose": "保留报告"
+  },
+  "19920260": {
+    "report_id": "19920260",
+    "company": "万科A",
+    "broker": "高盛",
+    "report_date": "2026-04-02",
+    "path": "全库未明示归母/原件/19920260.pdf",
+    "sha256": "77ef60290a8628c5872cb05bf02e0eff19f96e9c8073750218979828c8eab474",
+    "bytes": 475799,
+    "purpose": "保留报告"
+  },
+  "19920463": {
+    "report_id": "19920463",
+    "company": "华兰生物",
+    "broker": "高盛",
+    "report_date": "2026-03-30",
+    "path": "原件/05_归母未定/华兰生物_高盛_19920463.pdf",
+    "sha256": "29345e4de18a461a6fa9d8d869e5ba0e1d62030d26e8a43fed0e478a138df511",
+    "bytes": 350922,
+    "purpose": "保留报告"
+  },
+  "19920468": {
+    "report_id": "19920468",
+    "company": "美的集团",
+    "broker": "高盛",
+    "report_date": "2026-03-31",
+    "path": "全库未明示归母/原件/19920468.pdf",
+    "sha256": "a949178acb72bf9368986e506aff40e0387c433680af1e3667f0279ab9b51497",
+    "bytes": 504290,
+    "purpose": "保留报告"
+  },
+  "19920556": {
+    "report_id": "19920556",
+    "company": "美的集团",
+    "broker": "高盛",
+    "report_date": "2026-05-11",
+    "path": "全库未明示归母/原件/19920556.pdf",
+    "sha256": "eb33efdfa57fcbb0142d402600e06246a67b32f38865d7afda40ce3a84e77d74",
+    "bytes": 481667,
+    "purpose": "保留报告"
+  },
+  "19920698": {
+    "report_id": "19920698",
+    "company": "康龙化成",
+    "broker": "摩根大通",
+    "report_date": "2026-11-18",
+    "path": "全库未明示归母/原件/19920698.pdf",
+    "sha256": "fba2488af35eefee60a8cfaacefe3bb1b8e587a18d0db7584c79951b2984c292",
+    "bytes": 846719,
+    "purpose": "保留报告"
+  },
+  "19921147": {
+    "report_id": "19921147",
+    "company": "华峰测控",
+    "broker": "J.P. Morgan",
+    "report_date": "2026-11-19",
+    "path": "全库未明示归母/原件/19921147.pdf",
+    "sha256": "9d2e8843c8c871a0fe9e48f3e749a19ddbd08effb8b40d75923bfafcef8b08f1",
+    "bytes": 834479,
+    "purpose": "保留报告"
+  },
+  "19921812": {
+    "report_id": "19921812",
+    "company": "宏桥控股",
+    "broker": "招银国际",
+    "report_date": "2026-05-13",
+    "path": "全库未明示归母/原件/19921812.pdf",
+    "sha256": "c8cdf83fe578c1a8a7cd649149c244b3e3aed78dc8c4a0c7446aa58828152325",
+    "bytes": 847585,
+    "purpose": "保留报告"
+  },
+  "19922653": {
+    "report_id": "19922653",
+    "company": "北方华创",
+    "broker": "摩根大通",
+    "report_date": "2026-11-22",
+    "path": "全库未明示归母/原件/19922653.pdf",
+    "sha256": "e8a0ec7117b21aac6c93b2d21aac0abdf1bcc81b211af197d41b5ef453f4984a",
+    "bytes": 940145,
+    "purpose": "保留报告"
+  },
+  "19922659": {
+    "report_id": "19922659",
+    "company": "中微公司",
+    "broker": "摩根大通",
+    "report_date": "2026-11-22",
+    "path": "全库未明示归母/原件/19922659.pdf",
+    "sha256": "7b6086e6f86d00cdc89b9aa7fb1116fba2a122511188e6c3bac03775b3018540",
+    "bytes": 858572,
+    "purpose": "保留报告"
+  },
+  "19922730": {
+    "report_id": "19922730",
+    "company": "杰瑞股份",
+    "broker": "摩根大通",
+    "report_date": "2026-11-23",
+    "path": "全库未明示归母/原件/19922730.pdf",
+    "sha256": "1be4a127eb650fdf591389d1777e5e11f1cc53dae4d0ec2c0421445fd1971a2f",
+    "bytes": 1148532,
+    "purpose": "保留报告"
+  },
+  "19922756": {
+    "report_id": "19922756",
+    "company": "迈瑞医疗",
+    "broker": "高盛",
+    "report_date": "2026-03-31",
+    "path": "原件/05_归母未定/迈瑞医疗_高盛_19922756.pdf",
+    "sha256": "1a68ee6674bb79dbea7d91e7031b3eca6506357582af001a36a46a5ca4981213",
+    "bytes": 399835,
+    "purpose": "保留报告"
+  },
+  "19923354": {
+    "report_id": "19923354",
+    "company": "沪电股份",
+    "broker": "高盛",
+    "report_date": "2026-05-10",
+    "path": "原件/05_归母未定/沪电股份_高盛_19923354.pdf",
+    "sha256": "f7d73bc0f8b5f715fe9955bcb359504ad667247bc7e05ed8462940de36488dfc",
+    "bytes": 401284,
+    "purpose": "保留报告"
+  },
+  "19923505": {
+    "report_id": "19923505",
+    "company": "中微公司",
+    "broker": "华兴证券",
+    "report_date": "2026-04-01",
+    "path": "全库未明示归母/原件/19923505.pdf",
+    "sha256": "49fe3229f306789cc085bce8607dfe7c63fb8a22ff09d24e8799d63b5f7e8328",
+    "bytes": 981368,
+    "purpose": "保留报告"
+  },
+  "19923701": {
+    "report_id": "19923701",
+    "company": "美的集团",
+    "broker": "交银国际",
+    "report_date": "2026-05-11",
+    "path": "全库未明示归母/原件/19923701.pdf",
+    "sha256": "cc7b8215a01f1a79bf48b354390576b73ae4ddb60d8ce1b01a589b56a0377492",
+    "bytes": 327459,
+    "purpose": "保留报告"
+  },
+  "19924019": {
+    "report_id": "19924019",
+    "company": "潍柴动力",
+    "broker": "高盛",
+    "report_date": "2026-03-27",
+    "path": "全库未明示归母/原件/19924019.pdf",
+    "sha256": "e3c92862eac4624bde079650771a238d0d23dd3a0da9c6949067687d411f8caa",
+    "bytes": 426183,
+    "purpose": "保留报告"
+  },
+  "19924038": {
+    "report_id": "19924038",
+    "company": "福莱特",
+    "broker": "高盛",
+    "report_date": "2026-03-30",
+    "path": "全库未明示归母/原件/19924038.pdf",
+    "sha256": "abef0e199956e5253c1bfe8bb49b9a05f6db0d08f433258e41bba80ebaada1d2",
+    "bytes": 430689,
+    "purpose": "保留报告"
+  },
+  "19924230": {
+    "report_id": "19924230",
+    "company": "海信家电",
+    "broker": "高盛",
+    "report_date": "2026-03-31",
+    "path": "全库未明示归母/原件/19924230.pdf",
+    "sha256": "f09e2bad3c0ffb4146a4eabb5b1d39cc35384a67f3397d0f0672ab86f55dbae4",
+    "bytes": 507332,
+    "purpose": "保留报告"
+  },
+  "19924249": {
+    "report_id": "19924249",
+    "company": "沃森生物",
+    "broker": "高盛",
+    "report_date": "2026-03-31",
+    "path": "原件/05_归母未定/沃森生物_高盛_19924249.pdf",
+    "sha256": "268482b75362ee9ef6c983a5fd86839689e5e65a9e3e3e71ae8820dc66eb2047",
+    "bytes": 352041,
+    "purpose": "保留报告"
+  },
+  "4600619": {
+    "report_id": "4600619",
+    "company": "雅克科技",
+    "broker": "中信建投",
+    "report_date": "2026-09-02",
+    "path": "全库未明示归母/辅助原件/4600619.pdf",
+    "sha256": "3db164b082e32f619ebdeaa8c2184d7e981d62382925834b2042bab503aef6a6",
+    "bytes": 865647,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "4591407": {
+    "report_id": "4591407",
+    "company": "卓胜微",
+    "broker": "银河证券",
+    "report_date": "2026-08-27",
+    "path": "全库未明示归母/辅助原件/4591407.pdf",
+    "sha256": "12db6e8b1ed9a577a82c30042bb3785d24180a33ce5735f5f9118b868e398e8c",
+    "bytes": 10507314,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "16272650": {
+    "report_id": "16272650",
+    "company": "飞亚达",
+    "broker": "华创证券",
+    "report_date": "2026-10-11",
+    "path": "全库未明示归母/辅助原件/16272650.pdf",
+    "sha256": "18b5ffe95a4c1a34bf08d5e439958a6ca0363d3a3f34e28b2caac6fa61541149",
+    "bytes": 1829552,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "8308709": {
+    "report_id": "8308709",
+    "company": "上海银行",
+    "broker": "摩根大通",
+    "report_date": "2026-09-17",
+    "path": "全库未明示归母/辅助原件/8308709.pdf",
+    "sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f",
+    "bytes": 786454,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19922763": {
+    "report_id": "19922763",
+    "company": "海信家电",
+    "broker": "长江证券",
+    "report_date": "2026-04-01",
+    "path": "全库未明示归母/辅助原件/19922763.pdf",
+    "sha256": "c3347496efffedffa4dcefa3bcca8574cf076afb1384b2dd65df8530b949351a",
+    "bytes": 526884,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19738681": {
+    "report_id": "19738681",
+    "company": "海信家电",
+    "broker": "华泰证券",
+    "report_date": "2026-10-26",
+    "path": "全库未明示归母/辅助原件/19738681.pdf",
+    "sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0",
+    "bytes": 627859,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "4577167": {
+    "report_id": "4577167",
+    "company": "海信家电",
+    "broker": "高盛",
+    "report_date": "2026-08-18",
+    "path": "原件/05_归母未定/海信家电_高盛_4577167.pdf",
+    "sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81",
+    "bytes": 503536,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "536": {
+    "report_id": "536",
+    "company": "松发股份",
+    "broker": "申万宏源",
+    "report_date": "2026-07-07",
+    "path": "全库未明示归母/辅助原件/536.pdf",
+    "sha256": "f6d945842954b4241316826878920b476a4b33fa0aad5baff61bcdb62e4ac037",
+    "bytes": 579835,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "3285107": {
+    "report_id": "3285107",
+    "company": "九号公司",
+    "broker": "中信建投",
+    "report_date": "2026-08-14",
+    "path": "全库未明示归母/辅助原件/3285107.pdf",
+    "sha256": "0f049125c3fdd047a46ad5a82303a4de3eec3b537d0430c0865bc21186b00f37",
+    "bytes": 803944,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "2521638": {
+    "report_id": "2521638",
+    "company": "九号公司",
+    "broker": "高盛",
+    "report_date": "2026-08-12",
+    "path": "原件/05_归母未定/九号公司_高盛_2521638.pdf",
+    "sha256": "b01e4ac1aa5d4fa63f902ae0a6d2164eb55921605ff22f35b34d989e4205aa9c",
+    "bytes": 440010,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "4585004": {
+    "report_id": "4585004",
+    "company": "石头科技",
+    "broker": "华泰证券",
+    "report_date": "2026-08-25",
+    "path": "全库未明示归母/辅助原件/4585004.pdf",
+    "sha256": "119442c925ee380ec099a8eb832ae58c474b903fdf10903ed376540136c0eefc",
+    "bytes": 532671,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "842084": {
+    "report_id": "842084",
+    "company": "伟星新材",
+    "broker": "国投证券",
+    "report_date": "2026-08-07",
+    "path": "全库未明示归母/辅助原件/842084.pdf",
+    "sha256": "ff9789eb337808c950ea6c197a19a79c26301e566ebf1d7ff429f0f7d8280868",
+    "bytes": 555781,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "402": {
+    "report_id": "402",
+    "company": "潍柴动力",
+    "broker": "长江证券",
+    "report_date": "2026-06-29",
+    "path": "全库未明示归母/辅助原件/402.pdf",
+    "sha256": "5e5c7a0ece041c0237d00f3a16813c3a00093a481c2eaec57d909bebda653157",
+    "bytes": 1457784,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "4596705": {
+    "report_id": "4596705",
+    "company": "迈瑞医疗",
+    "broker": "华创证券",
+    "report_date": "2026-09-01",
+    "path": "全库未明示归母/辅助原件/4596705.pdf",
+    "sha256": "138684d759126d4f57cfbaf8ca7848d6ba0c619575ddf3414f515917f20278a5",
+    "bytes": 712772,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "16834590": {
+    "report_id": "16834590",
+    "company": "宁德时代",
+    "broker": "华泰证券",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/辅助原件/16834590.pdf",
+    "sha256": "72b017bfa4dfc5b4a545d1e3daffb2b61ec2aaf06453d0dbd2d16a08c2d7b789",
+    "bytes": 627277,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "17021517": {
+    "report_id": "17021517",
+    "company": "迪安诊断",
+    "broker": "中泰证券",
+    "report_date": "2026-10-21",
+    "path": "全库未明示归母/辅助原件/17021517.pdf",
+    "sha256": "e1a036737d344c3af735f90e8aebd62b0c7743c04a2219e4a906ae0499055613",
+    "bytes": 939204,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "18155838": {
+    "report_id": "18155838",
+    "company": "艾德生物",
+    "broker": "兴业证券",
+    "report_date": "2026-10-23",
+    "path": "全库未明示归母/辅助原件/18155838.pdf",
+    "sha256": "9c385d693e32be2ed52a3f50abf423e34460b69fa10077ae0e3627a820aabc3e",
+    "bytes": 384250,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19918983": {
+    "report_id": "19918983",
+    "company": "美的集团",
+    "broker": "招商证券",
+    "report_date": "2026-04-01",
+    "path": "全库未明示归母/辅助原件/19918983.pdf",
+    "sha256": "009f9c165cf4e727ad222f84edfd3a3817dc33000d15f9ece21566fe9401b16f",
+    "bytes": 299909,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19919460": {
+    "report_id": "19919460",
+    "company": "乐普医疗",
+    "broker": "国泰海通证券",
+    "report_date": "2026-11-15",
+    "path": "全库未明示归母/辅助原件/19919460.pdf",
+    "sha256": "a072c722a54410ea5d48eb0b67da015a3d1a284d3b7058a630a4972fc1e1c5dd",
+    "bytes": 640168,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19920267": {
+    "report_id": "19920267",
+    "company": "华兰生物",
+    "broker": "平安证券",
+    "report_date": "2026-04-02",
+    "path": "全库未明示归母/辅助原件/19920267.pdf",
+    "sha256": "7a7880ad71f850adbc668510a941b276096a8c3fc8068d348284bc02265b1747",
+    "bytes": 732822,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19920341": {
+    "report_id": "19920341",
+    "company": "万科A",
+    "broker": "长江证券",
+    "report_date": "2026-04-02",
+    "path": "全库未明示归母/辅助原件/19920341.pdf",
+    "sha256": "6dff9f614cccf6d4677838fdb0d383bb883d0d73400f65ed833ba56469c44fa9",
+    "bytes": 542446,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19922906": {
+    "report_id": "19922906",
+    "company": "美的集团",
+    "broker": "开源证券",
+    "report_date": "2026-04-01",
+    "path": "全库未明示归母/辅助原件/19922906.pdf",
+    "sha256": "8610f5b15d8bb84857646e31174a6bf6c2c695d68197072254aa1f4218c5536b",
+    "bytes": 456193,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  },
+  "19924225": {
+    "report_id": "19924225",
+    "company": "美的集团",
+    "broker": "银河证券",
+    "report_date": "2026-03-31",
+    "path": "全库未明示归母/辅助原件/19924225.pdf",
+    "sha256": "cde265e25770044ce7ea7a6fe1c1129c40b95ef52d627a5fd95f78d4558abeb1",
+    "bytes": 1262742,
+    "purpose": "跨篇说明原件，不计保留报告数"
+  }
+}

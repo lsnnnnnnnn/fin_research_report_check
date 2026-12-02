@@ -1,0 +1,40 @@
+[
+  {
+    "report_id": "16273066",
+    "broker_recorded": "UBS",
+    "research_brand": "UBS/瑞银",
+    "confirmed_preparing_legal_entity": "瑞银证券有限责任公司",
+    "physical_page": 1,
+    "pdf_sha256": "6c2248854c5f5a99f37b6446fc128db5de790f8a15ede20dd0488b6eab09aadd",
+    "cover_logo_visual_checked": true,
+    "cover_image": "/Users/shengenli/Documents/ChatGPT/策略/outputs/full_library_profit_habits_20261202/nonbare_original_checks/16273066_p1.png",
+    "comparison_report_id": "34",
+    "comparison_report_issuer_same": true,
+    "scope": "仅对这两个英文目录名条目合并到对应中文法人；不将集团所有跨法人成员自动合并。",
+    "cover_issuer_evidence": [
+      "本证券研究报告由瑞银证券有限责任公司编制. 分析师声明及要求披露的项目，包括UBS(瑞银)发布的有关Quantitative"
+    ],
+    "comparison_cover_issuer_evidence": [
+      "本证券研究报告由瑞银证券有限责任公司编制. 分析师声明及要求披露的项目，包括UBS(瑞银)发布的有关Quantitative"
+    ]
+  },
+  {
+    "report_id": "19921147",
+    "broker_recorded": "J.P. Morgan",
+    "research_brand": "J.P. Morgan/摩根大通",
+    "confirmed_preparing_legal_entity": "摩根大通证券（中国）有限公司",
+    "physical_page": 1,
+    "pdf_sha256": "9d2e8843c8c871a0fe9e48f3e749a19ddbd08effb8b40d75923bfafcef8b08f1",
+    "cover_logo_visual_checked": true,
+    "cover_image": "/Users/shengenli/Documents/ChatGPT/策略/outputs/full_library_profit_habits_20261202/nonbare_original_checks/19921147_p1.png",
+    "comparison_report_id": "203",
+    "comparison_report_issuer_same": true,
+    "scope": "仅对这两个英文目录名条目合并到对应中文法人；不将集团所有跨法人成员自动合并。",
+    "cover_issuer_evidence": [
+      "元，增速进一步加快（环比/同比增长72%/159%）。2026 年3 季度 摩根大通证券（中国）有限公司"
+    ],
+    "comparison_cover_issuer_evidence": [
+      "2026 年9 月的目标价21.60 元），并维持“增持”评级，原因是 摩根大通证券（中国）有限公司"
+    ]
+  }
+]

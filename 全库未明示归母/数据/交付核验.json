@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "whole_catalog_partition": true,
+  "whole_report_exclusion": true,
+  "unique_report_counting": true,
+  "known_adjustment_vs_unknown_ownership_separate": true,
+  "original_PDF_SHA_checks": 293,
+  "full_catalog_broker_and_identity_denominators": true,
+  "monthly_denominators_and_periods": true,
+  "snapshot_reports": 18010,
+  "retained_reports": 270,
+  "unresolved_reports": 127
+}

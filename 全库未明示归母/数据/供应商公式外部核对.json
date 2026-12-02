@@ -1,0 +1,191 @@
+{
+  "checked_at": "2026-12-02",
+  "purpose": "只核原券商公开PDF/官网是否给出可直接适用于本批报告的净利润字段定义；不是一般会计规则检索。",
+  "decision": {
+    "unknown_reports_released_by_external_uniform_definition": 0,
+    "reason": "找到历史方法说明及若干原券商分配表，但没有找到可证明本批2026年全部同名字段统一股东归属、全部调整项目和优先分配处理的公开字段规范。保留逐篇已有证据；不能把历史规则或别篇表格自动外推到只有简表的报告。"
+  },
+  "rules": [
+    {
+      "vendor": "UBS",
+      "labels": [
+        "净利润(UBS)",
+        "Net income (UBS)",
+        "Net profit (UBS)"
+      ],
+      "primary_links": [
+        {
+          "url": "https://wsp-blog-images.s3.amazonaws.com/uploads/2022/09/08080147/UBS-Valuation-Multiples-Primer.pdf#page=6",
+          "title": "UBS Warburg, Valuation Multiples: A Primer",
+          "report_date": "2001-11",
+          "physical_pages": [
+            6,
+            7,
+            37
+          ],
+          "provenance": "原券商PDF，第三方公开镜像；封面具UBSW作者，正文及末页注明UBS Warburg。不是当代官方字段词典。"
+        }
+      ],
+      "what_is_public": "历史原研报建议剔除商誉摊销及真正一次性项目，租赁只有重大时才统一调整；市盈率以归属普通股股东的利润为分母。这能说明UBS曾使用调整后的估值利润，不能把市盈率定义直接当2026净利润(UBS)字段的股东归属定义。",
+      "what_is_not_established": "未找到本批简表字段逐项定义、少数损益及优先股/永续债分配处理、特殊项目逐年调整清单，亦未找到2001方法在2026全部报告无变化的保证。",
+      "local_original_checks": [
+        {
+          "report_id": "9",
+          "physical_page": 1,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9.pdf",
+          "pdf_sha256": "32b61ffa2f4a479aba7d3fdb0b9aa79771b36cf3dc67529941562bf5475e7bec",
+          "finding": "亿纬锂能简表只有净利润(UBS)、稀释EPS及商誉/例外/特殊项目之前的估值脚注；7页全文未提供股东分配链或净利专门定义。"
+        },
+        {
+          "report_id": "34",
+          "physical_page": 1,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/34.pdf",
+          "pdf_sha256": "f6be74f0c7e8d8fb6bc46f2416234cb2e1ae3d639c9fd38bcb5800510ccf1f32",
+          "finding": "春风动力同类简表；全文脚注未补出少数股东分配或优先分配。"
+        },
+        {
+          "report_id": "514",
+          "physical_page": 6,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/514.pdf",
+          "pdf_sha256": "f62b22039c50faec8c88a796bdcf28c0e1b0cbfaf6e2cdf061f521392a77523f",
+          "finding": "爱博医疗完整表包含税后利润、优先股股息、损益表少数股东行、非常项目、本地GAAP及UBS净利；2023本地GAAP304与UBS289并不相同。该篇可按原表链和列位核对，证明UBS与本地GAAP标签不能一般互换。"
+        }
+      ],
+      "can_release_unknown": false,
+      "permitted_use": "有本篇分配链时逐格按原表解释；只有简表及同名标签时保留股东归属未知。UBS调整利润单独保存，不自动并入普通归母。",
+      "forbidden_inference": "不得由EPS×股数、PE分母或同券商另一篇报告反推本篇为归母。"
+    },
+    {
+      "vendor": "UBS",
+      "labels": [
+        "净利润(本地GAAP)",
+        "Net income (local GAAP)"
+      ],
+      "primary_links": [
+        {
+          "url": "https://wsp-blog-images.s3.amazonaws.com/uploads/2022/09/08080147/UBS-Valuation-Multiples-Primer.pdf#page=37",
+          "title": "UBS Warburg历史估值方法原PDF",
+          "physical_pages": [
+            37
+          ]
+        }
+      ],
+      "what_is_public": "本地GAAP字样标识当地报表准则；本批部分完整UBS表将该行放在少数损益、优先分配之后，并另外列UBS净利。",
+      "what_is_not_established": "GAAP本身不是股东归属标签；未找到覆盖本批所有报告的统一分配定义。没有本篇分配链，不能仅凭本地GAAP确认归母、普通股或合并层级。",
+      "local_original_checks": [
+        {
+          "report_id": "514",
+          "physical_page": 6,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/514.pdf",
+          "pdf_sha256": "f62b22039c50faec8c88a796bdcf28c0e1b0cbfaf6e2cdf061f521392a77523f",
+          "finding": "本篇存在分配链，可核本篇各年；不能把该表扩展成所有UBS简表的通用定义。"
+        }
+      ],
+      "can_release_unknown": false,
+      "permitted_use": "继续仅对有原表分配链的本篇本年作判断。"
+    },
+    {
+      "vendor": "J.P. Morgan",
+      "labels": [
+        "调整后净利润",
+        "Adjusted net income"
+      ],
+      "primary_links": [
+        {
+          "url": "https://psc.ky.gov/PSCSCF/2007%20cases/2007-00455/E.ON_AG%20Response%20volume%202%20part%20E_021408.pdf#page=26",
+          "title": "JPMorgan European Equity Research, Chris Rogers, 14 January 2008",
+          "physical_pages": [
+            26
+          ],
+          "provenance": "监管机构公开档案内的原JPMorgan研究报告。只作为历史实物例，不充当2026统一规则。"
+        }
+      ],
+      "what_is_public": "历史JPM原报告同时列少数权益损益、持续经营净利、报告净利和调整后净利；历史各年调整后净利与报告净利可不同，说明该标签含模型调整。",
+      "what_is_not_established": "未找到对所有JPM公司/行业有效的调整清单和统一股东分配词典。本批银行表仍可能有未独立列示的优先股/永续分配，不能用非银行链一概填补。",
+      "local_original_checks": [
+        {
+          "report_id": "112",
+          "physical_page": 4,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/112.pdf",
+          "pdf_sha256": "7bb4abcfdd8d238b0e48c63a9600ef4cb359a95b104adfe3604274fa854e750c",
+          "finding": "华勤技术本篇存在调整税前利润、税、少数损益、调整后净利链，可按本篇原表核。"
+        },
+        {
+          "report_id": "203",
+          "physical_page": 4,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/203.pdf",
+          "pdf_sha256": "924767f83092c35ca04c4011a2cb3d19478e035cc3c74439a239c2a53badc125",
+          "finding": "龙佰集团本篇存在税前、税、少数损益、调整后净利链；这不是全机构统一调整明细。"
+        },
+        {
+          "report_id": "415326",
+          "physical_page": 4,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/415326.pdf",
+          "pdf_sha256": "391eee75290d98c6fd4e86d3fa78840b5c8720275cf9f51adedd354ff65e536a",
+          "finding": "宁波银行分配链存在约1023百万元额外差，不能仅凭相似表式忽略或自动归为某种优先分配。"
+        }
+      ],
+      "can_release_unknown": false,
+      "permitted_use": "可以把明确标签解释为调整后利润；具体股东层级仅由本篇明示/分配链确认；不可统一等同监管口径扣非归母。"
+    },
+    {
+      "vendor": "Morgan Stanley",
+      "labels": [
+        "ModelWare净利润",
+        "ModelWare net income",
+        "ModelWare net inc"
+      ],
+      "primary_links": [
+        {
+          "url": "https://thinksheet.wordpress.com/wp-content/uploads/2015/05/morgan-stanley-thinksheet-report-2-28-2006.pdf#page=15",
+          "title": "Morgan Stanley Equity Research, Stock Ranking Update: Growth over Value",
+          "report_date": "2006-02-28",
+          "physical_pages": [
+            15
+          ],
+          "provenance": "原Morgan Stanley研究PDF的公开镜像，正文与分析师认证可读。"
+        },
+        {
+          "url": "https://www.morganstanley.com/asiaresearch/assets/pdf/morgan-stanley-2024-all-asia-research-brochure.pdf#page=19",
+          "title": "Morgan Stanley 2024 All-Asia Research brochure",
+          "physical_pages": [
+            17,
+            19,
+            20,
+            22,
+            24,
+            29,
+            33
+          ],
+          "provenance": "Morgan Stanley官网公开PDF，刊载2023研究样例；检验当代模板确有ModelWare及例外脚注。"
+        }
+      ],
+      "what_is_public": "2006原报告说明ModelWare净利由税后经营利润、净融资损益及其他损益构成；其跨公司调整包括商誉摊销、分析师认定一次性项目、重大经营租赁资本化及特定库存准则调整。官网2024样例仍注明一般采用ModelWare，但部分字段特别标为按一致预期方法或Refinitiv来源。",
+      "what_is_not_established": "已确认这是券商调整框架，却未从当前可取得原PDF找到本批2026逐字段完整股东分配定义与逐年调整桥；历史方法也不能保证无分公司/行业/年份变化。官网模板的一般声明不能抹掉字段专用脚注。",
+      "local_original_checks": [
+        {
+          "report_id": "294",
+          "physical_page": 1,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/294.pdf",
+          "pdf_sha256": "e670989bfebbe756c9cf01b3a7feb2f081536f7327c77112563a7af5b1ba7be4",
+          "finding": "阳光电源首页明确ModelWare净利及一般框架脚注；仍需看具体字段与特别标记。"
+        },
+        {
+          "report_id": "1121",
+          "physical_page": 1,
+          "path": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1121.pdf",
+          "pdf_sha256": "07afce0e12dae7d94c6514c52888b3a9996e35d2c29e742802fca4d845bd944d",
+          "finding": "海光信息同样明确ModelWare净利；不能由相邻EPS或市场一致预期标签推定全部字段来源相同。"
+        }
+      ],
+      "can_release_unknown": false,
+      "permitted_use": "可确认券商自定义调整利润这一大类；未明示母公司/普通股层级的仍保留相应归属未知。若原篇自有分配或调整桥，再在本篇核对。"
+    }
+  ],
+  "search_boundaries": {
+    "relied_on": "只依赖上列官网或原券商PDF；公司年报自身财务指标、贷款协议中同名Adjusted Net Income、第三方教学转述均不作券商研究字段词典。",
+    "not_claimed": "本次未找到，不等于该券商从未向客户提供定义；也不代表已有本篇证据失效。",
+    "avoid": "不根据EPS相符推归母，不把统计常见性当逐篇证据，不为降低未知数量假设模板统一。"
+  },
+  "remaining_data_request": "若要一次消除只有简表的UBS股东归属疑问，需要券商对应2026模板/字段说明，或同一篇完整模型内的股东分配与异常项目桥；供应商只能提供名字映射而无原篇桥时仍不能批量确认。"
+}

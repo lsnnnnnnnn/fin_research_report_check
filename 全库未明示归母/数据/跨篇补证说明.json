@@ -1,0 +1,643 @@
+{
+  "status": "frozen",
+  "reviewed_at": "2026-12-02",
+  "closed_report_ids": [
+    "427621",
+    "19924230",
+    "19861907"
+  ],
+  "additional_PDF_ids": [
+    "8308709",
+    "19922763",
+    "19738681",
+    "4577167"
+  ],
+  "scope_rule": "这些报告本身没有明示归母，仍留在270篇；只是由跨篇证据补明利润解释。",
+  "override_reports": [
+    {
+      "report_id": "427621",
+      "company": "上海银行",
+      "broker_recorded": "摩根大通",
+      "report_date": "2026-08-04",
+      "type": [
+        "归母扣优先股股息（同人后篇明确定义）"
+      ],
+      "metric_family_known": true,
+      "original_profit_meaning_unresolved": false,
+      "shareholder_layer_unresolved": false,
+      "unresolved_any_relevant_profit": false,
+      "unknown": false,
+      "profit_amount_present": true,
+      "conclusion": "这里的调整后净利润是归母利润减去已支付优先股股息。2026-09-17同公司、同执业号后篇给出定义；两篇FY24/25历史同数，未来修订幅度也与旧新向量相符。它是股东分摊后的调整数，不能直接当标准归母；历年各项调整桥仍未完全公开。",
+      "evidence": [
+        {
+          "physical_page": 2,
+          "original_text": "调整后的净利润 23,389 23,800 24,414 25,167",
+          "context": "贷款损失准备计提 (14,606) (13,247) (13,960) (14,803) 调整后的税前利润 28,284 28,733 29,459 30,328 调整后的净利润 23,389 23,800 24,414 25,167 调整后的每股收益 1.43 1.45 1.49 1.53"
+        },
+        {
+          "physical_page": 4,
+          "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167 股东权益 254,193 256,200 273,414 291,252 309,654",
+          "context": "所得税 (3,460) (4,111) (4,170) (4,283) (4,399) 其他负债 602,829 726,160 734,979 765,243 804,735 少数股东损益 (1) 21 40 40 40 总负债 2,971,999 3,052,226 3,232,368 3,441,293 3,667,400 调整后净利润 22,756 23,389 23,800 24,414 25,167 股东权益 254,193 256,200 273,414 291,252 309,654 少数股东权益 464 325 365 405 446"
+        },
+        {
+          "physical_page": 1,
+          "original_text": "调整后的净利润 - 23,824 23,800 -0.1%",
+          "context": "重要变更(财年12月份结束) 旧 新 Δ 调整后的净利润 - 23,824 23,800 -0.1% 26E (百万元)"
+        },
+        {
+          "physical_page": 1,
+          "original_text": "调整后的净利润 - 24,450 24,414 -0.1%",
+          "context": "调整后的净利润 - 23,824 23,800 -0.1% 26E (百万元) 调整后的净利润 - 24,450 24,414 -0.1% 27E (百万元)"
+        },
+        {
+          "report_id": "8308709",
+          "physical_page": 1,
+          "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+          "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+          "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+        },
+        {
+          "report_id": "8308709",
+          "physical_page": 4,
+          "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+          "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+          "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+        },
+        {
+          "report_id": "427621",
+          "physical_page": 4,
+          "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+          "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+          "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+        },
+        {
+          "report_id": "427621",
+          "physical_page": 1,
+          "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+          "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+          "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+        }
+      ],
+      "anomaly": [
+        "历史及未来可能另有模型调整；本次只解释指标及股东层级，不声称已得到每项调整额或能还原标准归母。这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。"
+      ],
+      "rows": [
+        {
+          "original_label": "调整后的净利润 23,389 23,800 24,414 25,167",
+          "printed_amount": "23,389 / 23,800 / 24,414 / 25,167",
+          "period": "元 FY25A FY26E FY27E FY28E",
+          "physical_page": 2,
+          "table_role": "原文财务表/正文（保留页码，不由库内表角色代替原题）",
+          "unit": null,
+          "type": "归母扣优先股股息（同人后篇明确定义）",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "unknown": false,
+          "evidence": "贷款损失准备计提 (14,606) (13,247) (13,960) (14,803) 调整后的税前利润 28,284 28,733 29,459 30,328 调整后的净利润 23,389 23,800 24,414 25,167 调整后的每股收益 1.43 1.45 1.49 1.53",
+          "allocation_chain_on_same_page": false,
+          "original_profit_meaning_unresolved": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "这里的调整后净利润是归母利润减去已支付优先股股息。2026-09-17同公司、同执业号后篇给出定义；两篇FY24/25历史同数，未来修订幅度也与旧新向量相符。它是股东分摊后的调整数，不能直接当标准归母；历年各项调整桥仍未完全公开。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "8308709",
+              "physical_page": 1,
+              "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+              "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "8308709",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+              "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+              "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 1,
+              "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+              "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            }
+          ]
+        },
+        {
+          "original_label": "调整后净利润 22,756 23,389 23,800 24,414 25,167 股东权益 254,193 256,200 273,414 291,252 309,654",
+          "printed_amount": "22,756 / 23,389 / 23,800 / 24,414 / 25,167",
+          "period": "损益表 FY24A FY25A FY26E FY27E FY28E 资产负债表 FY24A FY25A FY26E FY27E FY28E",
+          "physical_page": 4,
+          "table_role": "原文财务表/正文（保留页码，不由库内表角色代替原题）",
+          "unit": null,
+          "type": "归母扣优先股股息（同人后篇明确定义）",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "unknown": false,
+          "evidence": "所得税 (3,460) (4,111) (4,170) (4,283) (4,399) 其他负债 602,829 726,160 734,979 765,243 804,735 少数股东损益 (1) 21 40 40 40 总负债 2,971,999 3,052,226 3,232,368 3,441,293 3,667,400 调整后净利润 22,756 23,389 23,800 24,414 25,167 股东权益 254,193 256,200 273,414 291,252 309,654 少数股东权益 464 325 365 405 446",
+          "allocation_chain_on_same_page": false,
+          "original_profit_meaning_unresolved": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "这里的调整后净利润是归母利润减去已支付优先股股息。2026-09-17同公司、同执业号后篇给出定义；两篇FY24/25历史同数，未来修订幅度也与旧新向量相符。它是股东分摊后的调整数，不能直接当标准归母；历年各项调整桥仍未完全公开。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "8308709",
+              "physical_page": 1,
+              "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+              "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "8308709",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+              "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+              "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 1,
+              "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+              "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            }
+          ]
+        },
+        {
+          "physical_page": 1,
+          "original_label": "调整后的净利润（首页旧/新）",
+          "printed_amount": "23,824 / 23,800",
+          "period": "FY26E旧 / FY26E新",
+          "unit": "百万元",
+          "table_role": "重要变更",
+          "evidence": "427621 p1原列旧23,824、新23,800；26E；单位百万元。",
+          "type": "归母扣优先股股息（同人后篇明确定义）",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "original_profit_meaning_unresolved": false,
+          "unknown": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "这里的调整后净利润是归母利润减去已支付优先股股息。2026-09-17同公司、同执业号后篇给出定义；两篇FY24/25历史同数，未来修订幅度也与旧新向量相符。它是股东分摊后的调整数，不能直接当标准归母；历年各项调整桥仍未完全公开。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "8308709",
+              "physical_page": 1,
+              "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+              "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "8308709",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+              "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+              "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 1,
+              "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+              "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            }
+          ]
+        },
+        {
+          "physical_page": 1,
+          "original_label": "调整后的净利润（首页旧/新）",
+          "printed_amount": "24,450 / 24,414",
+          "period": "FY27E旧 / FY27E新",
+          "unit": "百万元",
+          "table_role": "重要变更",
+          "evidence": "427621 p1原列旧24,450、新24,414；27E；单位百万元。",
+          "type": "归母扣优先股股息（同人后篇明确定义）",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "original_profit_meaning_unresolved": false,
+          "unknown": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "这里的调整后净利润是归母利润减去已支付优先股股息。2026-09-17同公司、同执业号后篇给出定义；两篇FY24/25历史同数，未来修订幅度也与旧新向量相符。它是股东分摊后的调整数，不能直接当标准归母；历年各项调整桥仍未完全公开。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "8308709",
+              "physical_page": 1,
+              "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+              "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "8308709",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+              "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+              "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 4,
+              "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+              "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            },
+            {
+              "report_id": "427621",
+              "physical_page": 1,
+              "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+              "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+              "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+            }
+          ]
+        }
+      ],
+      "allocation_chains": [],
+      "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2",
+      "scope_note": "整篇目标公司所有已定位期间（历史、季度、预测）；品牌名与股东归属分开。金额/期间/单位未单独定位的格子留空，证据原句保留。",
+      "profit_pattern": "归母扣优先股股息（同人后篇明确定义）",
+      "unresolved_periods": [],
+      "unresolved_period_evidence": [],
+      "unknown_reason": "",
+      "adjustment_reconciliation_unknown": true,
+      "adjudication_frozen": true,
+      "after_the_fact_corroboration": true,
+      "literal_parent_claimed_in_this_report": false,
+      "cross_report_evidence": [
+        {
+          "report_id": "8308709",
+          "physical_page": 1,
+          "original_text": "因此，26-28 财年的调整后净利润（归母利润减去已支付的优先股股息）预测分别上调2%/0.8%/0.8%。",
+          "context": "同一上海银行研究系列、同一执业编号S1730524080002陈昊旻，对调整后净利润给了明确指标定义。",
+          "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+        },
+        {
+          "report_id": "8308709",
+          "physical_page": 4,
+          "original_text": "调整后净利润 22,756 23,389 24,288 24,618 25,379",
+          "context": "FY24A/FY25A/FY26E/FY27E/FY28E；百万元；历史两年与427621相同；未来由旧模型更新。",
+          "pdf_sha256": "3da0d891601ec56c5c746b04e3f329246abc7424a25c6b298ce2a55795bcd62f"
+        },
+        {
+          "report_id": "427621",
+          "physical_page": 4,
+          "original_text": "调整后净利润 22,756 23,389 23,800 24,414 25,167",
+          "context": "同五期间百万元；该表行位于少数股东损益之后，但不冒充仅凭税-少数链已完整复算。",
+          "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+        },
+        {
+          "report_id": "427621",
+          "physical_page": 1,
+          "original_text": "调整后的净利润 - 26E (百万元) 旧23,824 新23,800 -0.1%；调整后的净利润 - 27E (百万元) 旧24,450 新24,414 -0.1%。",
+          "context": "本篇首页旧/新预测也是同名调整后净利润，不能漏掉旧模型金额。",
+          "pdf_sha256": "c61e62d84c99fa967466a41e173deb6f432a45a2004a7e67bc07a0e12ad9a4d2"
+        }
+      ],
+      "cross_report_scope_limit": "这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+      "cross_report_revision_calculations": [
+        {
+          "period": 2026,
+          "old": "23800",
+          "new": "24288",
+          "amount_unit": "百万元",
+          "calculated_change_percent": "2.050420168067226890756302500",
+          "printed_change_percent": "2",
+          "printed_precision_percent": "1.0",
+          "compatible_with_printed_precision": true
+        },
+        {
+          "period": 2027,
+          "old": "24414",
+          "new": "24618",
+          "amount_unit": "百万元",
+          "calculated_change_percent": "0.835586139100516097321209100",
+          "printed_change_percent": "0.8",
+          "printed_precision_percent": "0.10",
+          "compatible_with_printed_precision": true
+        },
+        {
+          "period": 2028,
+          "old": "25167",
+          "new": "25379",
+          "amount_unit": "百万元",
+          "calculated_change_percent": "0.842372948702666189851790000",
+          "printed_change_percent": "0.8",
+          "printed_precision_percent": "0.10",
+          "compatible_with_printed_precision": true
+        }
+      ],
+      "full_text_profit_claim_audit": "cross_report_three_cases_full_text_audit.json"
+    },
+    {
+      "report_id": "19924230",
+      "company": "海信家电",
+      "broker_recorded": "高盛",
+      "report_date": "2026-03-31",
+      "type": [
+        "跨篇已公布实际归母解释"
+      ],
+      "metric_family_known": true,
+      "original_profit_meaning_unresolved": false,
+      "shareholder_layer_unresolved": false,
+      "unresolved_any_relevant_profit": false,
+      "unknown": false,
+      "profit_amount_present": true,
+      "conclusion": "本篇2025年31.87亿元及2025Q4的3.75亿元净利润，均对应同公司已公布的归母净利润。两个期间的收入、利润和增速同时对应明示归母报告；另有同高盛股东利润表及分列少数损益的原表复证。这里没有未来净利润金额待解释。",
+      "evidence": [
+        {
+          "physical_page": 1,
+          "original_text": "符合预期。公司2025年实现总收入/净利润人民币879.28亿/31.87亿元(较高盛预测低 nicolas.yi@goldmansachs.cn",
+          "context": "海信家电于3月30日盘后公布的2025年业绩显示收入略低于我们的预期,但利润基本 伊健 +86(21)2401-8922 | 符合预期。公司2025年实现总收入/净利润人民币879.28亿/31.87亿元(较高盛预测低 nicolas.yi@goldmansachs.cn 4%/低1%),同比下降5%/5%。隐含2025年四季度收入/净利润为人民币163.96亿 高盛(中国)证券有限责任公司"
+        },
+        {
+          "physical_page": 1,
+          "original_text": "4%/低1%),同比下降5%/5%。隐含2025年四季度收入/净利润为人民币163.96亿 高盛(中国)证券有限责任公司",
+          "context": "+86(21)2401-8922 | 符合预期。公司2025年实现总收入/净利润人民币879.28亿/31.87亿元(较高盛预测低 nicolas.yi@goldmansachs.cn 4%/低1%),同比下降5%/5%。隐含2025年四季度收入/净利润为人民币163.96亿 高盛(中国)证券有限责任公司 唐欢/3.75亿元,同比下降26%/32%。公司将2025年派息率从2024年的51%提高至55%, +86(21)2401-8738 |"
+        },
+        {
+          "report_id": "19922763",
+          "physical_page": 1,
+          "original_text": "2025 年公司实现营业收入879.28 亿元，同比下滑5.19%，实现归母净利润31.87 亿元，同比下滑4.82%；其中，2025Q4 公司实现营业收入163.96 亿元，同比下滑26.03%，实现归母净利润3.75 亿元，同比下滑32.46%。",
+          "context": "同一已公布实际的两个期间，同时核收入、利润及两组同比；并非拿其他券商预测替代高盛预测。",
+          "pdf_sha256": "c3347496efffedffa4dcefa3bcca8574cf076afb1384b2dd65df8530b949351a"
+        },
+        {
+          "report_id": "4577167",
+          "physical_page": 2,
+          "original_text": "Net income to shareholders ... 2025 3,187；Total sales/revenues ... 2025 87,928。",
+          "context": "同公司同高盛团队后篇，单位人民币百万元，FY25股东利润与收入共同支持原31.87/879.28亿元。",
+          "pdf_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81"
+        },
+        {
+          "report_id": "19738681",
+          "physical_page": 3,
+          "original_text": "季度财报数据总结（单位：百万元）：4Q25总收入16,395.79、归母净利润374.78、少数股东损益286.29；25A总收入87,928.49、归母净利润3,186.57、少数股东损益1,547.24。",
+          "context": "独立交叉检查：374.78/100=3.7478亿元→3.75；3186.57/100=31.8657亿元→31.87；合并利润两期分别661.07/4733.81百万元，明显不同于目标裸名净利。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        }
+      ],
+      "anomaly": [
+        "Q4金额原先因原文换行混入署名栏留空，本次回原件补读为3.75亿元。这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。"
+      ],
+      "rows": [
+        {
+          "original_label": "符合预期。公司2025年实现总收入/净利润人民币879.28亿/31.87亿元(较高盛预测低 nicolas.yi@goldmansachs.cn",
+          "printed_amount": "31.87",
+          "period": "2025年",
+          "physical_page": 1,
+          "table_role": "原文财务表/正文（保留页码，不由库内表角色代替原题）",
+          "unit": "亿元",
+          "type": "跨篇已公布实际归母解释",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "unknown": false,
+          "evidence": "海信家电于3月30日盘后公布的2025年业绩显示收入略低于我们的预期,但利润基本 伊健 +86(21)2401-8922 | 符合预期。公司2025年实现总收入/净利润人民币879.28亿/31.87亿元(较高盛预测低 nicolas.yi@goldmansachs.cn 4%/低1%),同比下降5%/5%。隐含2025年四季度收入/净利润为人民币163.96亿 高盛(中国)证券有限责任公司",
+          "allocation_chain_on_same_page": false,
+          "original_profit_meaning_unresolved": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "本篇2025年31.87亿元及2025Q4的3.75亿元净利润，均对应同公司已公布的归母净利润。两个期间的收入、利润和增速同时对应明示归母报告；另有同高盛股东利润表及分列少数损益的原表复证。这里没有未来净利润金额待解释。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "19922763",
+              "physical_page": 1,
+              "original_text": "2025 年公司实现营业收入879.28 亿元，同比下滑5.19%，实现归母净利润31.87 亿元，同比下滑4.82%；其中，2025Q4 公司实现营业收入163.96 亿元，同比下滑26.03%，实现归母净利润3.75 亿元，同比下滑32.46%。",
+              "context": "同一已公布实际的两个期间，同时核收入、利润及两组同比；并非拿其他券商预测替代高盛预测。",
+              "pdf_sha256": "c3347496efffedffa4dcefa3bcca8574cf076afb1384b2dd65df8530b949351a"
+            },
+            {
+              "report_id": "4577167",
+              "physical_page": 2,
+              "original_text": "Net income to shareholders ... 2025 3,187；Total sales/revenues ... 2025 87,928。",
+              "context": "同公司同高盛团队后篇，单位人民币百万元，FY25股东利润与收入共同支持原31.87/879.28亿元。",
+              "pdf_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81"
+            },
+            {
+              "report_id": "19738681",
+              "physical_page": 3,
+              "original_text": "季度财报数据总结（单位：百万元）：4Q25总收入16,395.79、归母净利润374.78、少数股东损益286.29；25A总收入87,928.49、归母净利润3,186.57、少数股东损益1,547.24。",
+              "context": "独立交叉检查：374.78/100=3.7478亿元→3.75；3186.57/100=31.8657亿元→31.87；合并利润两期分别661.07/4733.81百万元，明显不同于目标裸名净利。",
+              "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+            }
+          ]
+        },
+        {
+          "original_label": "4%/低1%),同比下降5%/5%。隐含2025年四季度收入/净利润为人民币163.96亿 高盛(中国)证券有限责任公司",
+          "printed_amount": "3.75",
+          "period": "2025年四季度",
+          "physical_page": 1,
+          "table_role": "原文财务表/正文（保留页码，不由库内表角色代替原题）",
+          "unit": "亿元",
+          "type": "跨篇已公布实际归母解释",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "unknown": false,
+          "evidence": "19924230 p1换行被署名栏打断，原句连读：隐含2025年四季度收入/净利润为人民币163.96亿/3.75亿元，同比下降26%/32%。",
+          "allocation_chain_on_same_page": false,
+          "original_profit_meaning_unresolved": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "本篇2025年31.87亿元及2025Q4的3.75亿元净利润，均对应同公司已公布的归母净利润。两个期间的收入、利润和增速同时对应明示归母报告；另有同高盛股东利润表及分列少数损益的原表复证。这里没有未来净利润金额待解释。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "19922763",
+              "physical_page": 1,
+              "original_text": "2025 年公司实现营业收入879.28 亿元，同比下滑5.19%，实现归母净利润31.87 亿元，同比下滑4.82%；其中，2025Q4 公司实现营业收入163.96 亿元，同比下滑26.03%，实现归母净利润3.75 亿元，同比下滑32.46%。",
+              "context": "同一已公布实际的两个期间，同时核收入、利润及两组同比；并非拿其他券商预测替代高盛预测。",
+              "pdf_sha256": "c3347496efffedffa4dcefa3bcca8574cf076afb1384b2dd65df8530b949351a"
+            },
+            {
+              "report_id": "4577167",
+              "physical_page": 2,
+              "original_text": "Net income to shareholders ... 2025 3,187；Total sales/revenues ... 2025 87,928。",
+              "context": "同公司同高盛团队后篇，单位人民币百万元，FY25股东利润与收入共同支持原31.87/879.28亿元。",
+              "pdf_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81"
+            },
+            {
+              "report_id": "19738681",
+              "physical_page": 3,
+              "original_text": "季度财报数据总结（单位：百万元）：4Q25总收入16,395.79、归母净利润374.78、少数股东损益286.29；25A总收入87,928.49、归母净利润3,186.57、少数股东损益1,547.24。",
+              "context": "独立交叉检查：374.78/100=3.7478亿元→3.75；3186.57/100=31.8657亿元→31.87；合并利润两期分别661.07/4733.81百万元，明显不同于目标裸名净利。",
+              "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+            }
+          ]
+        }
+      ],
+      "allocation_chains": [],
+      "pdf_sha256": "f09e2bad3c0ffb4146a4eabb5b1d39cc35384a67f3397d0f0672ab86f55dbae4",
+      "scope_note": "整篇目标公司所有已定位期间（历史、季度、预测）；品牌名与股东归属分开。金额/期间/单位未单独定位的格子留空，证据原句保留。",
+      "profit_pattern": "跨篇已公布实际归母解释",
+      "unresolved_periods": [],
+      "unresolved_period_evidence": [],
+      "unknown_reason": "",
+      "adjustment_reconciliation_unknown": false,
+      "adjudication_frozen": true,
+      "after_the_fact_corroboration": true,
+      "literal_parent_claimed_in_this_report": false,
+      "cross_report_evidence": [
+        {
+          "report_id": "19922763",
+          "physical_page": 1,
+          "original_text": "2025 年公司实现营业收入879.28 亿元，同比下滑5.19%，实现归母净利润31.87 亿元，同比下滑4.82%；其中，2025Q4 公司实现营业收入163.96 亿元，同比下滑26.03%，实现归母净利润3.75 亿元，同比下滑32.46%。",
+          "context": "同一已公布实际的两个期间，同时核收入、利润及两组同比；并非拿其他券商预测替代高盛预测。",
+          "pdf_sha256": "c3347496efffedffa4dcefa3bcca8574cf076afb1384b2dd65df8530b949351a"
+        },
+        {
+          "report_id": "4577167",
+          "physical_page": 2,
+          "original_text": "Net income to shareholders ... 2025 3,187；Total sales/revenues ... 2025 87,928。",
+          "context": "同公司同高盛团队后篇，单位人民币百万元，FY25股东利润与收入共同支持原31.87/879.28亿元。",
+          "pdf_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81"
+        },
+        {
+          "report_id": "19738681",
+          "physical_page": 3,
+          "original_text": "季度财报数据总结（单位：百万元）：4Q25总收入16,395.79、归母净利润374.78、少数股东损益286.29；25A总收入87,928.49、归母净利润3,186.57、少数股东损益1,547.24。",
+          "context": "独立交叉检查：374.78/100=3.7478亿元→3.75；3186.57/100=31.8657亿元→31.87；合并利润两期分别661.07/4733.81百万元，明显不同于目标裸名净利。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        }
+      ],
+      "cross_report_scope_limit": "这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+      "all_original_monetary_profit_claims_reviewed": [
+        "2025全年31.87亿元",
+        "2025Q4 3.75亿元"
+      ],
+      "full_text_profit_claim_audit": "cross_report_three_cases_full_text_audit.json"
+    },
+    {
+      "report_id": "19861907",
+      "company": "海信家电",
+      "broker_recorded": "高盛",
+      "report_date": "2026-10-26",
+      "type": [
+        "跨篇已公布实际归母解释"
+      ],
+      "metric_family_known": true,
+      "original_profit_meaning_unresolved": false,
+      "shareholder_layer_unresolved": false,
+      "unresolved_any_relevant_profit": false,
+      "unknown": false,
+      "profit_amount_present": true,
+      "conclusion": "本篇2026Q3净利润1.91亿元，对应已公布的当季归母191.18百万元；收入202.48亿元、同比−9%/−74%也与同公司明示归母原表对应。少数损益155.85百万元另列，分摊前税后总额347.03百万元与1.91亿元不符，因而不是合并税后数。这里没有未来净利润金额待解释。",
+      "evidence": [
+        {
+          "physical_page": 1,
+          "original_text": "和成本上涨的拖累。2026年三季度总收入/净利润为人民币202.48亿/1.91亿元,同比 nicolas.yi@goldmansachs.cn",
+          "context": "10月25日盘后海信家电公布的2026年三季度业绩低于我们的预测,受到国内需求疲软 伊健 +86(21)2401-8922 | 和成本上涨的拖累。2026年三季度总收入/净利润为人民币202.48亿/1.91亿元,同比 nicolas.yi@goldmansachs.cn 下降9%/74%,较低盛预测低4%/67%。如我们在2026年三季度行业前瞻中所述,考 高盛(中国)证券有限责任公司"
+        },
+        {
+          "physical_page": 1,
+          "original_text": "受成本上涨、折扣和促销活动增加以及经营杠杆效应的共同影响,净利润大幅低于我",
+          "context": "o 三电收入同比增长中个位数%。 受成本上涨、折扣和促销活动增加以及经营杠杆效应的共同影响,净利润大幅低于我 们的预测。管理层表示:"
+        },
+        {
+          "report_id": "19738681",
+          "physical_page": 1,
+          "original_text": "公司披露2026 年三季报，26Q3 实现收入202.48 亿元，同比-8.8%；归母净利润1.91 亿元，同比-74.0%；扣非归母净利润0.17 亿元，同比-96.7%。",
+          "context": "与目标高盛正文同一实际季度、同收入、同利润及同比，且有不同于扣非归母的数值。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        },
+        {
+          "report_id": "19738681",
+          "physical_page": 3,
+          "original_text": "3Q26：总收入20,248.06；税前利润488.53；所得税141.50；少数股东损益155.85；归母净利润191.18。单位百万元。",
+          "context": "488.53−141.50=347.03为分摊前税后总额；347.03−155.85=191.18为归母。191.18/100=1.9118亿元，原1.91亿元的四舍五入区间相容；347.03/100=3.4703亿元不相容。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        }
+      ],
+      "anomaly": [
+        "这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。"
+      ],
+      "rows": [
+        {
+          "original_label": "和成本上涨的拖累。2026年三季度总收入/净利润为人民币202.48亿/1.91亿元,同比 nicolas.yi@goldmansachs.cn",
+          "printed_amount": "1.91",
+          "period": "2026年三季度",
+          "physical_page": 1,
+          "table_role": "原文财务表/正文（保留页码，不由库内表角色代替原题）",
+          "unit": "亿元",
+          "type": "跨篇已公布实际归母解释",
+          "metric_family_known": true,
+          "shareholder_layer_unresolved": false,
+          "unknown": false,
+          "evidence": "10月25日盘后海信家电公布的2026年三季度业绩低于我们的预测,受到国内需求疲软 伊健 +86(21)2401-8922 | 和成本上涨的拖累。2026年三季度总收入/净利润为人民币202.48亿/1.91亿元,同比 nicolas.yi@goldmansachs.cn 下降9%/74%,较低盛预测低4%/67%。如我们在2026年三季度行业前瞻中所述,考 高盛(中国)证券有限责任公司",
+          "allocation_chain_on_same_page": false,
+          "original_profit_meaning_unresolved": false,
+          "after_the_fact_corroboration": true,
+          "literal_parent_label": false,
+          "explanation": "本篇2026Q3净利润1.91亿元，对应已公布的当季归母191.18百万元；收入202.48亿元、同比−9%/−74%也与同公司明示归母原表对应。少数损益155.85百万元另列，分摊前税后总额347.03百万元与1.91亿元不符，因而不是合并税后数。这里没有未来净利润金额待解释。 这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+          "cross_report_evidence": [
+            {
+              "report_id": "19738681",
+              "physical_page": 1,
+              "original_text": "公司披露2026 年三季报，26Q3 实现收入202.48 亿元，同比-8.8%；归母净利润1.91 亿元，同比-74.0%；扣非归母净利润0.17 亿元，同比-96.7%。",
+              "context": "与目标高盛正文同一实际季度、同收入、同利润及同比，且有不同于扣非归母的数值。",
+              "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+            },
+            {
+              "report_id": "19738681",
+              "physical_page": 3,
+              "original_text": "3Q26：总收入20,248.06；税前利润488.53；所得税141.50；少数股东损益155.85；归母净利润191.18。单位百万元。",
+              "context": "488.53−141.50=347.03为分摊前税后总额；347.03−155.85=191.18为归母。191.18/100=1.9118亿元，原1.91亿元的四舍五入区间相容；347.03/100=3.4703亿元不相容。",
+              "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+            }
+          ]
+        }
+      ],
+      "allocation_chains": [],
+      "pdf_sha256": "c4ec877c8f55f72b667c1bcd598c33e03a5b841f10afc71c6402a62b6f9f1902",
+      "scope_note": "整篇目标公司所有已定位期间（历史、季度、预测）；品牌名与股东归属分开。金额/期间/单位未单独定位的格子留空，证据原句保留。",
+      "profit_pattern": "跨篇已公布实际归母解释",
+      "unresolved_periods": [],
+      "unresolved_period_evidence": [],
+      "unknown_reason": "",
+      "adjustment_reconciliation_unknown": false,
+      "adjudication_frozen": true,
+      "after_the_fact_corroboration": true,
+      "literal_parent_claimed_in_this_report": false,
+      "cross_report_evidence": [
+        {
+          "report_id": "19738681",
+          "physical_page": 1,
+          "original_text": "公司披露2026 年三季报，26Q3 实现收入202.48 亿元，同比-8.8%；归母净利润1.91 亿元，同比-74.0%；扣非归母净利润0.17 亿元，同比-96.7%。",
+          "context": "与目标高盛正文同一实际季度、同收入、同利润及同比，且有不同于扣非归母的数值。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        },
+        {
+          "report_id": "19738681",
+          "physical_page": 3,
+          "original_text": "3Q26：总收入20,248.06；税前利润488.53；所得税141.50；少数股东损益155.85；归母净利润191.18。单位百万元。",
+          "context": "488.53−141.50=347.03为分摊前税后总额；347.03−155.85=191.18为归母。191.18/100=1.9118亿元，原1.91亿元的四舍五入区间相容；347.03/100=3.4703亿元不相容。",
+          "pdf_sha256": "7125c6d886574f3a42eebd5c13dc805be606a59c78deb6a1da3ef0fd73e085e0"
+        }
+      ],
+      "cross_report_scope_limit": "这是2026-12-02对原件的事后口径连接；原报告本身仍未明示归母。不据此改写当时已知信息，也不据其他机构实际值解释本券商未来预测。",
+      "all_original_monetary_profit_claims_reviewed": [
+        "2026Q3 1.91亿元"
+      ],
+      "full_text_profit_claim_audit": "cross_report_three_cases_full_text_audit.json"
+    }
+  ]
+}

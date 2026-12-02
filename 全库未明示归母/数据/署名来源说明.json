@@ -1,0 +1,50 @@
+{
+  "catalog_reports": 18010,
+  "catalog_date_range": [
+    "2026-03-18",
+    "2026-12-01"
+  ],
+  "raw_byline_rows": 22371,
+  "reports_with_current_byline_rows": 11600,
+  "reports_missing_current_roster": 6410,
+  "source_identity_evidence_rows": 28990,
+  "sha_matched_identity_rows": 28990,
+  "rejected_identity_rows": 0,
+  "unique_confirmed_person_report_edges": 30864,
+  "reports_with_confirmed_person_edges": 16494,
+  "confirmed_person_keys": 2505,
+  "person_broker_denominator_rows": 2562,
+  "confirmed_cross_certificate_keys": 55,
+  "names_mapping_to_multiple_person_keys": 28,
+  "same_name_broker_collisions": [
+    {
+      "name": "赵超",
+      "broker": "长江证券",
+      "person_keys": "17bf7d02b7a7e75473a7ecab|66cf7771bfa14f73f1e1a12e",
+      "rule": "同名同机构仍有多个身份，不能据姓名机构归并"
+    }
+  ],
+  "source_paths": {
+    "catalog": "research_report/data/profit_original_census_20261201/db/current_reports.tsv",
+    "current_bylines": "research_report/data/profit_original_census_20261201/db/byline_rows.tsv",
+    "confirmed_identity_edges": "research_report/data/profit_original_census_20261201/signature_patterns/个人用法的逐篇身份依据.csv.gz",
+    "identity_build_script": "research_report/scripts/build_verified_signature_patterns.py",
+    "full_formal_observations": "consensus_research/research_protocol/analyst_minio_20261201/data/identity_tools/formal_final/formal_certificate_observations.csv.gz",
+    "current_registry_history": "consensus_research/research_protocol/analyst_minio_20261201/data/official/final/registrations_refresh.csv"
+  },
+  "rules": [
+    "以报告ID+财务PDF摘要匹配，去重person_key/report_id；多人署名每人只计参与报告一次。",
+    "作者分母在全库先计算，再接异常/非明示集合。需再与最终“有年度利润预测报告”集合相交构成同口径分母。",
+    "同名同机构但未确认身份的记录仅作署名检索项；不推断自然人。",
+    "已核身份可跨证号跨机构复用；研究用法仍按person_key+机构+表角色+时间分层。",
+    "当前署名视图缺行不能称原报告无作者，可由已核原页边补充；未能补出时保留署名未定。"
+  ],
+  "reports_with_any_visible_or_confirmed_names": 16857,
+  "reports_without_current_or_confirmed_names": 1153,
+  "current_byline_revision_mismatch_rows": 0,
+  "full_catalog_roster_rows": 18010,
+  "full_catalog_roster_file": "outputs/full_library_profit_habits_20261202/author_sources/full_catalog_report_rosters.csv.gz",
+  "formal_observations_with_current_SHA": 31146,
+  "identity_conflict_rows_excluded": 0,
+  "source_scope_correction": "旧签名用法表受利润账筛选，现已改用未经过利润过滤的正式原页观察，并按同批完整登记锚点补齐，非旧15290报告范围"
+}
