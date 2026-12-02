@@ -1,0 +1,3222 @@
+[
+  {
+    "report_id": "1194",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      20,
+      22,
+      23
+    ],
+    "visual_pages": [
+      1,
+      23
+    ],
+    "conclusion": "p1/p20/p22明确2026-2028归母9.33/13.02/19.08亿元；p2/p23表确印亿元，原数933.6/1302.9/1908.7。原表按字面归一化会约放大100倍；即假设表应为百万元，亦分别比正文多0.6/0.9/0.7百万元，不能静默当舍入相同。正文可作为独立直接来源，但三年源内差异需保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "9.33",
+        "unit": "亿元",
+        "currency": null,
+        "label_and_annotation": "归母净利润",
+        "method": "同篇普通归母明示",
+        "normalized_base_amount": "933000000.00",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "13.02",
+        "unit": "亿元",
+        "currency": null,
+        "label_and_annotation": "归母净利润",
+        "method": "同篇普通归母明示",
+        "normalized_base_amount": "1302000000.00",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "19.08",
+        "unit": "亿元",
+        "currency": null,
+        "label_and_annotation": "归母净利润",
+        "method": "同篇普通归母明示",
+        "normalized_base_amount": "1908000000.00",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "9.33",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "13.02",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "19.08",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "933.6",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          23
+        ],
+        "原标签": "净利润",
+        "source_role": "原文冲突候选；1194原表单位异常不得直接用于归一化"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1302.9",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          23
+        ],
+        "原标签": "净利润",
+        "source_role": "原文冲突候选；1194原表单位异常不得直接用于归一化"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1908.7",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          23
+        ],
+        "原标签": "净利润",
+        "source_role": "原文冲突候选；1194原表单位异常不得直接用于归一化"
+      }
+    ]
+  },
+  {
+    "report_id": "461",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      1,
+      2
+    ],
+    "conclusion": "首页将原数33257/40858/47191标为亿元，p2同年归母行相同原数且明确单位百万元。视觉已核对两表年度列和单位。应绑定p2，不静默改首页。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "33257",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "40858",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "47191",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "689",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      1,
+      2
+    ],
+    "conclusion": "首页17654/20715/23339标为亿元，p2同年归母行相同原数且单位百万元。视觉核对成立，当前亿元归一化扩大100倍。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "17654",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "20715",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "23339",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "1376444",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3,
+      25
+    ],
+    "visual_pages": [
+      3,
+      25
+    ],
+    "conclusion": "p2正文1362.22/1406.37/1472.92亿元与p25归属母公司净利润136222/140637/147292百万元一致；p3摘要同数字错误标百万元。当前值缩小100倍，应绑定p25。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "136222",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          25
+        ],
+        "原标签": "归属母公司净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "140637",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          25
+        ],
+        "原标签": "归属母公司净利润"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "147292",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          25
+        ],
+        "原标签": "归属母公司净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4594142",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      3
+    ],
+    "visual_pages": [
+      2,
+      3
+    ],
+    "conclusion": "p2图表1确有独立NEW与OLD列。2026 NEW=177，OLD=207；2027 NEW=256，OLD=293。p1/p3精确新预测为176.65/255.98/343.29人民币百万元。2026旧值207应改，2027的256与255.98为精度兼容无需计错。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "176.65",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "256",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "label_and_annotation": "",
+        "method": "现值正确，属新预测255.98的整数显示",
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "NEW/OLD版本必须随财年一起选取；256与255.98为精度兼容"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4594175",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      4
+    ],
+    "visual_pages": [
+      1,
+      4
+    ],
+    "conclusion": "p1明确2024A/2025A/2026E/2027E/2028E，对应归母15186/12931/12652/13042/13586百万元；p4资产负债表年度已更新，利润表却仍印2024A/2025E/2026E/2027E，其数列12931/12652/13042/13586与p1错开一年。绑定p1正确财年。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "12652",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "13042",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19918743",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      3
+    ],
+    "visual_pages": [
+      1,
+      3
+    ],
+    "conclusion": "p1仍印2024A/2025E/2026E/2027E，p3利润表明确2025A/2026E/2027E/2028E，同列金额27.87/35.93/103.14/150.32。p1正文亦写2026-2028收入14/17/20亿元，与p3列一致。应绑定p3归母行。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "35.93",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "103.14",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19921801",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      3
+    ],
+    "conclusion": "p2摘要仍印2024/2025E/2026E/2027E，对应199/263/276/293；同页正文明确2026-2028归母2.63/2.76/2.93亿元。p3正确年度2024A/2025A/2026E/2027E/2028E下归母275.6/198.9/262.7/276.2/293.3百万元。绑定p3精确新值。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "262.7",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "276.2",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "建议切换至原文明示且同篇互相支持的来源",
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司净利润"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空，不由金额单位自动填人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4592733",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      1
+    ],
+    "conclusion": "p1正文明确上调2026全年归母预测至3.64亿元，但p1摘要净利润397.96百万、p2明确归母397.96同额，差33.96百万，非舍入；2026隔离。2027/2028的186.23/223.03可保留跨页百万推定。",
+    "verified_proposed_values": [],
+    "conflict_years": [
+      "2026"
+    ],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "3.64",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "全年归母净利润预测值",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "397.96",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      }
+    ]
+  },
+  {
+    "report_id": "780",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      6,
+      7
+    ],
+    "visual_pages": [
+      2,
+      7
+    ],
+    "conclusion": "p2归母909.03/1084.86/1210.67百万元与p7归属于母公司净利润5303/6171/7214百万元分别存在实质冲突，p2/p6正文9.1/10.8/12.1亿元只支持摘要一组，不能据出现次数抹去p7；维持三年未采用。",
+    "verified_proposed_values": [],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "909.03",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1084.86",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1210.67",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "5303",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "6171",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "7214",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选"
+      }
+    ]
+  },
+  {
+    "report_id": "1956330",
+    "review_status": "verified",
+    "checked_pages": [
+      97,
+      100,
+      102
+    ],
+    "visual_pages": [
+      97,
+      100
+    ],
+    "conclusion": "p97归属母公司股东净利润840/1240/1744百万元，p100归属母公司净利润831/1219/1721百万元，差9/21/23；p102现金流净利润813/1193/1684为更上层总额，不能替代归母消冲突。",
+    "verified_proposed_values": [],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "840",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          97
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1240",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          97
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1744",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          97
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "831",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          100
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1219",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          100
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1721",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          100
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选"
+      }
+    ]
+  },
+  {
+    "report_id": "5515376",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      4,
+      5,
+      7
+    ],
+    "visual_pages": [
+      5,
+      7
+    ],
+    "conclusion": "p5归母65.91/116.90/185.42百万元，p7归属母公司股东净利润54.02/116.50/185.01百万元，三年差11.89/0.40/0.41，均超过其显示精度，维持未采用。",
+    "verified_proposed_values": [],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "65.91",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "116.90",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "185.42",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "54.02",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "116.50",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "185.01",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          7
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选"
+      }
+    ]
+  },
+  {
+    "report_id": "16273782",
+    "review_status": "verified",
+    "checked_pages": [
+      4,
+      5
+    ],
+    "visual_pages": [
+      5
+    ],
+    "conclusion": "p4新旧预测表和p5汇丰前海证券/万得一致预期比较表均明示人民币百万元。p5汇丰列1135/1376/1655，万得列1173/1448/1800，主体和版本不可混用；撤单位推定。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1,135",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1,376",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1,655",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          5
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [],
+    "overrides": []
+  },
+  {
+    "report_id": "16551752",
+    "review_status": "verified",
+    "checked_pages": [
+      5,
+      6
+    ],
+    "visual_pages": [
+      6
+    ],
+    "conclusion": "p5新旧预测与p6本券商/万得比较均明示人民币百万元。p6汇丰列1300/1768/2195，万得1830/2488/3066。当前数正确，撤单位推定。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1,300",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          6
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1,768",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          6
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "2,195",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          6
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [],
+    "overrides": []
+  },
+  {
+    "report_id": "19917168",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p2所选表左上角明示百万元，2026-2028归母153/305/502；p3利润表同额。当前数正确，撤单位推定，不自动补人民币。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "153",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "305",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "502",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19917451",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      4
+    ],
+    "visual_pages": [
+      4
+    ],
+    "conclusion": "p4末注直接声明利润表、资产负债表及不良贷款余额单位百万元，归母2068/2090/2111；无需从p2反推单位。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "2,068",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2,090",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "2,111",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19918029",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      4
+    ],
+    "visual_pages": [
+      4
+    ],
+    "conclusion": "p4末注直接声明利润表、资产负债表及不良贷款余额单位百万元，归母8597/8992/9304；无需跨页反推。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "8,597",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "8,992",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "9,304",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归母净利润",
+        "method": "原表单位直接明示"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "23",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p2归属母公司股东净利润60687.73/85415.08/107452.17与p1净利润（百万）完全相同，p2总净利润60762.55/85520.38/107584.64另列。本表无单位说明，跨页百万推定保留；不得把精确原数缩写。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "60687.73",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "85415.08",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "107452.17",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "跨页单位推定保留，不能称原表直接明示",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [
+      "附件proposed_values把原件60687.73/85415.08/107452.17缩为60687.7/85415.1/107452；保留原件两位小数，金额不改。"
+    ]
+  },
+  {
+    "report_id": "730",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1净利润（百万元）544.47/941.20/1168.56与p2明示归属母公司股东净利润同额，p2净利润为551.41/953.19/1183.46且不同。本表无单位，保留跨页单位推定。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "544.47",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "941.20",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1168.56",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "跨页单位推定保留，不能称原表直接明示",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [
+      "941.20按原印两位小数保存，附件的941.2只数值相等，不能替换显示精度。"
+    ]
+  },
+  {
+    "report_id": "2489148",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p2归属母公司股东净利润60687.73/85415.08/107452.17与p1净利润（百万）完全相同，p2总净利润另列且不同。本表无单位说明，保留跨页单位推定和全部原印精度。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "60687.73",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "85415.08",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "107452.17",
+        "unit": "百万",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "跨页单位推定保留，不能称原表直接明示",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [
+      "附件proposed_values把原件60687.73/85415.08/107452.17缩为60687.7/85415.1/107452；保留原件两位小数，金额不改。"
+    ]
+  },
+  {
+    "report_id": "4573340",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1净利润（百万元）544.47/941.20/1168.56与p2明示归属母公司股东净利润同额，p2总净利润另列。本表无单位，跨页单位推定仍保留；941.20原印精度保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "544.47",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "941.20",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1168.56",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "method": "单位仅由同篇另一页同向量推定"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "跨页单位推定保留，不能称原表直接明示",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": [
+      "941.20按原印两位小数保存，附件的941.2只数值相等，不能替换显示精度。"
+    ]
+  },
+  {
+    "report_id": "911",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      30,
+      33
+    ],
+    "visual_pages": [],
+    "conclusion": "p1/p30明确归母2666/3188/3666人民币百万元，p33利润表归母2815/3323/3765人民币百万元，三年差149/135/99；两套财务预测且无新旧标签，均不能升级唯一确认。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "2666",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          30
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "3188",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          30
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "3666",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          30
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "2815",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          33
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "3323",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          33
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "3765",
+        "unit": "人民币百万元",
+        "currency": "CNY",
+        "pages": [
+          33
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "人民币明示，但三年原文冲突仍保留；严格集隔离"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "231502",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      4
+    ],
+    "visual_pages": [],
+    "conclusion": "p1正文2028归母10.65亿元，即1065百万元；同页摘要净利润与p4归属于母公司净利润均为1067百万元。2026/2027的729/900一致，只有2028存在实质差异。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2028",
+        "amount": "1067",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "仅研究暂用候选，原文冲突未消除，严格集排除",
+        "pages": [
+          4
+        ],
+        "原标签": "归属于母公司净利润"
+      }
+    ],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2028",
+        "amount": "10.65",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1067",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "679641",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      18
+    ],
+    "visual_pages": [],
+    "conclusion": "p1/p2归母5841/6397/7017百万元，p18图29归母5796/6325/6943百万元，三年真实差45/72/74。p2另外普通股股东利润5527/6083/6704为另一层级，不能调节消除归母冲突。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "5841",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "6397",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "7017",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "5796",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          18
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "6325",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          18
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "6943",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          18
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4572067",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [],
+    "conclusion": "p1摘要归母10027/12240/14157百万元，p2归属于母公司净利润10013/12199/14092百万元，三年差14/41/65。正文100/122/142亿元仅粗精度研究来源，不能抹去细表冲突。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "10027",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "12240",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "14157",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "10013",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "12199",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "14092",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4586206",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      5
+    ],
+    "visual_pages": [
+      2,
+      5
+    ],
+    "conclusion": "p2摘要归母4353.7/5893.9/7818.7百万元，视觉核对p5利润表归属母公司股东净利润4354.05/5895.30/7822.00百万元，差0.35/1.40/3.30。中文文字层乱码不能用来回避这组实际数差。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "4353.7",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "5893.9",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "7818.7",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "4354.05",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "5895.30",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "7822.00",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          5
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4594173",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      10
+    ],
+    "visual_pages": [],
+    "conclusion": "p1归母12403/12468/12684百万元，p10归属母公司净利润12437/12468/12684百万元。仅2026差34，2027/2028相同，按年隔离2026。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "12403",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "12437",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          10
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4598057",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [],
+    "conclusion": "p1归属母公司股东净利润865/1188/1632百万元，p2归属于母公司净利润865/1188/1629百万元。仅2028差3，前两年一致。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2028",
+        "amount": "1632",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1629",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "6040118",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [],
+    "conclusion": "p2摘要归母12149/13741/13974百万元及正文121.49/137.41/139.74亿元一致；p3归属于母公司的净利润12149/13894/14131百万元。2026一致，2027/2028分别差153/157。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2027",
+        "amount": "13741",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "13974",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "13894",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属于母公司的净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "14131",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属于母公司的净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "11063012",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      14,
+      17
+    ],
+    "visual_pages": [],
+    "conclusion": "p1摘要和p17归属母公司净利润2028均为30054百万元；p14图表归母300.6亿元即30060百万元，与30054差6，不属一位小数正常舍入。2026的310亿元与31000、2027的285.7亿元与28568精度兼容，仅2028隔离。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2028",
+        "amount": "30054",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "仅研究暂用候选，原文冲突未消除，严格集排除",
+        "pages": [
+          17
+        ],
+        "原标签": "归属母公司净利润"
+      }
+    ],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2028",
+        "amount": "30054",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          17
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "300.6",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          14
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273020",
+    "review_status": "verified",
+    "checked_pages": [
+      3,
+      4
+    ],
+    "visual_pages": [],
+    "conclusion": "p3摘要归属母公司股东净利润1828.35/2123.70/2482.46百万元，p4利润表同口径1828.90/2125.42/2485.54，差0.55/1.72/3.08。p4历史列误印2026与预测2026E并列，目标预测列须按E识别；三年仍真实冲突。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1828.35",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2123.70",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "2482.46",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "1828.90",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2125.42",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "2485.54",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16866565",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [],
+    "conclusion": "p1摘要归母9041/10727/12799百万元，p2归属于母公司净利润9017/10655/12680百万元，三年差24/72/119。正文90.4/107.3/128.0亿元不能将两套细数合并唯一确认。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "9041",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "10727",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "12799",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "9017",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "10655",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "12680",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19861927",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      3,
+      4
+    ],
+    "visual_pages": [],
+    "conclusion": "p1摘要及p4归属于母公司净利润2028为36059百万元；p1/p3正文为360.1亿元即36010百万元，差49，360.59亿元四舍五入一位小数应为360.6。2026/2027正文与细表精度兼容，仅2028冲突。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2028",
+        "amount": "36059",
+        "unit": "百万元",
+        "currency": null,
+        "label_and_annotation": "",
+        "method": "仅研究暂用候选，原文冲突未消除，严格集排除",
+        "pages": [
+          4
+        ],
+        "原标签": "归属于母公司净利润"
+      }
+    ],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2028",
+        "amount": "36059",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          4
+        ],
+        "原标签": "归属于母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "360.1",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19919642",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [],
+    "conclusion": "p1摘要归母2027=4448.40百万元，p2归属母公司股东净利润2027=4449百万元，差0.60且非整数显示舍入（4448.40应舍4448）。2026的3777.66与3778精度兼容，不隔离2026。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2027",
+        "amount": "4448.40",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "4449",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "原文冲突候选，不是唯一已确认金额"
+      }
+    ],
+    "conflict_years": [
+      "2027"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19919990",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      3
+    ],
+    "visual_pages": [],
+    "conclusion": "p3利润表归属母公司股东净利润5548.66/6736.51/8040.47百万元；同页右侧摘要及右下归母净利润均为5548.13/6735.97/8039.94。差0.53/0.54/0.53；两行均精确到0.01，三年实际冲突。正文55.49/67.37/80.40亿元只与左侧利润表显示精度兼容，不消除右侧候选。",
+    "verified_proposed_values": [],
+    "verified_alternatives": [
+      {
+        "fiscal_year": "2026",
+        "amount": "5548.66",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "左侧利润表"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "6736.51",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "左侧利润表"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "8040.47",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "左侧利润表"
+      },
+      {
+        "fiscal_year": "2026",
+        "amount": "5548.13",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "右侧财务和估值数据摘要"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "6735.97",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "右侧财务和估值数据摘要"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "8039.94",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归属母公司股东净利润",
+        "source_role": "右侧财务和估值数据摘要"
+      }
+    ],
+    "conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "restrictions": [
+      "对应冲突财年不能升级为唯一确认，研究暂用必须显示所选来源和冲突标记",
+      "原文未明示币种继续为空"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273502",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      1
+    ],
+    "conclusion": "p1财务摘要原文明示归母净利润（百万元）27/36/42，p1正文0.27/0.36/0.42亿元，与p2归属母公司净利润27/36/42百万元一致。所谓27/36/42亿元来自候选层单位误记，不是原文金额冲突；修候选单位并撤虚假冲突，现值保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "0.27",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "0.36",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "0.42",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "39",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      28,
+      30
+    ],
+    "visual_pages": [
+      1
+    ],
+    "conclusion": "p1摘要单位确实错印亿元，数2160/3515/4513；同页正文及p28明确21.60/35.15/45.13亿元，p30明确归属母公司净利润2160/3515/4513百万元。保留正文精度和数值，记录摘要单位错标100倍。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "21.60",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "35.15",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "45.13",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": [
+      "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+    ]
+  },
+  {
+    "report_id": "949",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1正确年度2025A/2026E/2027E/2028E对应归属母公司股东净利润-17/21/36/58百万元；p2同金额向量却印2024A/2025E/2026E/2027E。当前p1选21/36正确，不能按p2字面把36当2026。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "21",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归属母公司股东净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "36",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归属母公司股东净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "1131",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      3
+    ],
+    "conclusion": "p2正文归母1.8/2.6/3.5亿元；p2摘要净利润176.41/258.40/349.95百万元与其精度兼容。p3情景表确实把基准176/258/350标为估算归母净利润（亿元），表单位错100倍。乐观200/284/377、悲观153/233/323是单独情景，不能当基准。当前正文可保留，不能增加精度。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1.8",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2.6",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "3.5",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币",
+      "悲观/乐观情景与基准预测必须分开"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "1658827",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      6,
+      8
+    ],
+    "visual_pages": [
+      8
+    ],
+    "conclusion": "p1正文与p6正确年度拆分表一致：2026-2028归母1.95/2.37/2.87亿元；p1摘要及p8利润表159/195/237/287百万元却对应2024A/2025E/2026E/2027E的陈旧年头。保留当前正文1.95/2.37，引用p6对年。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1.95",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2.37",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4572076",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1正确年度摘要2024/2025/2026E/2027E/2028E下归母2943/3241/3590/3979/4429百万元，正文35.9/39.8/44.3亿元精度兼容；p2陈旧2023A/2024A/2025E/2026E/2027E且尾列重复3241，不能用于对年。现正文35.9/39.8保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "35.9",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "39.8",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "4591392",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      8,
+      9,
+      10
+    ],
+    "visual_pages": [
+      8
+    ],
+    "conclusion": "p1/p9正文归母8.25/9.82/11.56亿元，p1摘要与p10归属母公司净利润825/982/1156百万元一致。p8归母行却把825.14/982.46/1156.36印作亿元，单位异常；不得沿用其高精度再称原文已明确百万元。当前正文可保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "8.25",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "9.82",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "11.56",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "5008250",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1正确年度2024/2025/2026E/2027E/2028E下归母911/925/1142/1353/1501人民币百万；p2相同向量却配2023/2024/2025E/2026E/2027E。当前1142/1353对应2026/2027，保留p1原印数与年度。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1,142",
+        "unit": "人民币百万",
+        "currency": "CNY",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润(人民币百万)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1,353",
+        "unit": "人民币百万",
+        "currency": "CNY",
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润(人民币百万)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [],
+    "overrides": []
+  },
+  {
+    "report_id": "13524315",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "visual_pages": [
+      5
+    ],
+    "conclusion": "p2正文2026-2028归母-0.21/0.62/1.68亿元，p3正确年度归属母公司股东净利润-21/62/168百万元相符；p5相同数向量却用2023/2024/2025E/2026E/2027E，不能将62/168错对2026/2027。当前正文保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "-0.21",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "0.62",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273136",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      46
+    ],
+    "visual_pages": [
+      46
+    ],
+    "conclusion": "p1正文2026-2028归母95.58/113.83/134.81亿元，p2摘要9558/11383/13481百万元相符；p46利润表确将同数9558/11383/13481标为亿元，单位错误100倍。保留p1直接来源，隔离p46异常单位候选。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "95.58",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "113.83",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "134.81",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273150",
+    "review_status": "verified",
+    "checked_pages": [
+      3,
+      23,
+      24,
+      25
+    ],
+    "visual_pages": [
+      24
+    ],
+    "conclusion": "p3/p23/p24正文基准2026/2027归母12.09/12.77亿元，p25归属于母公司所有者的净利润1209/1277百万元一致；p24敏感性表表题却标百万元、行数12.09/12.77，与同页正文差100倍；悲观6.68/7.13亿元为另情景。当前基准正文保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "12.09",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "12.77",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          3
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币",
+      "悲观/乐观情景与基准预测必须分开"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273203",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      19
+    ],
+    "visual_pages": [
+      1
+    ],
+    "conclusion": "p2正文明确2026-2028归母3.31/1.50/1.82亿元，p19正确年度归属母公司净利润331/150/182百万元相符；p1摘要却将同向量列于2024E/2025E/2026E，年头陈旧两年。扣非1.04/1.35/1.64亿元另存，不替代归母。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "3.31",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273334",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1正文和摘要均明示2026-2028归母42/73/116亿元；p2归属母公司净利润同数42/73/116却套百万元表头，单位缩小100倍。当前p1直接亿元值可保留，不能取p2字面单位。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "42",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "73",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "116",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "16273405",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      25,
+      27
+    ],
+    "visual_pages": [
+      1
+    ],
+    "conclusion": "p1/p25正文2026-2028归母4.54/5.56/7.10亿元，p27正确年度归属于母公司净利润454/556/710百万元相符；p1摘要在2026E/2027E/2028E却列244.75/454.10/555.58，年度向量比正确利润表陈旧一年。当前正文原印7.10应完整保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "4.54",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "5.56",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "7.10",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": [
+      "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+    ]
+  },
+  {
+    "report_id": "19869669",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p1正文归母380.31/390.25/404.7亿元，p1摘要38031/39025/40470百万元互证。p2利润表把380.31/390.25/404.70标为百万元，单位缩小100倍；p2资产负债表另标亿元不能自动覆盖利润表头。当前正文保留。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "380.31",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "390.25",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "404.7",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19917376",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      2,
+      3
+    ],
+    "visual_pages": [
+      3
+    ],
+    "conclusion": "p1正文2026-2028归母1.26/2.09/2.97亿元与p2正确年头126/209/297百万元相符，p3相同归母向量却以2025E/2026E/2027E标列，年头落后一年。当前p1数保留；剔PPA的历史利润为另一口径。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1.26",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2.09",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19917562",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      3
+    ],
+    "conclusion": "p2归母20051/29474/40645百万元，p3归属于母公司净利润同向量却明确印百万美元。同额不能同时作为两种真实币种预测；保留p2和币种未知/冲突，不对p3做汇率换算。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "20051",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "29474",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "40645",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币",
+      "币种源内矛盾保留；严格可比集隔离对应三年；不执行汇率换算"
+    ],
+    "overrides": [],
+    "currency_conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ]
+  },
+  {
+    "report_id": "19917979",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      3
+    ],
+    "conclusion": "p2归母60477/79694/100133百万元，正文605/797/1001亿元为粗精度旁证；p3同金额向量却明确印百万美元。币种标注冲突未闭合，保留p2及currency=null；不得把美元标签同数再汇兑生成另一笔预测。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "60477",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "79694",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "100133",
+        "unit": "百万元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润(百万元)",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币",
+      "币种源内矛盾保留；严格可比集隔离对应三年；不执行汇率换算"
+    ],
+    "overrides": [],
+    "currency_conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ]
+  },
+  {
+    "report_id": "19919503",
+    "review_status": "verified",
+    "checked_pages": [
+      1,
+      9,
+      11
+    ],
+    "visual_pages": [
+      11
+    ],
+    "conclusion": "p1正文与p9正确年度拆分表2026-2028归母3.29/4.06/4.62亿元一致；p1摘要及p11利润表205/329/406/462百万元却套2024A/2025E/2026E/2027E陈旧年头。当前正文3.29/4.06保留，p9作独立对年依据。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "3.29",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "4.06",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          1
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": []
+  },
+  {
+    "report_id": "19923680",
+    "review_status": "verified",
+    "checked_pages": [
+      2,
+      3
+    ],
+    "visual_pages": [
+      2
+    ],
+    "conclusion": "p2正文明确2026-2028归母1829.98/2039.40/2185.37亿元；p2摘要及p3细表把相同向量182998/203940/218537百万元列在2025E/2026E/2027E陈旧年头。按正文当前财年保留，不将203940错对2026。",
+    "verified_proposed_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "1829.98",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "2039.40",
+        "unit": "亿元",
+        "currency": null,
+        "pages": [
+          2
+        ],
+        "原标签": "归母净利润",
+        "method": "保留已核实原印数；独立原页对年/单位证据见conclusion"
+      }
+    ],
+    "conflict_years": [],
+    "restrictions": [
+      "原文币种未直接明示者继续为空，不能由亿元/百万元推得人民币"
+    ],
+    "overrides": [
+      "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+    ]
+  }
+]

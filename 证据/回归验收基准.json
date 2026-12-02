@@ -1,0 +1,2134 @@
+{
+  "schema_version": "1.0",
+  "prepared_date": "2026-12-02",
+  "purpose": "独立原件回归验收基准；不调用最终数据生成器、不从生成器输出反推预期",
+  "baseline_repository_commit": "d0302721d2d04444cfe9b33bb11c0deca35c01fd",
+  "independent_review_file": "agent_reviews/source_units_conflicts.json",
+  "independent_review_sha256": "e5cebfffe5234c0554a865543ff275a56bacb2710df0ff75948153b157946529",
+  "interpretation": [
+    "printed amount必须作为原印字符串匹配；不得将推算值或缩精度值当作原数",
+    "物理页从PDF第一张起算；source_currency表示原文币种，研究默认假设另存",
+    "verified表示复核判断有原件支持，不表示冲突年可以唯一确定",
+    "验收应按报告×财年核对，不应将一个冲突年扩大到整篇所有预测年"
+  ],
+  "safe_source_corrections": {
+    "expected_report_count": 7,
+    "expected_changed_forecast_value_count": 16,
+    "reports": [
+      {
+        "report_id": "461",
+        "affected_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "33257",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "33257000000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "40858",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "40858000000"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "47191",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "47191000000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "首页将原数33257/40858/47191标为亿元，p2同年归母行相同原数且明确单位百万元。视觉已核对两表年度列和单位。应绑定p2，不静默改首页。"
+      },
+      {
+        "report_id": "689",
+        "affected_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "17654",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "17654000000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "20715",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "20715000000"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "23339",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              2
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "23339000000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "首页17654/20715/23339标为亿元，p2同年归母行相同原数且单位百万元。视觉核对成立，当前亿元归一化扩大100倍。"
+      },
+      {
+        "report_id": "1376444",
+        "affected_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "136222",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              25
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "136222000000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "140637",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              25
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "140637000000"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "147292",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              25
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "147292000000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "p2正文1362.22/1406.37/1472.92亿元与p25归属母公司净利润136222/140637/147292百万元一致；p3摘要同数字错误标百万元。当前值缩小100倍，应绑定p25。"
+      },
+      {
+        "report_id": "4594142",
+        "affected_years": [
+          "2026"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "176.65",
+            "unit": "人民币百万元",
+            "source_currency": "CNY",
+            "physical_pages": [
+              3
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "176650000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "p2图表1确有独立NEW与OLD列。2026 NEW=177，OLD=207；2027 NEW=256，OLD=293。p1/p3精确新预测为176.65/255.98/343.29人民币百万元。2026旧值207应改，2027的256与255.98为精度兼容无需计错。"
+      },
+      {
+        "report_id": "4594175",
+        "affected_years": [
+          "2026",
+          "2027"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "12652",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              1
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "12652000000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "13042",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              1
+            ],
+            "original_label": "归母净利润",
+            "expected_normalized_base_amount": "13042000000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "p1明确2024A/2025A/2026E/2027E/2028E，对应归母15186/12931/12652/13042/13586百万元；p4资产负债表年度已更新，利润表却仍印2024A/2025E/2026E/2027E，其数列12931/12652/13042/13586与p1错开一年。绑定p1正确财年。"
+      },
+      {
+        "report_id": "19918743",
+        "affected_years": [
+          "2026",
+          "2027"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "35.93",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              3
+            ],
+            "original_label": "归属母公司股东净利润",
+            "expected_normalized_base_amount": "35930000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "103.14",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              3
+            ],
+            "original_label": "归属母公司股东净利润",
+            "expected_normalized_base_amount": "103140000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "p1仍印2024A/2025E/2026E/2027E，p3利润表明确2025A/2026E/2027E/2028E，同列金额27.87/35.93/103.14/150.32。p1正文亦写2026-2028收入14/17/20亿元，与p3列一致。应绑定p3归母行。"
+      },
+      {
+        "report_id": "19921801",
+        "affected_years": [
+          "2026",
+          "2027"
+        ],
+        "expected_active_printed_values": [
+          {
+            "fiscal_year": "2026",
+            "amount": "262.7",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              3
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "262700000"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "276.2",
+            "unit": "百万元",
+            "source_currency": null,
+            "physical_pages": [
+              3
+            ],
+            "original_label": "归属母公司净利润",
+            "expected_normalized_base_amount": "276200000"
+          }
+        ],
+        "expect_obsolete_value_superseded": true,
+        "meaning": "p2摘要仍印2024/2025E/2026E/2027E，对应199/263/276/293；同页正文明确2026-2028归母2.63/2.76/2.93亿元。p3正确年度2024A/2025A/2026E/2027E/2028E下归母275.6/198.9/262.7/276.2/293.3百万元。绑定p3精确新值。"
+      }
+    ]
+  },
+  "junwei_2027_precision_control": {
+    "report_id": "4594142",
+    "fiscal_year": "2027",
+    "original_current_value_is_not_wrong": true,
+    "exclude_from_16_error_corrections": true,
+    "allowed_printed_sources": [
+      {
+        "amount": "256",
+        "unit": "人民币百万元",
+        "physical_page": 2,
+        "original_label": "归母净利润",
+        "forecast_version": "NEW"
+      },
+      {
+        "amount": "255.98",
+        "unit": "人民币百万元",
+        "physical_page": 3,
+        "original_label": "归属母公司净利润",
+        "forecast_version": "当前盈利预测"
+      }
+    ],
+    "rule": "保留256无需算纠错；如改255.98，必须同时切换到p3并保留其两位小数，属于显示精度/来源更新"
+  },
+  "guoci_1194": {
+    "report_id": "1194",
+    "expected_active_source_type": "正文直接归母",
+    "expected_active_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "9.33",
+        "unit": "亿元",
+        "source_currency": null,
+        "physical_pages": [
+          1
+        ],
+        "original_label": "归母净利润"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "13.02",
+        "unit": "亿元",
+        "source_currency": null,
+        "physical_pages": [
+          1
+        ],
+        "original_label": "归母净利润"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "19.08",
+        "unit": "亿元",
+        "source_currency": null,
+        "physical_pages": [
+          1
+        ],
+        "original_label": "归母净利润"
+      }
+    ],
+    "expected_source_conflict_years": [
+      "2026",
+      "2027",
+      "2028"
+    ],
+    "strict_unique_confirmation_allowed": false,
+    "expected_superseded_unusable_values": [
+      {
+        "fiscal_year": "2026",
+        "amount": "933.6",
+        "printed_unit": "亿元",
+        "physical_page": 23,
+        "reason": "原表单位冲突，不能作为当前有效亿元归一化值"
+      },
+      {
+        "fiscal_year": "2027",
+        "amount": "1302.9",
+        "printed_unit": "亿元",
+        "physical_page": 23,
+        "reason": "原表单位冲突，不能作为当前有效亿元归一化值"
+      },
+      {
+        "fiscal_year": "2028",
+        "amount": "1908.7",
+        "printed_unit": "亿元",
+        "physical_page": 23,
+        "reason": "原表单位冲突，不能作为当前有效亿元归一化值"
+      }
+    ],
+    "source_table_million_reinterpretation_is_not_original_fact": true,
+    "remaining_table_vs_body_differences_in_millions": {
+      "2026": "0.6",
+      "2027": "0.9",
+      "2028": "0.7"
+    }
+  },
+  "fourteen_source_numeric_conflicts": {
+    "expected_report_count": 14,
+    "reports": [
+      {
+        "report_id": "911",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "2666",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              30
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "3188",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              30
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "3666",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              30
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "2815",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              33
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "3323",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              33
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "3765",
+            "unit": "人民币百万元",
+            "currency": "CNY",
+            "pages": [
+              33
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "231502",
+        "expected_source_conflict_years": [
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026",
+          "2027"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2028",
+            "amount": "10.65",
+            "unit": "亿元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "1067",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              4
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "679641",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "5841",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "6397",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "7017",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "5796",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              18
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "6325",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              18
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "6943",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              18
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "4572067",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "10027",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "12240",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "14157",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "10013",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "12199",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "14092",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "4586206",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "4353.7",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "5893.9",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "7818.7",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "4354.05",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "5895.30",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "7822.00",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "4594173",
+        "expected_source_conflict_years": [
+          "2026"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2027",
+          "2028"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "12403",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "12437",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              10
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "4598057",
+        "expected_source_conflict_years": [
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026",
+          "2027"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2028",
+            "amount": "1632",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "1629",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "6040118",
+        "expected_source_conflict_years": [
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2027",
+            "amount": "13741",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "13974",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "13894",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属于母公司的净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "14131",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属于母公司的净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "11063012",
+        "expected_source_conflict_years": [
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026",
+          "2027"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2028",
+            "amount": "30054",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              17
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "300.6",
+            "unit": "亿元",
+            "currency": null,
+            "pages": [
+              14
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "16273020",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "1828.35",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "2123.70",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "2482.46",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "1828.90",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              4
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "2125.42",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              4
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "2485.54",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              4
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "16866565",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "9041",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "10727",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "12799",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "9017",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "10655",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "12680",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "19861927",
+        "expected_source_conflict_years": [
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026",
+          "2027"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2028",
+            "amount": "36059",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              4
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "360.1",
+            "unit": "亿元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "19919642",
+        "expected_source_conflict_years": [
+          "2027"
+        ],
+        "known_nonconflicting_forecast_years": [
+          "2026"
+        ],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2027",
+            "amount": "4448.40",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              1
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "4449",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选，不是唯一已确认金额"
+          }
+        ]
+      },
+      {
+        "report_id": "19919990",
+        "expected_source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "known_nonconflicting_forecast_years": [],
+        "strict_unique_confirmation_allowed_for_conflict_years": false,
+        "research_use_requires_conflict_flag": true,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "5548.66",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "左侧利润表"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "6736.51",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "左侧利润表"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "8040.47",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "左侧利润表"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "5548.13",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "右侧财务和估值数据摘要"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "6735.97",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "右侧财务和估值数据摘要"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "8039.94",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              3
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "右侧财务和估值数据摘要"
+          }
+        ]
+      }
+    ]
+  },
+  "unit_inference_must_remain": [
+    {
+      "report_id": "23",
+      "expected_unit_research_inference": true,
+      "unit_evidence": "p2原表不明示单位，仅由p1同向量单位推定；不是原表直接明示",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "60687.73",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "85415.08",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "107452.17",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "730",
+      "expected_unit_research_inference": true,
+      "unit_evidence": "p2原表不明示单位，仅由p1同向量单位推定；不是原表直接明示",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "544.47",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "941.20",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "1168.56",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "2489148",
+      "expected_unit_research_inference": true,
+      "unit_evidence": "p2原表不明示单位，仅由p1同向量单位推定；不是原表直接明示",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "60687.73",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "85415.08",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "107452.17",
+          "unit": "百万",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "4573340",
+      "expected_unit_research_inference": true,
+      "unit_evidence": "p2原表不明示单位，仅由p1同向量单位推定；不是原表直接明示",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "544.47",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "941.20",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "1168.56",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归属母公司股东净利润"
+        }
+      ]
+    }
+  ],
+  "unit_inference_must_clear": [
+    {
+      "report_id": "16273782",
+      "expected_unit_research_inference": false,
+      "unit_evidence": "p4新旧预测表和p5汇丰前海证券/万得一致预期比较表均明示人民币百万元。p5汇丰列1135/1376/1655，万得列1173/1448/1800，主体和版本不可混用；撤单位推定。",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "1,135",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            5
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "1,376",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            5
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "1,655",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            5
+          ],
+          "original_label": "归母净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "16551752",
+      "expected_unit_research_inference": false,
+      "unit_evidence": "p5新旧预测与p6本券商/万得比较均明示人民币百万元。p6汇丰列1300/1768/2195，万得1830/2488/3066。当前数正确，撤单位推定。",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "1,300",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            6
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "1,768",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            6
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "2,195",
+          "unit": "人民币百万元",
+          "source_currency": "CNY",
+          "physical_pages": [
+            6
+          ],
+          "original_label": "归母净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "19917168",
+      "expected_unit_research_inference": false,
+      "unit_evidence": "p2所选表左上角明示百万元，2026-2028归母153/305/502；p3利润表同额。当前数正确，撤单位推定，不自动补人民币。",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "153",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "305",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "502",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "19917451",
+      "expected_unit_research_inference": false,
+      "unit_evidence": "p4末注直接声明利润表、资产负债表及不良贷款余额单位百万元，归母2068/2090/2111；无需从p2反推单位。",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "2,068",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "2,090",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "2,111",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        }
+      ]
+    },
+    {
+      "report_id": "19918029",
+      "expected_unit_research_inference": false,
+      "unit_evidence": "p4末注直接声明利润表、资产负债表及不良贷款余额单位百万元，归母8597/8992/9304；无需跨页反推。",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "8,597",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "8,992",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "9,304",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            4
+          ],
+          "original_label": "归母净利润"
+        }
+      ]
+    }
+  ],
+  "original_decimal_precision_controls": [
+    {
+      "report_id": "23",
+      "physical_page": 2,
+      "original_label": "归属母公司股东净利润",
+      "unit_interpretation": "百万（跨页推定）",
+      "expected_printed_amount_strings": {
+        "2026": "60687.73",
+        "2027": "85415.08",
+        "2028": "107452.17"
+      },
+      "forbidden_shortened_strings": {
+        "2026": "60687.7",
+        "2027": "85415.1",
+        "2028": "107452"
+      },
+      "rule": "数值及原印两位小数必须保留；附件缩写不能替代PDF原数"
+    },
+    {
+      "report_id": "2489148",
+      "physical_page": 2,
+      "original_label": "归属母公司股东净利润",
+      "unit_interpretation": "百万（跨页推定）",
+      "expected_printed_amount_strings": {
+        "2026": "60687.73",
+        "2027": "85415.08",
+        "2028": "107452.17"
+      },
+      "forbidden_shortened_strings": {
+        "2026": "60687.7",
+        "2027": "85415.1",
+        "2028": "107452"
+      },
+      "rule": "数值及原印两位小数必须保留；附件缩写不能替代PDF原数"
+    }
+  ],
+  "two_guohai_currency_conflicts": [
+    {
+      "report_id": "19917562",
+      "expected_currency_source_conflict": true,
+      "affected_years": [
+        "2026",
+        "2027",
+        "2028"
+      ],
+      "expected_source_currency": null,
+      "strict_same_currency_eligibility": false,
+      "numeric_source_page": 2,
+      "conflicting_currency_title_page": 3,
+      "page_2_printed_unit": "百万元",
+      "page_3_printed_unit": "百万美元",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "20051",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "29474",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "40645",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        }
+      ],
+      "rules": [
+        "保留源内币种标题冲突，不能称已确认人民币或真实双币种预测",
+        "不执行USD/CNY换算，也不因同向量生成第二笔美元预测",
+        "如研究另采人民币默认假设，须独立显式保存，不能覆盖source_currency的原文未知状态"
+      ]
+    },
+    {
+      "report_id": "19917979",
+      "expected_currency_source_conflict": true,
+      "affected_years": [
+        "2026",
+        "2027",
+        "2028"
+      ],
+      "expected_source_currency": null,
+      "strict_same_currency_eligibility": false,
+      "numeric_source_page": 2,
+      "conflicting_currency_title_page": 3,
+      "page_2_printed_unit": "百万元",
+      "page_3_printed_unit": "百万美元",
+      "expected_values": [
+        {
+          "fiscal_year": "2026",
+          "amount": "60477",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        },
+        {
+          "fiscal_year": "2027",
+          "amount": "79694",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        },
+        {
+          "fiscal_year": "2028",
+          "amount": "100133",
+          "unit": "百万元",
+          "source_currency": null,
+          "physical_pages": [
+            2
+          ],
+          "original_label": "归母净利润(百万元)"
+        }
+      ],
+      "rules": [
+        "保留源内币种标题冲突，不能称已确认人民币或真实双币种预测",
+        "不执行USD/CNY换算，也不因同向量生成第二笔美元预测",
+        "如研究另采人民币默认假设，须独立显式保存，不能覆盖source_currency的原文未知状态"
+      ]
+    }
+  ],
+  "other_conflict_controls": {
+    "new_4592733": {
+      "source_conflict_years": [
+        "2026"
+      ],
+      "known_nonconflicting_forecast_years": [
+        "2027",
+        "2028"
+      ],
+      "verified_alternatives": [
+        {
+          "fiscal_year": "2026",
+          "amount": "3.64",
+          "unit": "亿元",
+          "currency": null,
+          "pages": [
+            1
+          ],
+          "原标签": "全年归母净利润预测值",
+          "source_role": "原文冲突候选"
+        },
+        {
+          "fiscal_year": "2026",
+          "amount": "397.96",
+          "unit": "百万",
+          "currency": null,
+          "pages": [
+            2
+          ],
+          "原标签": "归属母公司股东净利润",
+          "source_role": "原文冲突候选"
+        }
+      ]
+    },
+    "old_hard_conflicts": [
+      {
+        "report_id": "780",
+        "source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "strict_unique_confirmation_allowed": false,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "909.03",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "1084.86",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "1210.67",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              2
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "5303",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "6171",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "7214",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属于母公司净利润",
+            "source_role": "原文冲突候选"
+          }
+        ]
+      },
+      {
+        "report_id": "1956330",
+        "source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "strict_unique_confirmation_allowed": false,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "840",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              97
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "1240",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              97
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "1744",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              97
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "831",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              100
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "1219",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              100
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "1721",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              100
+            ],
+            "原标签": "归属母公司净利润",
+            "source_role": "原文冲突候选"
+          }
+        ]
+      },
+      {
+        "report_id": "5515376",
+        "source_conflict_years": [
+          "2026",
+          "2027",
+          "2028"
+        ],
+        "strict_unique_confirmation_allowed": false,
+        "verified_alternatives": [
+          {
+            "fiscal_year": "2026",
+            "amount": "65.91",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "116.90",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "185.42",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              5
+            ],
+            "原标签": "归母净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2026",
+            "amount": "54.02",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2027",
+            "amount": "116.50",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          },
+          {
+            "fiscal_year": "2028",
+            "amount": "185.01",
+            "unit": "百万元",
+            "currency": null,
+            "pages": [
+              7
+            ],
+            "原标签": "归属母公司股东净利润",
+            "source_role": "原文冲突候选"
+          }
+        ]
+      }
+    ]
+  },
+  "original_PDF_provenance": [
+    {
+      "report_id": "23",
+      "pdf_repository_path": "原件/01_单位推定/工业富联_金元证券_23.pdf",
+      "pdf_sha256": "bd83ab44e4750b34dd409e09d200610f146fdb3c4d95d68c85764ec3ee9352bd"
+    },
+    {
+      "report_id": "461",
+      "pdf_repository_path": "原件/02_来源取舍/国泰海通_广发证券_461.pdf",
+      "pdf_sha256": "1df62ada63982d49f1177e91bdadf8cd26207bd234618e9469e7173c4743ad4f"
+    },
+    {
+      "report_id": "689",
+      "pdf_repository_path": "原件/02_来源取舍/招商证券_广发证券_689.pdf",
+      "pdf_sha256": "4f3a3fde1e83f63419dd496908cb9dd7f1dfa115de650a4cff8def58d7a64daa"
+    },
+    {
+      "report_id": "730",
+      "pdf_repository_path": "原件/01_单位推定/太辰光_金元证券_730.pdf",
+      "pdf_sha256": "d090f4c0ce90ef0bb8c0b66b6edc09d70d8d0874f9db68ad5073904d719244ad"
+    },
+    {
+      "report_id": "780",
+      "pdf_repository_path": "原件/04_原文冲突/东鹏饮料_湘财证券_780.pdf",
+      "pdf_sha256": "bea48ed61aba7949ef878fb941e3682bc0d1156dd0c2f22da5cc209bf01368f6"
+    },
+    {
+      "report_id": "911",
+      "pdf_repository_path": "原件/02_来源取舍/东航物流_中银国际_911.pdf",
+      "pdf_sha256": "f4962e6e4cf99036a16e768a266a53353d2394efed4e55b268c1aad1d902e772"
+    },
+    {
+      "report_id": "1194",
+      "pdf_repository_path": "原件/03_归属推定/国瓷材料_国投证券_1194.pdf",
+      "pdf_sha256": "bb68358e937f2d8ec20fc0e5d0e2279cd3527de59a98aebb60bb2ebd03c13daf"
+    },
+    {
+      "report_id": "231502",
+      "pdf_repository_path": "原件/02_来源取舍/萤石网络_国信证券_231502.pdf",
+      "pdf_sha256": "0c697f5af0c7ee054681f07d28480c58a1ba7d1d2219896e906eea65c1d997a9"
+    },
+    {
+      "report_id": "679641",
+      "pdf_repository_path": "原件/02_来源取舍/苏州银行_国泰海通证券_679641.pdf",
+      "pdf_sha256": "b599d32e57e3270069bd231774fede600e17865b9a470c298d6bad61726496d1"
+    },
+    {
+      "report_id": "1376444",
+      "pdf_repository_path": "原件/02_来源取舍/中国移动_银河证券_1376444.pdf",
+      "pdf_sha256": "23350575fc5fbd0ee52764ea301ea8fe4cdc70b71f66393d74fd731dd6b6aaf5"
+    },
+    {
+      "report_id": "1956330",
+      "pdf_repository_path": "原件/04_原文冲突/奕瑞科技_中信建投_1956330.pdf",
+      "pdf_sha256": "5573b16e0a74afb933e5163a3d3cec949ee60cdeb17323765224883c6f1339a1"
+    },
+    {
+      "report_id": "2489148",
+      "pdf_repository_path": "原件/01_单位推定/工业富联_金元证券_2489148.pdf",
+      "pdf_sha256": "c2889df02096ecfd7ea29cb56eb15c841ff3b0c3997c8cd3b69d18d40301f143"
+    },
+    {
+      "report_id": "4572067",
+      "pdf_repository_path": "原件/02_来源取舍/福耀玻璃_西部证券_4572067.pdf",
+      "pdf_sha256": "493a269e3574d971cd842127de7c5f8f6308f6c6b4113a7954da543a1d614549"
+    },
+    {
+      "report_id": "4573340",
+      "pdf_repository_path": "原件/01_单位推定/太辰光_金元证券_4573340.pdf",
+      "pdf_sha256": "7fd39d845d21118c0ace1e512796e6a943ee4f142d347b42ea34a17215f5f5ae"
+    },
+    {
+      "report_id": "4586206",
+      "pdf_repository_path": "原件/02_来源取舍/思源电气_中航证券_4586206.pdf",
+      "pdf_sha256": "5804cd0ee5a2b2beeb5b5706a9cc48f4d6368dcc1806e3d6af907fc217ec19b8"
+    },
+    {
+      "report_id": "4592733",
+      "pdf_repository_path": "原件/01_单位推定/富临运业_金元证券_4592733.pdf",
+      "pdf_sha256": "cd5a5059affb421267ae243404ec06033e684c63d94efe7af6a4f9f31ae54bf4"
+    },
+    {
+      "report_id": "4594142",
+      "pdf_repository_path": "原件/02_来源取舍/钧崴电子_华泰证券_4594142.pdf",
+      "pdf_sha256": "e1f3ad6af5621b8f683f2dc778a03a888170b4fc8c5992aaeb335b1f95d9776b"
+    },
+    {
+      "report_id": "4594173",
+      "pdf_repository_path": "原件/02_来源取舍/沪农商行_中泰证券_4594173.pdf",
+      "pdf_sha256": "31339f68b22c54460c1fb511dcc74ca968dd7e9393544a664256ad1d9a1801b1"
+    },
+    {
+      "report_id": "4594175",
+      "pdf_repository_path": "原件/02_来源取舍/浙商银行_平安证券_4594175.pdf",
+      "pdf_sha256": "e59b227f2ed33e0e4bf793f4a1a2aefdd64bf9c6ae27849510a9498096d93c14"
+    },
+    {
+      "report_id": "4598057",
+      "pdf_repository_path": "原件/02_来源取舍/中控技术_国联民生证券_4598057.pdf",
+      "pdf_sha256": "0fdd8087f678a2bf134777c93891c285b10b4392f2ce5074cefb53f3b2fd870d"
+    },
+    {
+      "report_id": "5515376",
+      "pdf_repository_path": "原件/04_原文冲突/飞沃科技_中航证券_5515376.pdf",
+      "pdf_sha256": "3f410bb810c756c0cd0933d3a5ec3817d7ff394901ade6246caeb542bcad6880"
+    },
+    {
+      "report_id": "6040118",
+      "pdf_repository_path": "原件/02_来源取舍/兆易创新_东海证券_6040118.pdf",
+      "pdf_sha256": "144ebc9a85a4b2d9795c1033272089c77f43cd121981b1a3ba6c7d5ac732ebef"
+    },
+    {
+      "report_id": "11063012",
+      "pdf_repository_path": "原件/02_来源取舍/宏桥控股_华创证券_11063012.pdf",
+      "pdf_sha256": "92d7d349e9a588c427adbc7b62ec6ba5dfb46bdca969a6607554dbdb00033ff9"
+    },
+    {
+      "report_id": "16273020",
+      "pdf_repository_path": "原件/02_来源取舍/新产业_中信建投_16273020.pdf",
+      "pdf_sha256": "c0b9b7420a0b664e5a2a7b1a52b75efaffe61297b4c5ff24421f1b0f208cb583"
+    },
+    {
+      "report_id": "16273782",
+      "pdf_repository_path": "原件/01_单位推定/蓝晓科技_汇丰前海证券_16273782.pdf",
+      "pdf_sha256": "a01855e75ef4d9be024b8b307b99ff31ee7c83a52711f7f34a4e80345dbc7ddb"
+    },
+    {
+      "report_id": "16551752",
+      "pdf_repository_path": "原件/01_单位推定/东方雨虹_汇丰前海证券_16551752.pdf",
+      "pdf_sha256": "6bd3d3441f5a917f0dbc123222fd99495867a9af2a7d4f7ead08cd71b9146df0"
+    },
+    {
+      "report_id": "16866565",
+      "pdf_repository_path": "原件/02_来源取舍/福耀玻璃_西部证券_16866565.pdf",
+      "pdf_sha256": "84298301109c53a9436cdf11385bf7bca46a4e836441494256960707540713cb"
+    },
+    {
+      "report_id": "19861927",
+      "pdf_repository_path": "原件/02_来源取舍/宏桥控股_国信证券_19861927.pdf",
+      "pdf_sha256": "cf18769f621359c4f2ea6d55c6fe8f970fbe6cf873004361bcfa4e8942f42bf5"
+    },
+    {
+      "report_id": "19917168",
+      "pdf_repository_path": "原件/01_单位推定/埃科光电_国投证券_19917168.pdf",
+      "pdf_sha256": "4be9404920d8d831e6d8e2e727bd5a080d34300cbb81a7dd068934c1cde7c63c"
+    },
+    {
+      "report_id": "19917451",
+      "pdf_repository_path": "原件/01_单位推定/苏农银行_光大证券_19917451.pdf",
+      "pdf_sha256": "c766b593c933d192fae7077c1f86608c689f41dcb972cd352bbd92f31914458e"
+    },
+    {
+      "report_id": "19917562",
+      "pdf_repository_path": "原件/02_来源取舍/立讯精密_国海证券_19917562.pdf",
+      "pdf_sha256": "ba1a5e78c5a4fc81a6d068f731bfc0c009c6f56255fe537d93697fb32b34486a"
+    },
+    {
+      "report_id": "19917979",
+      "pdf_repository_path": "原件/02_来源取舍/工业富联_国海证券_19917979.pdf",
+      "pdf_sha256": "95ee0c3f633f6ce72ac1a7bb127753abfff1b11977dff556ffc08104ab97fca5"
+    },
+    {
+      "report_id": "19918029",
+      "pdf_repository_path": "原件/01_单位推定/长沙银行_光大证券_19918029.pdf",
+      "pdf_sha256": "c9992488292d576b80a2ef43cfd4f48616eeb5d5f7f3873c63c940257da50dda"
+    },
+    {
+      "report_id": "19918743",
+      "pdf_repository_path": "原件/02_来源取舍/康希诺_西南证券_19918743.pdf",
+      "pdf_sha256": "d5afcac8e3429bced22b315deff98f7bf818e43de10a058d9d5bda114212ef75"
+    },
+    {
+      "report_id": "19919642",
+      "pdf_repository_path": "原件/02_来源取舍/杰瑞股份_东海证券_19919642.pdf",
+      "pdf_sha256": "eb1ce7e13b96c713609c0f21c399cdc6ea3d77119aa9d7010b1a47ab7ac9610c"
+    },
+    {
+      "report_id": "19919990",
+      "pdf_repository_path": "原件/02_来源取舍/东鹏饮料_财信证券_19919990.pdf",
+      "pdf_sha256": "413d9bf264cd5db93e2560abe72c8414b97c0bb730b6aec23dd259196e2f56ce"
+    },
+    {
+      "report_id": "19921801",
+      "pdf_repository_path": "原件/02_来源取舍/圣湘生物_湘财证券_19921801.pdf",
+      "pdf_sha256": "22f7b38e772a3bec0df291988dcc799598c4104fbbc9293bc3f4ee37d2f3bcaf"
+    }
+  ]
+}

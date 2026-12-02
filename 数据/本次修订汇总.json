@@ -1,0 +1,155 @@
+{
+  "reports_checked": 360,
+  "baseline_commit": "d0302721d2d04444cfe9b33bb11c0deca35c01fd",
+  "reports_with_direct_parent_sources": 183,
+  "reports_with_strict_comparable_values": 36,
+  "reports_with_source_conflicts": 35,
+  "reports_with_currency_conflicts": 2,
+  "conflict_report_years": 79,
+  "candidate_rows": 1038,
+  "candidate_types": {
+    "unit_inferred": 15,
+    "direct_parent": 505,
+    "allocation_supported": 50,
+    "calculated": 95,
+    "inference": 352,
+    "ordinary_shareholders": 18,
+    "provider_ambiguous": 3
+  },
+  "review_status": {
+    "verified": 358,
+    "partial": 1,
+    "disagree": 1
+  },
+  "wrong_old_values_corrected": 16,
+  "wrong_old_value_reports": 7,
+  "old_unit_conflict_values_blocked": 3,
+  "input_review_overrides": [
+    {
+      "report_id": "23",
+      "changes": [
+        "附件proposed_values把原件60687.73/85415.08/107452.17缩为60687.7/85415.1/107452；保留原件两位小数，金额不改。"
+      ]
+    },
+    {
+      "report_id": "39",
+      "changes": [
+        "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+      ]
+    },
+    {
+      "report_id": "730",
+      "changes": [
+        "941.20按原印两位小数保存，附件的941.2只数值相等，不能替换显示精度。"
+      ]
+    },
+    {
+      "report_id": "201168",
+      "changes": [
+        "币种证据补读p2纯利RMB百万元；p3负责普通股归属标签，分别记录作用域。"
+      ]
+    },
+    {
+      "report_id": "2489148",
+      "changes": [
+        "附件proposed_values把原件60687.73/85415.08/107452.17缩为60687.7/85415.1/107452；保留原件两位小数，金额不改。"
+      ]
+    },
+    {
+      "report_id": "4083831",
+      "changes": [
+        "币种证据补读p2纯利RMB百万元；p3负责普通股归属标签，分别记录作用域。"
+      ]
+    },
+    {
+      "report_id": "4573340",
+      "changes": [
+        "941.20按原印两位小数保存，附件的941.2只数值相等，不能替换显示精度。"
+      ]
+    },
+    {
+      "report_id": "4597924",
+      "changes": [
+        "附件physical_pages=[1]漏掉真实图片利润表p2，已增补p2并真实目视。"
+      ]
+    },
+    {
+      "report_id": "9456496",
+      "changes": [
+        "附件physical_pages=[1]遗漏实际金额/少数权益加回证据p2/p4，已补读。"
+      ]
+    },
+    {
+      "report_id": "13042091",
+      "changes": [
+        "原库券商华兴证券应更正为群益证券（香港）有限公司：p1 CAPITAL标志、p3编制主体明示。"
+      ]
+    },
+    {
+      "report_id": "15732435",
+      "changes": [
+        "已额外核对p11reported与adjusted，保留其差异，不混用。"
+      ]
+    },
+    {
+      "report_id": "16272731",
+      "changes": [
+        "币种证据补读p2纯利RMB百万元；p3负责普通股归属标签，分别记录作用域。"
+      ]
+    },
+    {
+      "report_id": "16272974",
+      "changes": [
+        "原文第三年为正文2028/表头2029的年列冲突，明确标记两年；非2027金额冲突。"
+      ]
+    },
+    {
+      "report_id": "16273182",
+      "changes": [
+        "币种证据补读p2纯利RMB百万元；p3负责普通股归属标签，分别记录作用域。"
+      ]
+    },
+    {
+      "report_id": "16273405",
+      "changes": [
+        "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+      ]
+    },
+    {
+      "report_id": "16273627",
+      "changes": [
+        "附件physical_pages=[3]漏p2缺金额归母句，已实际目视p2确认。"
+      ]
+    },
+    {
+      "report_id": "19918807",
+      "changes": [
+        "附件将自身可比行当作本券商直接归母预测，提供方证据尚不充分。"
+      ]
+    },
+    {
+      "report_id": "19923220",
+      "changes": [
+        {
+          "field": "decision_class",
+          "attachment_value": "研究推定可保留",
+          "verified_value": "同篇明示归母可补证",
+          "reason": "p1有明确的2026–2028年度归母金额，附件全文检索漏取"
+        }
+      ]
+    },
+    {
+      "report_id": "19923680",
+      "changes": [
+        "保留当前原印小数精度，不将21.60/7.10/2039.40写成缩精度的21.6/7.1/2039.4。"
+      ]
+    }
+  ],
+  "original_owner_decisions": {
+    "仅可计算": 32,
+    "继续保留未知": 73,
+    "直接可补": 28,
+    "研究推断": 10
+  },
+  "scope_note": "本批360份，非重新完成全库18,010份核验；类别维度可重叠。"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "reports": 360,
+  "original_PDFs_unchanged": true,
+  "independent_semantic_regression_tests": 13,
+  "workbook_sha256": "4aa7f1f7294331bedb9b2f56afd0cdefac2c9517ea7173212b8b647d67501b29",
+  "baseline_commit": "d0302721d2d04444cfe9b33bb11c0deca35c01fd"
+}

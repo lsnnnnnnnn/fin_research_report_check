@@ -144,8 +144,8 @@ def main():
               "hyperlinks_checked": total_links, "distinct_local_PDFs_checked": len(links),
               "all_cells_match": True, "string_amounts_and_identifiers_preserved": True,
               "background_fills_added": False}
-    output = pathlib.Path(args.out) if args.out else workbook.with_suffix(".verification.json")
-    output.write_text(json.dumps(result, ensure_ascii=False, indent=2))
+    if args.out:
+        pathlib.Path(args.out).write_text(json.dumps(result, ensure_ascii=False, indent=2))
     print(json.dumps(result, ensure_ascii=False))
 
 

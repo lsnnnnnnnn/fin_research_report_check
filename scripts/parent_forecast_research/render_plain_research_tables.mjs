@@ -66,6 +66,7 @@ for (const table of tables) {
   for (let col = 0; col < table.headers.length; col += 1) {
     const header = table.headers[col];
     if (table.rows.length && /证券代码/.test(header)) sheet.getRangeByIndexes(1, col, table.rows.length, 1).setNumberFormat('000000');
+    if (table.rows.length && /^(原印数|原印单位|参考值|读取单位)$/.test(header)) sheet.getRangeByIndexes(1, col, table.rows.length, 1).setNumberFormat('@');
     const formula = value => `=HYPERLINK("${value.replaceAll('"', '""')}","${value.replaceAll('"', '""')}")`;
     for (let start = 0; start < table.rows.length; start += 250) {
       const rows = table.rows.slice(start, start + 250);

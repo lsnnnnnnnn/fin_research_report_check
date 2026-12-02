@@ -1,0 +1,44 @@
+{
+  "sheets": [
+    {
+      "name": "总表360",
+      "rows": 360,
+      "columns": 12
+    },
+    {
+      "name": "更正与补入",
+      "rows": 324,
+      "columns": 9
+    },
+    {
+      "name": "原文明示归母",
+      "rows": 505,
+      "columns": 14
+    },
+    {
+      "name": "计算与推定参考",
+      "rows": 533,
+      "columns": 14
+    },
+    {
+      "name": "冲突与具体缺口",
+      "rows": 331,
+      "columns": 9
+    },
+    {
+      "name": "币种与代码39",
+      "rows": 39,
+      "columns": 8
+    }
+  ],
+  "dataCells": 25059,
+  "hyperlinkCount": 2092,
+  "distinctReadableLocalPDFs": 360,
+  "stringValuesPreserved": true,
+  "backgroundFillsAdded": false,
+  "frozenHeaderRows": 1,
+  "sha256": "4aa7f1f7294331bedb9b2f56afd0cdefac2c9517ea7173212b8b647d67501b29",
+  "artifact_export_sha256": "3472da344f55e9603151530937f225d8eec1ded46831926c29b840b41fa49e18",
+  "frozenLeadingColumns": 2,
+  "nativeAutoFiltersAdded": true
+}
