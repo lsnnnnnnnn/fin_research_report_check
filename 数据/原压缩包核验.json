@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "main_reports": 321,
+  "appendix_reports": 39,
+  "original_PDFs_included": 360,
+  "all_PDF_SHA_matched": true,
+  "archive": "../outputs/profit_uncertainty_review_20261202/净利润321份核查包_另附39份.zip",
+  "archive_bytes": 317086262,
+  "archive_sha256": "7f13c04576489e8bf509e6fbe158529c41f565b368290a71da265cfc1ce92521",
+  "files_verified": 733
+}

@@ -1,0 +1,40 @@
+{
+  "sha256": "e502262e9bd9988fce5d176dd4f790a61ac0744658dc0a4cb19e36b6e31f7615",
+  "sheets": [
+    {
+      "sheet": "总表321",
+      "rows": 321,
+      "columns": 13,
+      "cells_checked": 4186
+    },
+    {
+      "sheet": "尚未采用146",
+      "rows": 146,
+      "columns": 10,
+      "cells_checked": 1470
+    },
+    {
+      "sheet": "暂用175年度明细",
+      "rows": 477,
+      "columns": 14,
+      "cells_checked": 6692
+    },
+    {
+      "sheet": "原文净利润及既有说明",
+      "rows": 1490,
+      "columns": 13,
+      "cells_checked": 19383
+    },
+    {
+      "sheet": "附录39不计入321",
+      "rows": 39,
+      "columns": 13,
+      "cells_checked": 520
+    }
+  ],
+  "hyperlinks_checked": 2473,
+  "distinct_local_PDFs_checked": 360,
+  "all_cells_match": true,
+  "string_amounts_and_identifiers_preserved": true,
+  "background_fills_added": false
+}

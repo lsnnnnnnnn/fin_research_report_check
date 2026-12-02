@@ -1,0 +1,39 @@
+{
+  "sheets": [
+    {
+      "name": "总表321",
+      "rows": 321,
+      "columns": 13
+    },
+    {
+      "name": "尚未采用146",
+      "rows": 146,
+      "columns": 10
+    },
+    {
+      "name": "暂用175年度明细",
+      "rows": 477,
+      "columns": 14
+    },
+    {
+      "name": "原文净利润及既有说明",
+      "rows": 1490,
+      "columns": 13
+    },
+    {
+      "name": "附录39不计入321",
+      "rows": 39,
+      "columns": 13
+    }
+  ],
+  "dataCells": 32188,
+  "hyperlinkCount": 2473,
+  "distinctReadableLocalPDFs": 360,
+  "stringValuesPreserved": true,
+  "backgroundFillsAdded": false,
+  "frozenHeaderRows": 1,
+  "sha256": "e502262e9bd9988fce5d176dd4f790a61ac0744658dc0a4cb19e36b6e31f7615",
+  "artifact_export_sha256": "ac701dd1f05bd4e7f50771f1d10370e60484d0713c7d74eefc3b96b2d48018a3",
+  "nativeAutoFiltersAdded": true,
+  "frozenLeadingColumns": 2
+}

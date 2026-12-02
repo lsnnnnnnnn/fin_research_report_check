@@ -1,0 +1,5081 @@
+{
+  "source_pool_sha256": "aef6407011215dc01354aba2bd92ff41a5fed7d0b439b6fef0fc3a66d9730e54",
+  "category_counts": {
+    "归属未闭合": 143,
+    "原文硬冲突": 3,
+    "归母研究推定": 124,
+    "来源取舍研究假定": 41,
+    "单位研究推定": 10,
+    "币种或单位使用限制": 38,
+    "缺必要标识": 1
+  },
+  "main_union": 321,
+  "extra_union": 39,
+  "all_union": 360,
+  "intersections": [],
+  "original_files_checked": 360,
+  "all_originals_exist": true,
+  "all_original_shas_match": true,
+  "checks": [
+    {
+      "report_id": "23",
+      "company": "工业富联",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/23.pdf",
+      "exists": true,
+      "actual_sha256": "bd83ab44e4750b34dd409e09d200610f146fdb3c4d95d68c85764ec3ee9352bd",
+      "expected_actual_sha256": "bd83ab44e4750b34dd409e09d200610f146fdb3c4d95d68c85764ec3ee9352bd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "39",
+      "company": "恩捷股份",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/39.pdf",
+      "exists": true,
+      "actual_sha256": "666f48515b40130b08266777f31cbeb84a3cd01756d001516650f203ac92070c",
+      "expected_actual_sha256": "666f48515b40130b08266777f31cbeb84a3cd01756d001516650f203ac92070c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "117",
+      "company": "三未信安",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/117.pdf",
+      "exists": true,
+      "actual_sha256": "19a095cc82efd723eaaf44ba50cbc197a2503f58e2b99436b7e983bed5355199",
+      "expected_actual_sha256": "19a095cc82efd723eaaf44ba50cbc197a2503f58e2b99436b7e983bed5355199",
+      "sha_matches": true
+    },
+    {
+      "report_id": "168",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/168.pdf",
+      "exists": true,
+      "actual_sha256": "c0c5066e85106ca632a7930b1832d445f44724870af0e8069ecb894059e43aeb",
+      "expected_actual_sha256": "c0c5066e85106ca632a7930b1832d445f44724870af0e8069ecb894059e43aeb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "205",
+      "company": "苏州银行",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/205.pdf",
+      "exists": true,
+      "actual_sha256": "48c75ce52b18dea01e6c1aa3020579f8978bd7dcc8ead5da769baabf8088cfa3",
+      "expected_actual_sha256": "48c75ce52b18dea01e6c1aa3020579f8978bd7dcc8ead5da769baabf8088cfa3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "229",
+      "company": "鼎捷数智",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/229.pdf",
+      "exists": true,
+      "actual_sha256": "9f264ba86786fd95d4f023c47c7ebf896aebc1650a8bb86749177492e3a9cd2f",
+      "expected_actual_sha256": "9f264ba86786fd95d4f023c47c7ebf896aebc1650a8bb86749177492e3a9cd2f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "285",
+      "company": "键邦股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/285.pdf",
+      "exists": true,
+      "actual_sha256": "4a1a2b350f448fd40f15e9f5fe3f17eb77acbfdb268b0d414e14c5a10aff82dd",
+      "expected_actual_sha256": "4a1a2b350f448fd40f15e9f5fe3f17eb77acbfdb268b0d414e14c5a10aff82dd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "455",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/455.pdf",
+      "exists": true,
+      "actual_sha256": "039fe7120c5b23180a824307e138e32167cc187f66f8b5330a9b4b6fb9d03705",
+      "expected_actual_sha256": "039fe7120c5b23180a824307e138e32167cc187f66f8b5330a9b4b6fb9d03705",
+      "sha_matches": true
+    },
+    {
+      "report_id": "461",
+      "company": "国泰海通",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/461.pdf",
+      "exists": true,
+      "actual_sha256": "1df62ada63982d49f1177e91bdadf8cd26207bd234618e9469e7173c4743ad4f",
+      "expected_actual_sha256": "1df62ada63982d49f1177e91bdadf8cd26207bd234618e9469e7173c4743ad4f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "467",
+      "company": "华峰化学",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/467.pdf",
+      "exists": true,
+      "actual_sha256": "202deb24a127f38d18dfec8fb50602fec5ca57d6b86c958de8567ea8404b586c",
+      "expected_actual_sha256": "202deb24a127f38d18dfec8fb50602fec5ca57d6b86c958de8567ea8404b586c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "471",
+      "company": "雅克科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/471.pdf",
+      "exists": true,
+      "actual_sha256": "68b800252bfe0af9c5037e480afdddca67bc68c426ddda3661638691d6e384ee",
+      "expected_actual_sha256": "68b800252bfe0af9c5037e480afdddca67bc68c426ddda3661638691d6e384ee",
+      "sha_matches": true
+    },
+    {
+      "report_id": "506",
+      "company": "视源股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/506.pdf",
+      "exists": true,
+      "actual_sha256": "ecbc69e15e5c9bff1961e1d753e87356c58dee71203c792d27735a69b80fef0e",
+      "expected_actual_sha256": "ecbc69e15e5c9bff1961e1d753e87356c58dee71203c792d27735a69b80fef0e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "535",
+      "company": "华海药业",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/535.pdf",
+      "exists": true,
+      "actual_sha256": "c66f2bee05e66e869de797ceb3de4b1bd79deacafda4bc229aec18d14cfad6ae",
+      "expected_actual_sha256": "c66f2bee05e66e869de797ceb3de4b1bd79deacafda4bc229aec18d14cfad6ae",
+      "sha_matches": true
+    },
+    {
+      "report_id": "689",
+      "company": "招商证券",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/689.pdf",
+      "exists": true,
+      "actual_sha256": "4f3a3fde1e83f63419dd496908cb9dd7f1dfa115de650a4cff8def58d7a64daa",
+      "expected_actual_sha256": "4f3a3fde1e83f63419dd496908cb9dd7f1dfa115de650a4cff8def58d7a64daa",
+      "sha_matches": true
+    },
+    {
+      "report_id": "730",
+      "company": "太辰光",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/730.pdf",
+      "exists": true,
+      "actual_sha256": "d090f4c0ce90ef0bb8c0b66b6edc09d70d8d0874f9db68ad5073904d719244ad",
+      "expected_actual_sha256": "d090f4c0ce90ef0bb8c0b66b6edc09d70d8d0874f9db68ad5073904d719244ad",
+      "sha_matches": true
+    },
+    {
+      "report_id": "750",
+      "company": "鼎阳科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/750.pdf",
+      "exists": true,
+      "actual_sha256": "391bbcc20aee3d332563a4857352e9f16f5850553b82978d3be5e35c8b6973ee",
+      "expected_actual_sha256": "391bbcc20aee3d332563a4857352e9f16f5850553b82978d3be5e35c8b6973ee",
+      "sha_matches": true
+    },
+    {
+      "report_id": "780",
+      "company": "东鹏饮料",
+      "groups": [
+        "原文硬冲突"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/780.pdf",
+      "exists": true,
+      "actual_sha256": "bea48ed61aba7949ef878fb941e3682bc0d1156dd0c2f22da5cc209bf01368f6",
+      "expected_actual_sha256": "bea48ed61aba7949ef878fb941e3682bc0d1156dd0c2f22da5cc209bf01368f6",
+      "sha_matches": true
+    },
+    {
+      "report_id": "821",
+      "company": "卫星化学",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/821.pdf",
+      "exists": true,
+      "actual_sha256": "f974afafec956848d3c8ba19e2c91375855ab273a8e20680251b9061c4e736d5",
+      "expected_actual_sha256": "f974afafec956848d3c8ba19e2c91375855ab273a8e20680251b9061c4e736d5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "841",
+      "company": "德邦科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/841.pdf",
+      "exists": true,
+      "actual_sha256": "433d8d242fa615e76035ec68bd5f3498410af27a210f665e75720860f6b76c12",
+      "expected_actual_sha256": "433d8d242fa615e76035ec68bd5f3498410af27a210f665e75720860f6b76c12",
+      "sha_matches": true
+    },
+    {
+      "report_id": "911",
+      "company": "东航物流",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/911.pdf",
+      "exists": true,
+      "actual_sha256": "f4962e6e4cf99036a16e768a266a53353d2394efed4e55b268c1aad1d902e772",
+      "expected_actual_sha256": "f4962e6e4cf99036a16e768a266a53353d2394efed4e55b268c1aad1d902e772",
+      "sha_matches": true
+    },
+    {
+      "report_id": "916",
+      "company": "华丰科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/916.pdf",
+      "exists": true,
+      "actual_sha256": "7a826823bfe856e45e6f5a67641e0392ba89c98a4164621758912b9bc6c6af07",
+      "expected_actual_sha256": "7a826823bfe856e45e6f5a67641e0392ba89c98a4164621758912b9bc6c6af07",
+      "sha_matches": true
+    },
+    {
+      "report_id": "949",
+      "company": "凯文教育",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/949.pdf",
+      "exists": true,
+      "actual_sha256": "6624d31e7ffa4cd9ed451d101d3e55cd933f01ab39d67efbcd59f971545debfe",
+      "expected_actual_sha256": "6624d31e7ffa4cd9ed451d101d3e55cd933f01ab39d67efbcd59f971545debfe",
+      "sha_matches": true
+    },
+    {
+      "report_id": "989",
+      "company": "中广核技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/989.pdf",
+      "exists": true,
+      "actual_sha256": "fe968a20a47836413cccec9db98368ffd55aed17f2a207dc6f0f2e4c4704d366",
+      "expected_actual_sha256": "fe968a20a47836413cccec9db98368ffd55aed17f2a207dc6f0f2e4c4704d366",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1041",
+      "company": "金禾实业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1041.pdf",
+      "exists": true,
+      "actual_sha256": "cc34508e021b9c9e65cdc1c60557686330be77fcb9b3aac63f403b7c145b1943",
+      "expected_actual_sha256": "cc34508e021b9c9e65cdc1c60557686330be77fcb9b3aac63f403b7c145b1943",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1080",
+      "company": "TCL科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1080.pdf",
+      "exists": true,
+      "actual_sha256": "1d62e441a5126c15824b13452d8a36e4544ad9fae5c4ba08372ab2180c525f62",
+      "expected_actual_sha256": "1d62e441a5126c15824b13452d8a36e4544ad9fae5c4ba08372ab2180c525f62",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1088",
+      "company": "云铝股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1088.pdf",
+      "exists": true,
+      "actual_sha256": "15005e4c9c6b4abdffb5297df422d7303af10c45e9ea58a203d3073d11f16d71",
+      "expected_actual_sha256": "15005e4c9c6b4abdffb5297df422d7303af10c45e9ea58a203d3073d11f16d71",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1096",
+      "company": "鸿路钢构",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1096.pdf",
+      "exists": true,
+      "actual_sha256": "52f109a07975c0d806342475bdd921a3964869d75a67518b7840b761e1877a6b",
+      "expected_actual_sha256": "52f109a07975c0d806342475bdd921a3964869d75a67518b7840b761e1877a6b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1107",
+      "company": "神火股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1107.pdf",
+      "exists": true,
+      "actual_sha256": "d6da766b3928902649b30920fb34780c220343474cbeffe5968463248c0dfa28",
+      "expected_actual_sha256": "d6da766b3928902649b30920fb34780c220343474cbeffe5968463248c0dfa28",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1131",
+      "company": "银禧科技",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1131.pdf",
+      "exists": true,
+      "actual_sha256": "900e63e92ce4cbe4cee86ce19ad5134bc66b4852f7a0db41d1e97f62c8cc9161",
+      "expected_actual_sha256": "900e63e92ce4cbe4cee86ce19ad5134bc66b4852f7a0db41d1e97f62c8cc9161",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1144",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1144.pdf",
+      "exists": true,
+      "actual_sha256": "eae86131e2bbac0cdef277296721a126c84af274318038ebe29d84a3add7048e",
+      "expected_actual_sha256": "eae86131e2bbac0cdef277296721a126c84af274318038ebe29d84a3add7048e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1194",
+      "company": "国瓷材料",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1194.pdf",
+      "exists": true,
+      "actual_sha256": "bb68358e937f2d8ec20fc0e5d0e2279cd3527de59a98aebb60bb2ebd03c13daf",
+      "expected_actual_sha256": "bb68358e937f2d8ec20fc0e5d0e2279cd3527de59a98aebb60bb2ebd03c13daf",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1219",
+      "company": "金域医学",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1219.pdf",
+      "exists": true,
+      "actual_sha256": "0e908a527cb5fc8a088ca2066bcf8d4d6b104931b7577eaa1c7926c156367727",
+      "expected_actual_sha256": "0e908a527cb5fc8a088ca2066bcf8d4d6b104931b7577eaa1c7926c156367727",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1252",
+      "company": "科瑞技术",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1252.pdf",
+      "exists": true,
+      "actual_sha256": "03f87e7e75eefc83722adcd7cfd6893ea9e13e6e0d838f967d1811df509e9b22",
+      "expected_actual_sha256": "03f87e7e75eefc83722adcd7cfd6893ea9e13e6e0d838f967d1811df509e9b22",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1306",
+      "company": "安井食品",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1306.pdf",
+      "exists": true,
+      "actual_sha256": "564e443dd026611b70a3c4ff7628c65a3f13b20b0a8c088951aaef4ae4fe6add",
+      "expected_actual_sha256": "564e443dd026611b70a3c4ff7628c65a3f13b20b0a8c088951aaef4ae4fe6add",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1378",
+      "company": "值得买",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1378.pdf",
+      "exists": true,
+      "actual_sha256": "2e4377ae9fe29e859625269cfb1dac8080d9474009d21658f26173737d447453",
+      "expected_actual_sha256": "2e4377ae9fe29e859625269cfb1dac8080d9474009d21658f26173737d447453",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1387",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1387.pdf",
+      "exists": true,
+      "actual_sha256": "e7df2757d4970a39cd3c145ca845f2b2f44218d426f99e9a62591602b6c89ad1",
+      "expected_actual_sha256": "e7df2757d4970a39cd3c145ca845f2b2f44218d426f99e9a62591602b6c89ad1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1394",
+      "company": "安克创新",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1394.pdf",
+      "exists": true,
+      "actual_sha256": "dad758cfe1169d559e58ef6be9966bb2b036d46ae812936242f066364cfe6627",
+      "expected_actual_sha256": "dad758cfe1169d559e58ef6be9966bb2b036d46ae812936242f066364cfe6627",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1418",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1418.pdf",
+      "exists": true,
+      "actual_sha256": "31d2b7efb20199a12b55fa280a6bb4913ac28235aa790d4aa4e326d33bd7107d",
+      "expected_actual_sha256": "31d2b7efb20199a12b55fa280a6bb4913ac28235aa790d4aa4e326d33bd7107d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1437",
+      "company": "大悦城",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1437.pdf",
+      "exists": true,
+      "actual_sha256": "7bc3e119aa749cd59cf76293252b3412dbdd0349808abaf5d722b18a4a9a9b46",
+      "expected_actual_sha256": "7bc3e119aa749cd59cf76293252b3412dbdd0349808abaf5d722b18a4a9a9b46",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1441",
+      "company": "闰土股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1441.pdf",
+      "exists": true,
+      "actual_sha256": "44a1633b9efd4adf1976fd9898e8910e81a338f2720fbacee095be9cbaeb4cbf",
+      "expected_actual_sha256": "44a1633b9efd4adf1976fd9898e8910e81a338f2720fbacee095be9cbaeb4cbf",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1471",
+      "company": "海南矿业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1471.pdf",
+      "exists": true,
+      "actual_sha256": "71627c3a5b8e84e04c26c99472fd6e2ff984791980be95d1edb30df354230916",
+      "expected_actual_sha256": "71627c3a5b8e84e04c26c99472fd6e2ff984791980be95d1edb30df354230916",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1475",
+      "company": "兆易创新",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1475.pdf",
+      "exists": true,
+      "actual_sha256": "052bdfb1fca2755f59a8e3d9197d03016c1ca03284faff64d7d751084f2ef33c",
+      "expected_actual_sha256": "052bdfb1fca2755f59a8e3d9197d03016c1ca03284faff64d7d751084f2ef33c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1509",
+      "company": "九号公司",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1509.pdf",
+      "exists": true,
+      "actual_sha256": "ea1e27c8cc07c6e583b9c7ccdb0c59d020de12db25679a3931947be02f83d82f",
+      "expected_actual_sha256": "ea1e27c8cc07c6e583b9c7ccdb0c59d020de12db25679a3931947be02f83d82f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1511",
+      "company": "新宝股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1511.pdf",
+      "exists": true,
+      "actual_sha256": "8772a82f6484ae4d954de1bb54300dc3e50ea221799282184f40003a972ee031",
+      "expected_actual_sha256": "8772a82f6484ae4d954de1bb54300dc3e50ea221799282184f40003a972ee031",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1532",
+      "company": "三只松鼠",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1532.pdf",
+      "exists": true,
+      "actual_sha256": "0e6f705fd7a48f773f2823c8555c97e39adcdf706acf0e3a0e6affcecd633a21",
+      "expected_actual_sha256": "0e6f705fd7a48f773f2823c8555c97e39adcdf706acf0e3a0e6affcecd633a21",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1533",
+      "company": "仙乐健康",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1533.pdf",
+      "exists": true,
+      "actual_sha256": "42c87952f935d7aeae3b5ac3ecb92ab208ee15757d041a5f201728c335ac3585",
+      "expected_actual_sha256": "42c87952f935d7aeae3b5ac3ecb92ab208ee15757d041a5f201728c335ac3585",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1633",
+      "company": "宝立食品",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1633.pdf",
+      "exists": true,
+      "actual_sha256": "67334bec1e75d1f55ab62fc50353388e0c7444c95bada1738d5f3c89dea496e9",
+      "expected_actual_sha256": "67334bec1e75d1f55ab62fc50353388e0c7444c95bada1738d5f3c89dea496e9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1644",
+      "company": "新易盛",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1644.pdf",
+      "exists": true,
+      "actual_sha256": "9199dd0540816b5fbba2b4a9dbcb974e668dea03c485d97546a95f936d3d84de",
+      "expected_actual_sha256": "9199dd0540816b5fbba2b4a9dbcb974e668dea03c485d97546a95f936d3d84de",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1656",
+      "company": "三棵树",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1656.pdf",
+      "exists": true,
+      "actual_sha256": "ce603283c018d1573180223effaeedb7dd897f7a622394e0c1437a4406430189",
+      "expected_actual_sha256": "ce603283c018d1573180223effaeedb7dd897f7a622394e0c1437a4406430189",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1688",
+      "company": "华峰化学",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1688.pdf",
+      "exists": true,
+      "actual_sha256": "b82b726c743f45b85133f1ebcc5371d5fa5497a660f683d3ef6db46949673b1f",
+      "expected_actual_sha256": "b82b726c743f45b85133f1ebcc5371d5fa5497a660f683d3ef6db46949673b1f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1699",
+      "company": "烽火通信",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1699.pdf",
+      "exists": true,
+      "actual_sha256": "d95344f3b72265adc576706017c20a7ef9a87aa54915f90149a181c6ba111770",
+      "expected_actual_sha256": "d95344f3b72265adc576706017c20a7ef9a87aa54915f90149a181c6ba111770",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1739",
+      "company": "天佑德酒",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1739.pdf",
+      "exists": true,
+      "actual_sha256": "8405eea1fca59b39a9cc4b370060422a3f99bb665e3e83d381c4940a530ca44f",
+      "expected_actual_sha256": "8405eea1fca59b39a9cc4b370060422a3f99bb665e3e83d381c4940a530ca44f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1750",
+      "company": "传音控股",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1750.pdf",
+      "exists": true,
+      "actual_sha256": "c862e52b823eb19b23ce23d23261e3f6044ac28e4105b8cb21cc64c69cd7b2b1",
+      "expected_actual_sha256": "c862e52b823eb19b23ce23d23261e3f6044ac28e4105b8cb21cc64c69cd7b2b1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1759",
+      "company": "海创药业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1759.pdf",
+      "exists": true,
+      "actual_sha256": "7dc73acb3418974889be0b6b50551f50bab18dd92272e890e2e7c3c9da709dda",
+      "expected_actual_sha256": "7dc73acb3418974889be0b6b50551f50bab18dd92272e890e2e7c3c9da709dda",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1806",
+      "company": "平安银行",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1806.pdf",
+      "exists": true,
+      "actual_sha256": "1574c5c618f6e343b50463fb6086dd6f9c19a52358683bec959524c166e4744d",
+      "expected_actual_sha256": "1574c5c618f6e343b50463fb6086dd6f9c19a52358683bec959524c166e4744d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1861",
+      "company": "广电运通",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1861.pdf",
+      "exists": true,
+      "actual_sha256": "8507212067e0e161f008d7b75a614668d1f26b96f5ff3aa3e5907236c534b31e",
+      "expected_actual_sha256": "8507212067e0e161f008d7b75a614668d1f26b96f5ff3aa3e5907236c534b31e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1868",
+      "company": "达梦数据",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1868.pdf",
+      "exists": true,
+      "actual_sha256": "1e71b2e2a5da2b32a3f3f7d26ea2d1a67d72617adbaa5fb7ca4895ee84a61042",
+      "expected_actual_sha256": "1e71b2e2a5da2b32a3f3f7d26ea2d1a67d72617adbaa5fb7ca4895ee84a61042",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1880",
+      "company": "招商积余",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1880.pdf",
+      "exists": true,
+      "actual_sha256": "31c8d0067eba06d35053611aaa6422ea8d7925579ab6d362a2ddf1d9839604ff",
+      "expected_actual_sha256": "31c8d0067eba06d35053611aaa6422ea8d7925579ab6d362a2ddf1d9839604ff",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1909",
+      "company": "北化股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1909.pdf",
+      "exists": true,
+      "actual_sha256": "572b8eebf096c0f605a1b5e618e6fbf5065976825053ac3b4b93144de6553738",
+      "expected_actual_sha256": "572b8eebf096c0f605a1b5e618e6fbf5065976825053ac3b4b93144de6553738",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1921",
+      "company": "浙数文化",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1921.pdf",
+      "exists": true,
+      "actual_sha256": "03de9cce5d1b71dc2cddf3be7fb4bc5a6524f40951e69e6f13fceded8c33d22a",
+      "expected_actual_sha256": "03de9cce5d1b71dc2cddf3be7fb4bc5a6524f40951e69e6f13fceded8c33d22a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1928",
+      "company": "太阳纸业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1928.pdf",
+      "exists": true,
+      "actual_sha256": "c4f471e48098cb741e5eb6ab0a22737fefc13e7ad7e3d6c88f4d33c7f3032190",
+      "expected_actual_sha256": "c4f471e48098cb741e5eb6ab0a22737fefc13e7ad7e3d6c88f4d33c7f3032190",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1961",
+      "company": "元力股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1961.pdf",
+      "exists": true,
+      "actual_sha256": "85cde84f11c6faa41e71f774a81dec142084cda7e421d3da76db19dbc4372f56",
+      "expected_actual_sha256": "85cde84f11c6faa41e71f774a81dec142084cda7e421d3da76db19dbc4372f56",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2009",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2009.pdf",
+      "exists": true,
+      "actual_sha256": "78f416bf26e9a6b30e5afb04efd03a5328c45f077b8849ec60746a8a009ec98b",
+      "expected_actual_sha256": "78f416bf26e9a6b30e5afb04efd03a5328c45f077b8849ec60746a8a009ec98b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2028",
+      "company": "应流股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2028.pdf",
+      "exists": true,
+      "actual_sha256": "81317eca99b18a6caf146f86d31327ccb10b870f3bb11b658022980a989e63a1",
+      "expected_actual_sha256": "81317eca99b18a6caf146f86d31327ccb10b870f3bb11b658022980a989e63a1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2101",
+      "company": "苏泊尔",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2101.pdf",
+      "exists": true,
+      "actual_sha256": "6b5c324e67b8d2629cb61df2b1d554c465846062a2c1db6b1224dd51c9042f27",
+      "expected_actual_sha256": "6b5c324e67b8d2629cb61df2b1d554c465846062a2c1db6b1224dd51c9042f27",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2190",
+      "company": "宁德时代",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2190.pdf",
+      "exists": true,
+      "actual_sha256": "d08073426095109cefc37115550c55d598a7e718fc1cb495327fe4800000fad3",
+      "expected_actual_sha256": "d08073426095109cefc37115550c55d598a7e718fc1cb495327fe4800000fad3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2198",
+      "company": "长电科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2198.pdf",
+      "exists": true,
+      "actual_sha256": "a0729e95035ead175e43b786343b5718973c9e10cefd94eef182080a2cd2990d",
+      "expected_actual_sha256": "a0729e95035ead175e43b786343b5718973c9e10cefd94eef182080a2cd2990d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2203",
+      "company": "豪威集团",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2203.pdf",
+      "exists": true,
+      "actual_sha256": "cae326548d5eb2e76908926075fb9a74b08ed5ed0523af1d69c2a05294d472eb",
+      "expected_actual_sha256": "cae326548d5eb2e76908926075fb9a74b08ed5ed0523af1d69c2a05294d472eb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2287",
+      "company": "宁德时代",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2287.pdf",
+      "exists": true,
+      "actual_sha256": "1262b72f88d812ea9866be850f41db77f8fdae0e22dc324f39a209946fa8620f",
+      "expected_actual_sha256": "1262b72f88d812ea9866be850f41db77f8fdae0e22dc324f39a209946fa8620f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2327",
+      "company": "华阳集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2327.pdf",
+      "exists": true,
+      "actual_sha256": "a0cf1c05258321e536b15a1dd60798a0fe0d76bb52c5e78ef8b13879087942e3",
+      "expected_actual_sha256": "a0cf1c05258321e536b15a1dd60798a0fe0d76bb52c5e78ef8b13879087942e3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2405",
+      "company": "联影医疗",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2405.pdf",
+      "exists": true,
+      "actual_sha256": "b793319c02b5cbdd16ae80864cb50f47520db4151e0e116d47097a6e8fbecc00",
+      "expected_actual_sha256": "b793319c02b5cbdd16ae80864cb50f47520db4151e0e116d47097a6e8fbecc00",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2499",
+      "company": "东方电气",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2499.pdf",
+      "exists": true,
+      "actual_sha256": "2c1a736855212c552a5600fdd04df62e254286642bf969f7e781dbcc24bab0ca",
+      "expected_actual_sha256": "2c1a736855212c552a5600fdd04df62e254286642bf969f7e781dbcc24bab0ca",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2510",
+      "company": "豪鹏科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2510.pdf",
+      "exists": true,
+      "actual_sha256": "a9943172ce5992880e3e1fa8901988e90bd4a0c33b62238f175aa36d16be00e4",
+      "expected_actual_sha256": "a9943172ce5992880e3e1fa8901988e90bd4a0c33b62238f175aa36d16be00e4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2515",
+      "company": "万孚生物",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2515.pdf",
+      "exists": true,
+      "actual_sha256": "727e3f5852df8b346fb8053b4e89b4cf3a32a748874f66c014a1838cf9ad4798",
+      "expected_actual_sha256": "727e3f5852df8b346fb8053b4e89b4cf3a32a748874f66c014a1838cf9ad4798",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2553",
+      "company": "东鹏饮料",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2553.pdf",
+      "exists": true,
+      "actual_sha256": "b83fdff9ae9d7ae0b944eeea604264e66fd01a9b3dd42d2b6c4a080107f3af71",
+      "expected_actual_sha256": "b83fdff9ae9d7ae0b944eeea604264e66fd01a9b3dd42d2b6c4a080107f3af71",
+      "sha_matches": true
+    },
+    {
+      "report_id": "96138",
+      "company": "东鹏饮料",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/96138.pdf",
+      "exists": true,
+      "actual_sha256": "246d8d809046558deeeeef488e13c536df7ab0635e671e454ee16c82d477d72c",
+      "expected_actual_sha256": "246d8d809046558deeeeef488e13c536df7ab0635e671e454ee16c82d477d72c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "185532",
+      "company": "杰瑞股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/185532.pdf",
+      "exists": true,
+      "actual_sha256": "5a9da2e0a7ff47c9d8f58d4f6c0537221dbc196b40c2ceeeb0c506871255f95c",
+      "expected_actual_sha256": "5a9da2e0a7ff47c9d8f58d4f6c0537221dbc196b40c2ceeeb0c506871255f95c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "201168",
+      "company": "仕佳光子",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/201168.pdf",
+      "exists": true,
+      "actual_sha256": "3309a0eb10844214acca07f94ac30fa2f2c4864f6252082f7fd77aa5c36dcdbd",
+      "expected_actual_sha256": "3309a0eb10844214acca07f94ac30fa2f2c4864f6252082f7fd77aa5c36dcdbd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "231502",
+      "company": "萤石网络",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/231502.pdf",
+      "exists": true,
+      "actual_sha256": "0c697f5af0c7ee054681f07d28480c58a1ba7d1d2219896e906eea65c1d997a9",
+      "expected_actual_sha256": "0c697f5af0c7ee054681f07d28480c58a1ba7d1d2219896e906eea65c1d997a9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "234697",
+      "company": "冰轮环境",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/234697.pdf",
+      "exists": true,
+      "actual_sha256": "32ff4aa481bfc24bb072ba8d0898c9d76f453ccc5832ee0e80b0c403970656d1",
+      "expected_actual_sha256": "32ff4aa481bfc24bb072ba8d0898c9d76f453ccc5832ee0e80b0c403970656d1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "427620",
+      "company": "保利发展",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/427620.pdf",
+      "exists": true,
+      "actual_sha256": "3b00af66cd1ba3018907dc51471469f4c5d7edbeb7deefd216c64da21e580875",
+      "expected_actual_sha256": "3b00af66cd1ba3018907dc51471469f4c5d7edbeb7deefd216c64da21e580875",
+      "sha_matches": true
+    },
+    {
+      "report_id": "617085",
+      "company": "百润股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/617085.pdf",
+      "exists": true,
+      "actual_sha256": "ce108bcc6c431c00f8e8d0876610ff9a8cad72fdc88f44cedb808bdb3bc2b1a8",
+      "expected_actual_sha256": "ce108bcc6c431c00f8e8d0876610ff9a8cad72fdc88f44cedb808bdb3bc2b1a8",
+      "sha_matches": true
+    },
+    {
+      "report_id": "628428",
+      "company": "百润股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/628428.pdf",
+      "exists": true,
+      "actual_sha256": "8d6980b79af030d6260d2714516171f1f88a35cb43a69a8f3821dd462eca72a0",
+      "expected_actual_sha256": "8d6980b79af030d6260d2714516171f1f88a35cb43a69a8f3821dd462eca72a0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "679641",
+      "company": "苏州银行",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/679641.pdf",
+      "exists": true,
+      "actual_sha256": "b599d32e57e3270069bd231774fede600e17865b9a470c298d6bad61726496d1",
+      "expected_actual_sha256": "b599d32e57e3270069bd231774fede600e17865b9a470c298d6bad61726496d1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "687630",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/687630.pdf",
+      "exists": true,
+      "actual_sha256": "38237977ac24fc57dfddecf2983b3a84b28b822c82d3ed18d18a8e69c0e25abb",
+      "expected_actual_sha256": "38237977ac24fc57dfddecf2983b3a84b28b822c82d3ed18d18a8e69c0e25abb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "808398",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/808398.pdf",
+      "exists": true,
+      "actual_sha256": "1023ed5c0cd19ad87a27cc12bcadda00754b61bba91f182f0778d95815dc96bb",
+      "expected_actual_sha256": "1023ed5c0cd19ad87a27cc12bcadda00754b61bba91f182f0778d95815dc96bb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1022893",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1022893.pdf",
+      "exists": true,
+      "actual_sha256": "ee5417675bba92c12eca821ea1587f3890eb4e0c3181dcfd2f8d1478ba5527a7",
+      "expected_actual_sha256": "ee5417675bba92c12eca821ea1587f3890eb4e0c3181dcfd2f8d1478ba5527a7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1376444",
+      "company": "中国移动",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1376444.pdf",
+      "exists": true,
+      "actual_sha256": "23350575fc5fbd0ee52764ea301ea8fe4cdc70b71f66393d74fd731dd6b6aaf5",
+      "expected_actual_sha256": "23350575fc5fbd0ee52764ea301ea8fe4cdc70b71f66393d74fd731dd6b6aaf5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1409037",
+      "company": "国瓷材料",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1409037.pdf",
+      "exists": true,
+      "actual_sha256": "3a481194ab43a2e9188699bcccbca17ffcfe4143b89159025b3c0d3609bf02d9",
+      "expected_actual_sha256": "3a481194ab43a2e9188699bcccbca17ffcfe4143b89159025b3c0d3609bf02d9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1658827",
+      "company": "达利凯普",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1658827.pdf",
+      "exists": true,
+      "actual_sha256": "45cca5ab11eb4fac5b2c69504e36a13ee3e7e744f88ba0d5b86c2484d8d6619c",
+      "expected_actual_sha256": "45cca5ab11eb4fac5b2c69504e36a13ee3e7e744f88ba0d5b86c2484d8d6619c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1702193",
+      "company": "恒誉环保",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1702193.pdf",
+      "exists": true,
+      "actual_sha256": "51069a934e8b6272c8c400b7ed3d0c282cd7d16798c5c639cfd98521874a2474",
+      "expected_actual_sha256": "51069a934e8b6272c8c400b7ed3d0c282cd7d16798c5c639cfd98521874a2474",
+      "sha_matches": true
+    },
+    {
+      "report_id": "1956330",
+      "company": "奕瑞科技",
+      "groups": [
+        "原文硬冲突"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/1956330.pdf",
+      "exists": true,
+      "actual_sha256": "5573b16e0a74afb933e5163a3d3cec949ee60cdeb17323765224883c6f1339a1",
+      "expected_actual_sha256": "5573b16e0a74afb933e5163a3d3cec949ee60cdeb17323765224883c6f1339a1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2105588",
+      "company": "九号公司",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2105588.pdf",
+      "exists": true,
+      "actual_sha256": "a21c24b82dd587b9e88575da51bb0cf2eabb1d78e6beaa4c0c766de8ea7c1279",
+      "expected_actual_sha256": "a21c24b82dd587b9e88575da51bb0cf2eabb1d78e6beaa4c0c766de8ea7c1279",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2158992",
+      "company": "九号公司",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2158992.pdf",
+      "exists": true,
+      "actual_sha256": "3b9b1e294c3e3c061483e04ab3139c701404b891d89c4a0106142237112db784",
+      "expected_actual_sha256": "3b9b1e294c3e3c061483e04ab3139c701404b891d89c4a0106142237112db784",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2442880",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2442880.pdf",
+      "exists": true,
+      "actual_sha256": "c33f959f06cd64a90fcdaaa7fa858d63e81f17169fda3cd51824e71283fd295c",
+      "expected_actual_sha256": "c33f959f06cd64a90fcdaaa7fa858d63e81f17169fda3cd51824e71283fd295c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2473398",
+      "company": "华新建材",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2473398.pdf",
+      "exists": true,
+      "actual_sha256": "e0b23405af455ba66447c16a77ea3af64c8cb5c356847e5c781c4136bc2e7ab4",
+      "expected_actual_sha256": "e0b23405af455ba66447c16a77ea3af64c8cb5c356847e5c781c4136bc2e7ab4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2489148",
+      "company": "工业富联",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2489148.pdf",
+      "exists": true,
+      "actual_sha256": "c2889df02096ecfd7ea29cb56eb15c841ff3b0c3997c8cd3b69d18d40301f143",
+      "expected_actual_sha256": "c2889df02096ecfd7ea29cb56eb15c841ff3b0c3997c8cd3b69d18d40301f143",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2510809",
+      "company": "海光信息",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2510809.pdf",
+      "exists": true,
+      "actual_sha256": "8567beaf52862f905ce569909d05d9451b5d42207934e2150a26db19d4274415",
+      "expected_actual_sha256": "8567beaf52862f905ce569909d05d9451b5d42207934e2150a26db19d4274415",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2521638",
+      "company": "九号公司",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2521638.pdf",
+      "exists": true,
+      "actual_sha256": "b01e4ac1aa5d4fa63f902ae0a6d2164eb55921605ff22f35b34d989e4205aa9c",
+      "expected_actual_sha256": "b01e4ac1aa5d4fa63f902ae0a6d2164eb55921605ff22f35b34d989e4205aa9c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2524592",
+      "company": "伟星新材",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2524592.pdf",
+      "exists": true,
+      "actual_sha256": "6b54c4d16c685f0139a7eb51c647f4f9d2d342ad8bdfefac44fb87d7ea0cf1ee",
+      "expected_actual_sha256": "6b54c4d16c685f0139a7eb51c647f4f9d2d342ad8bdfefac44fb87d7ea0cf1ee",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2524593",
+      "company": "工业富联",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2524593.pdf",
+      "exists": true,
+      "actual_sha256": "b3a94f3446ab9a88a1ee6141256fcc8b32921410ee9bdf41df6ecbd74a9739af",
+      "expected_actual_sha256": "b3a94f3446ab9a88a1ee6141256fcc8b32921410ee9bdf41df6ecbd74a9739af",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2565931",
+      "company": "江河集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2565931.pdf",
+      "exists": true,
+      "actual_sha256": "0bbb48f9021b57c93ffeb1574b461855c073fbc7fa503327b576fc6795b3cc48",
+      "expected_actual_sha256": "0bbb48f9021b57c93ffeb1574b461855c073fbc7fa503327b576fc6795b3cc48",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2804979",
+      "company": "恒逸石化",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2804979.pdf",
+      "exists": true,
+      "actual_sha256": "69c9e9e50ae9e4689c239da30d9bc70f89dc90d542151bb238a7f69f295d2ae0",
+      "expected_actual_sha256": "69c9e9e50ae9e4689c239da30d9bc70f89dc90d542151bb238a7f69f295d2ae0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2825784",
+      "company": "芯联集成",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2825784.pdf",
+      "exists": true,
+      "actual_sha256": "beb5d502524f74e0d03133ba1b13d041162119566cd6f77ba15eb0c75dafe27f",
+      "expected_actual_sha256": "beb5d502524f74e0d03133ba1b13d041162119566cd6f77ba15eb0c75dafe27f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "2880911",
+      "company": "国瓷材料",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/2880911.pdf",
+      "exists": true,
+      "actual_sha256": "caf12ab7eacd9b17dd6434c59c708652961cd74fa8a9b407f151ab97d5575de1",
+      "expected_actual_sha256": "caf12ab7eacd9b17dd6434c59c708652961cd74fa8a9b407f151ab97d5575de1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "3039543",
+      "company": "宝丰能源",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/3039543.pdf",
+      "exists": true,
+      "actual_sha256": "f7786d4f731833926036bdb51170d0d140f6652747a36552006c96a9da5c6c75",
+      "expected_actual_sha256": "f7786d4f731833926036bdb51170d0d140f6652747a36552006c96a9da5c6c75",
+      "sha_matches": true
+    },
+    {
+      "report_id": "3356254",
+      "company": "新产业",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/3356254.pdf",
+      "exists": true,
+      "actual_sha256": "ac86324d24823bb3c61769f8954a1f07e5ef80c2814756240ca5ff1f3da580ae",
+      "expected_actual_sha256": "ac86324d24823bb3c61769f8954a1f07e5ef80c2814756240ca5ff1f3da580ae",
+      "sha_matches": true
+    },
+    {
+      "report_id": "3460712",
+      "company": "小熊电器",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/3460712.pdf",
+      "exists": true,
+      "actual_sha256": "8728772f971a59833b0932f2fc9c0d1754bea3b4caaa6864ee44207a41a021c9",
+      "expected_actual_sha256": "8728772f971a59833b0932f2fc9c0d1754bea3b4caaa6864ee44207a41a021c9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "3778883",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/3778883.pdf",
+      "exists": true,
+      "actual_sha256": "986a48a8c06d920c9457a91fdab3855f8f7dac0da8be503578d7e5c43cced1dc",
+      "expected_actual_sha256": "986a48a8c06d920c9457a91fdab3855f8f7dac0da8be503578d7e5c43cced1dc",
+      "sha_matches": true
+    },
+    {
+      "report_id": "3778978",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/3778978.pdf",
+      "exists": true,
+      "actual_sha256": "0a0c94d51e21392526785d3273d86ad21da36ec99657409ecb7357f81f180914",
+      "expected_actual_sha256": "0a0c94d51e21392526785d3273d86ad21da36ec99657409ecb7357f81f180914",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4083831",
+      "company": "太辰光",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4083831.pdf",
+      "exists": true,
+      "actual_sha256": "40fd9b6a42e51bcc4ae9a8657442bc4c77395a2e1a659f83ee02ced71218765a",
+      "expected_actual_sha256": "40fd9b6a42e51bcc4ae9a8657442bc4c77395a2e1a659f83ee02ced71218765a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4112241",
+      "company": "恒逸石化",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4112241.pdf",
+      "exists": true,
+      "actual_sha256": "5a14b82cbc4d75ece91004417dd33323a41f4fe24fe21abeca8ac4803aca9305",
+      "expected_actual_sha256": "5a14b82cbc4d75ece91004417dd33323a41f4fe24fe21abeca8ac4803aca9305",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4120534",
+      "company": "小熊电器",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4120534.pdf",
+      "exists": true,
+      "actual_sha256": "75e8567d66bebe58443a70b95c9d9c9d0738e244fca2093e2e5b6da8a52e57b7",
+      "expected_actual_sha256": "75e8567d66bebe58443a70b95c9d9c9d0738e244fca2093e2e5b6da8a52e57b7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4176212",
+      "company": "科达利",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4176212.pdf",
+      "exists": true,
+      "actual_sha256": "df308b25ef45eb4f81129df38a395d3f3e9571ee22e3d0ad12dfe9d5f0fc69d0",
+      "expected_actual_sha256": "df308b25ef45eb4f81129df38a395d3f3e9571ee22e3d0ad12dfe9d5f0fc69d0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4216480",
+      "company": "海容冷链",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4216480.pdf",
+      "exists": true,
+      "actual_sha256": "cba6e050c9cac5e497191651c09fee4ec3d88ffa9d80c995043d83ad1d4725e4",
+      "expected_actual_sha256": "cba6e050c9cac5e497191651c09fee4ec3d88ffa9d80c995043d83ad1d4725e4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4468761",
+      "company": "安孚科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4468761.pdf",
+      "exists": true,
+      "actual_sha256": "bbfdc6bd464d5eaab6f36b9ddfc5afafb166008e7f90c62bbf8bcc53a875e754",
+      "expected_actual_sha256": "bbfdc6bd464d5eaab6f36b9ddfc5afafb166008e7f90c62bbf8bcc53a875e754",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4550547",
+      "company": "海信家电",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4550547.pdf",
+      "exists": true,
+      "actual_sha256": "0e0ae8872a2d33e22c7cd16c06bf72b1a73638c45044c621bc37b6af519eb2d9",
+      "expected_actual_sha256": "0e0ae8872a2d33e22c7cd16c06bf72b1a73638c45044c621bc37b6af519eb2d9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4550549",
+      "company": "海信家电",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4550549.pdf",
+      "exists": true,
+      "actual_sha256": "6ede775bc801fed1fece4b73447ceea9b31660d227d7d6ce2855bae62fd334bb",
+      "expected_actual_sha256": "6ede775bc801fed1fece4b73447ceea9b31660d227d7d6ce2855bae62fd334bb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4550556",
+      "company": "杰瑞股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4550556.pdf",
+      "exists": true,
+      "actual_sha256": "3b167798bce0fc26e4a0ae4d75e7dee119c50ff8d0cff3d3be6aabb5330e22eb",
+      "expected_actual_sha256": "3b167798bce0fc26e4a0ae4d75e7dee119c50ff8d0cff3d3be6aabb5330e22eb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4550609",
+      "company": "今世缘",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4550609.pdf",
+      "exists": true,
+      "actual_sha256": "c2d472bd8c9bb7823c4dc4ff203e364d1fb09327baa0c210ad9419285c0dfb5c",
+      "expected_actual_sha256": "c2d472bd8c9bb7823c4dc4ff203e364d1fb09327baa0c210ad9419285c0dfb5c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4572008",
+      "company": "贵州茅台",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4572008.pdf",
+      "exists": true,
+      "actual_sha256": "9d2d221080f2d4250f59ba195934b7605ce591557a7fb2eda94d397a01bed23e",
+      "expected_actual_sha256": "9d2d221080f2d4250f59ba195934b7605ce591557a7fb2eda94d397a01bed23e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4572067",
+      "company": "福耀玻璃",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4572067.pdf",
+      "exists": true,
+      "actual_sha256": "493a269e3574d971cd842127de7c5f8f6308f6c6b4113a7954da543a1d614549",
+      "expected_actual_sha256": "493a269e3574d971cd842127de7c5f8f6308f6c6b4113a7954da543a1d614549",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4572076",
+      "company": "江苏金租",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4572076.pdf",
+      "exists": true,
+      "actual_sha256": "52f8496069fa544bf0637ba9ad1f2219cc68b9b47b6900e75eef057e2c0977c7",
+      "expected_actual_sha256": "52f8496069fa544bf0637ba9ad1f2219cc68b9b47b6900e75eef057e2c0977c7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4573331",
+      "company": "兔宝宝",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4573331.pdf",
+      "exists": true,
+      "actual_sha256": "88fc6a569176cab13236470a5b608565b326e875dcf4b2ad6fe1f52a4c947548",
+      "expected_actual_sha256": "88fc6a569176cab13236470a5b608565b326e875dcf4b2ad6fe1f52a4c947548",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4573340",
+      "company": "太辰光",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4573340.pdf",
+      "exists": true,
+      "actual_sha256": "7fd39d845d21118c0ace1e512796e6a943ee4f142d347b42ea34a17215f5f5ae",
+      "expected_actual_sha256": "7fd39d845d21118c0ace1e512796e6a943ee4f142d347b42ea34a17215f5f5ae",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4574621",
+      "company": "冰轮环境",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4574621.pdf",
+      "exists": true,
+      "actual_sha256": "df245775c73ba048ca5cce52cd46f4d6ce088f05bb78ef2ecd7892d358d461b4",
+      "expected_actual_sha256": "df245775c73ba048ca5cce52cd46f4d6ce088f05bb78ef2ecd7892d358d461b4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4574623",
+      "company": "东方雨虹",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4574623.pdf",
+      "exists": true,
+      "actual_sha256": "eedaacde6881f8ca69d6c6056a9fadeab4bc72a0f767758cede6b2a418b88fdb",
+      "expected_actual_sha256": "eedaacde6881f8ca69d6c6056a9fadeab4bc72a0f767758cede6b2a418b88fdb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4574626",
+      "company": "西麦食品",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4574626.pdf",
+      "exists": true,
+      "actual_sha256": "1fdf5e8d1637a948c79653ba17e681707de98b9e820b99c15b2dd564f75307f4",
+      "expected_actual_sha256": "1fdf5e8d1637a948c79653ba17e681707de98b9e820b99c15b2dd564f75307f4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575841",
+      "company": "永新股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575841.pdf",
+      "exists": true,
+      "actual_sha256": "b118e5502108b86471cebb628d62c8bb45b2cdd0916a3705df5e32d45a225aa2",
+      "expected_actual_sha256": "b118e5502108b86471cebb628d62c8bb45b2cdd0916a3705df5e32d45a225aa2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575847",
+      "company": "亿纬锂能",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575847.pdf",
+      "exists": true,
+      "actual_sha256": "602efe1a4453fe4f2bd7672f34c299057959507c88b7b3481521ceb47344d9e1",
+      "expected_actual_sha256": "602efe1a4453fe4f2bd7672f34c299057959507c88b7b3481521ceb47344d9e1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575849",
+      "company": "图南股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575849.pdf",
+      "exists": true,
+      "actual_sha256": "132ac4eb393b8d41053fdc5a990ba17532364d5cde0512fc9e3a04e883f1a950",
+      "expected_actual_sha256": "132ac4eb393b8d41053fdc5a990ba17532364d5cde0512fc9e3a04e883f1a950",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575868",
+      "company": "金徽酒",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575868.pdf",
+      "exists": true,
+      "actual_sha256": "4fc137c20d3018d8398f8543d305ede49628352484efa9cdd6d4997990855678",
+      "expected_actual_sha256": "4fc137c20d3018d8398f8543d305ede49628352484efa9cdd6d4997990855678",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575904",
+      "company": "盐津铺子",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575904.pdf",
+      "exists": true,
+      "actual_sha256": "9485ab18e0698cafd3fc0af1a47eb35dbbf3f4276eb271613cbfc607d709a82e",
+      "expected_actual_sha256": "9485ab18e0698cafd3fc0af1a47eb35dbbf3f4276eb271613cbfc607d709a82e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575925",
+      "company": "中国巨石",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575925.pdf",
+      "exists": true,
+      "actual_sha256": "c6728c8c27929bab6a9dd1acea196ec059ef57a195cc88c5fb1fa7c0f54a20f2",
+      "expected_actual_sha256": "c6728c8c27929bab6a9dd1acea196ec059ef57a195cc88c5fb1fa7c0f54a20f2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575935",
+      "company": "舍得酒业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575935.pdf",
+      "exists": true,
+      "actual_sha256": "1b93cade67ed0805bc2259b2e6c7aaf5ba355a78c819ee62adf408732132e970",
+      "expected_actual_sha256": "1b93cade67ed0805bc2259b2e6c7aaf5ba355a78c819ee62adf408732132e970",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575968",
+      "company": "德邦科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575968.pdf",
+      "exists": true,
+      "actual_sha256": "4d41a517d9a21523321d06805ffcb9a926aaa43ac5fe7120c4d36a5be23955e1",
+      "expected_actual_sha256": "4d41a517d9a21523321d06805ffcb9a926aaa43ac5fe7120c4d36a5be23955e1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4575980",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4575980.pdf",
+      "exists": true,
+      "actual_sha256": "44130124dd295884af774368cfbf2d091db3bdf7734b70b6e22b574f382064e9",
+      "expected_actual_sha256": "44130124dd295884af774368cfbf2d091db3bdf7734b70b6e22b574f382064e9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4577167",
+      "company": "海信家电",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4577167.pdf",
+      "exists": true,
+      "actual_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81",
+      "expected_actual_sha256": "fbf69f67d722d4e36a7de3965e5167dcd8544914e90aeb4309fa94917ea65d81",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4577169",
+      "company": "极米科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4577169.pdf",
+      "exists": true,
+      "actual_sha256": "026cfb23ada6814c096071459224f4c21089b16e910ed99c1709d5bc1598a0f0",
+      "expected_actual_sha256": "026cfb23ada6814c096071459224f4c21089b16e910ed99c1709d5bc1598a0f0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4577312",
+      "company": "中芯国际",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4577312.pdf",
+      "exists": true,
+      "actual_sha256": "ac67dc7077f0bb16cc6586e1379f79b4850939b267db89e6a7e612e3e15777be",
+      "expected_actual_sha256": "ac67dc7077f0bb16cc6586e1379f79b4850939b267db89e6a7e612e3e15777be",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4579820",
+      "company": "科沃斯",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4579820.pdf",
+      "exists": true,
+      "actual_sha256": "62486754adf5b9f3bf7f993de6ddcd0164a9acf60a61b5e0a01422124c9db919",
+      "expected_actual_sha256": "62486754adf5b9f3bf7f993de6ddcd0164a9acf60a61b5e0a01422124c9db919",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4581049",
+      "company": "尚太科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4581049.pdf",
+      "exists": true,
+      "actual_sha256": "7bc10352212b73f68f54001b158a00e0f4a90291b1aa574f879fcf1339e01371",
+      "expected_actual_sha256": "7bc10352212b73f68f54001b158a00e0f4a90291b1aa574f879fcf1339e01371",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4581144",
+      "company": "九丰能源",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4581144.pdf",
+      "exists": true,
+      "actual_sha256": "0d17a5751bdf8f823902a6c209cc26743e6107a6fb9d674fae27b3719f56eb82",
+      "expected_actual_sha256": "0d17a5751bdf8f823902a6c209cc26743e6107a6fb9d674fae27b3719f56eb82",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4583659",
+      "company": "乔锋智能",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4583659.pdf",
+      "exists": true,
+      "actual_sha256": "6a2bc3438ec20659eb48e499a152f58b8bc18fbc4be5e51417b4f11273a58caf",
+      "expected_actual_sha256": "6a2bc3438ec20659eb48e499a152f58b8bc18fbc4be5e51417b4f11273a58caf",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4584883",
+      "company": "天赐材料",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4584883.pdf",
+      "exists": true,
+      "actual_sha256": "c475dbeb4a1a4c18520a5202b7f4c83f1c31a743112e7068d3fcb71696bb0276",
+      "expected_actual_sha256": "c475dbeb4a1a4c18520a5202b7f4c83f1c31a743112e7068d3fcb71696bb0276",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4585005",
+      "company": "石头科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4585005.pdf",
+      "exists": true,
+      "actual_sha256": "3456b723667bd0b2738189e4a93383257b4398596aef764ba2e299879195064a",
+      "expected_actual_sha256": "3456b723667bd0b2738189e4a93383257b4398596aef764ba2e299879195064a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4586206",
+      "company": "思源电气",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4586206.pdf",
+      "exists": true,
+      "actual_sha256": "5804cd0ee5a2b2beeb5b5706a9cc48f4d6368dcc1806e3d6af907fc217ec19b8",
+      "expected_actual_sha256": "5804cd0ee5a2b2beeb5b5706a9cc48f4d6368dcc1806e3d6af907fc217ec19b8",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4586230",
+      "company": "光峰科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4586230.pdf",
+      "exists": true,
+      "actual_sha256": "a164bd966ba93f2d1524f16a66c1f39b8af1963217e8fe7fe7c22d6241e5fa31",
+      "expected_actual_sha256": "a164bd966ba93f2d1524f16a66c1f39b8af1963217e8fe7fe7c22d6241e5fa31",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4586288",
+      "company": "绿联科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4586288.pdf",
+      "exists": true,
+      "actual_sha256": "6357f56bd4b66dd51e95f3f9d3d05abebba2b926850bbaced940f97088a33f08",
+      "expected_actual_sha256": "6357f56bd4b66dd51e95f3f9d3d05abebba2b926850bbaced940f97088a33f08",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590070",
+      "company": "华东医药",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590070.pdf",
+      "exists": true,
+      "actual_sha256": "219831d2ddf8733c42e579f67a83283c43f7d067cab50b36c2793658645c7016",
+      "expected_actual_sha256": "219831d2ddf8733c42e579f67a83283c43f7d067cab50b36c2793658645c7016",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590075",
+      "company": "索菲亚",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590075.pdf",
+      "exists": true,
+      "actual_sha256": "7068bb587a3a9731d4d8815cc1f66e29761e1ff402b86610957a266269bda6f4",
+      "expected_actual_sha256": "7068bb587a3a9731d4d8815cc1f66e29761e1ff402b86610957a266269bda6f4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590089",
+      "company": "海尔智家",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590089.pdf",
+      "exists": true,
+      "actual_sha256": "8aee1850b1947a959eb549248c7493f40a2b0c12749b6f220aad6c8ac770f740",
+      "expected_actual_sha256": "8aee1850b1947a959eb549248c7493f40a2b0c12749b6f220aad6c8ac770f740",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590135",
+      "company": "雅化集团",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590135.pdf",
+      "exists": true,
+      "actual_sha256": "2a4651aee752302c0c01c06bb34ded9be3e215aebb0de0f2711bc00072e8d8d6",
+      "expected_actual_sha256": "2a4651aee752302c0c01c06bb34ded9be3e215aebb0de0f2711bc00072e8d8d6",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590184",
+      "company": "潞安环能",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590184.pdf",
+      "exists": true,
+      "actual_sha256": "d4e50923ecc87cd317b0dc9d0b21eb8cd475f1308d79e8fc26557e341c53e590",
+      "expected_actual_sha256": "d4e50923ecc87cd317b0dc9d0b21eb8cd475f1308d79e8fc26557e341c53e590",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4590204",
+      "company": "安达科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4590204.pdf",
+      "exists": true,
+      "actual_sha256": "5b3ae4097a4f0b6fea4930978af3d6d32580dd5dfb87a703934a99b919838df3",
+      "expected_actual_sha256": "5b3ae4097a4f0b6fea4930978af3d6d32580dd5dfb87a703934a99b919838df3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4591392",
+      "company": "江海股份",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4591392.pdf",
+      "exists": true,
+      "actual_sha256": "f6296501cbd738c17345d639e43715c6a23c63fa11bc4eccb645f40c79da7d48",
+      "expected_actual_sha256": "f6296501cbd738c17345d639e43715c6a23c63fa11bc4eccb645f40c79da7d48",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4591444",
+      "company": "立讯精密",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4591444.pdf",
+      "exists": true,
+      "actual_sha256": "98be06ce6cd2fc0f6a1f94ac66436a1febc0703acb6f9443599033de56c4891e",
+      "expected_actual_sha256": "98be06ce6cd2fc0f6a1f94ac66436a1febc0703acb6f9443599033de56c4891e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4591456",
+      "company": "视源股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4591456.pdf",
+      "exists": true,
+      "actual_sha256": "7eea273d4fef51243d07591d346f3d9c0dfe61c21254233f3affcaeb94d9a850",
+      "expected_actual_sha256": "7eea273d4fef51243d07591d346f3d9c0dfe61c21254233f3affcaeb94d9a850",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4591534",
+      "company": "影石创新",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4591534.pdf",
+      "exists": true,
+      "actual_sha256": "51fb4068c6f76e560b4f65f704d318bf160bd3c34194337af88a59089e0fc998",
+      "expected_actual_sha256": "51fb4068c6f76e560b4f65f704d318bf160bd3c34194337af88a59089e0fc998",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4592724",
+      "company": "东方财富",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4592724.pdf",
+      "exists": true,
+      "actual_sha256": "2d2cce617be5e10613694438285bdf32c0824837c8d0395093a7bf72ca5fdc7a",
+      "expected_actual_sha256": "2d2cce617be5e10613694438285bdf32c0824837c8d0395093a7bf72ca5fdc7a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4592729",
+      "company": "同花顺",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4592729.pdf",
+      "exists": true,
+      "actual_sha256": "bd99ce078836a8971de3b733d57bb6b9a40852d60bc29a0acaebb7dc71ee4cee",
+      "expected_actual_sha256": "bd99ce078836a8971de3b733d57bb6b9a40852d60bc29a0acaebb7dc71ee4cee",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4592733",
+      "company": "富临运业",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4592733.pdf",
+      "exists": true,
+      "actual_sha256": "cd5a5059affb421267ae243404ec06033e684c63d94efe7af6a4f9f31ae54bf4",
+      "expected_actual_sha256": "cd5a5059affb421267ae243404ec06033e684c63d94efe7af6a4f9f31ae54bf4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4594142",
+      "company": "钧崴电子",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4594142.pdf",
+      "exists": true,
+      "actual_sha256": "e1f3ad6af5621b8f683f2dc778a03a888170b4fc8c5992aaeb335b1f95d9776b",
+      "expected_actual_sha256": "e1f3ad6af5621b8f683f2dc778a03a888170b4fc8c5992aaeb335b1f95d9776b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4594173",
+      "company": "沪农商行",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4594173.pdf",
+      "exists": true,
+      "actual_sha256": "31339f68b22c54460c1fb511dcc74ca968dd7e9393544a664256ad1d9a1801b1",
+      "expected_actual_sha256": "31339f68b22c54460c1fb511dcc74ca968dd7e9393544a664256ad1d9a1801b1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4594175",
+      "company": "浙商银行",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4594175.pdf",
+      "exists": true,
+      "actual_sha256": "e59b227f2ed33e0e4bf793f4a1a2aefdd64bf9c6ae27849510a9498096d93c14",
+      "expected_actual_sha256": "e59b227f2ed33e0e4bf793f4a1a2aefdd64bf9c6ae27849510a9498096d93c14",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4594199",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4594199.pdf",
+      "exists": true,
+      "actual_sha256": "e2773b63f549171695176b8cd56b26cb21e680c576727aba2c4af727e12a9e6b",
+      "expected_actual_sha256": "e2773b63f549171695176b8cd56b26cb21e680c576727aba2c4af727e12a9e6b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4595452",
+      "company": "华海药业",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4595452.pdf",
+      "exists": true,
+      "actual_sha256": "6666e93efa4fc6126600f0e9fc5ff194833c5af7d7749b56372d3d48716d86bd",
+      "expected_actual_sha256": "6666e93efa4fc6126600f0e9fc5ff194833c5af7d7749b56372d3d48716d86bd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4595465",
+      "company": "新城控股",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4595465.pdf",
+      "exists": true,
+      "actual_sha256": "d4d177c1156ef219fddb09ccd488864431ccf087045f52dd213b2046d310e3fe",
+      "expected_actual_sha256": "d4d177c1156ef219fddb09ccd488864431ccf087045f52dd213b2046d310e3fe",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4597924",
+      "company": "拓普集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4597924.pdf",
+      "exists": true,
+      "actual_sha256": "eacc8d343c0872c910dcd41c2740917d6a25e57b6ec0af305cf9d0a4393dcbd9",
+      "expected_actual_sha256": "eacc8d343c0872c910dcd41c2740917d6a25e57b6ec0af305cf9d0a4393dcbd9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4597925",
+      "company": "公牛集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4597925.pdf",
+      "exists": true,
+      "actual_sha256": "6ccb47059eba49aa09056ba95a114c14c07088f77288463e3123fb70b65542db",
+      "expected_actual_sha256": "6ccb47059eba49aa09056ba95a114c14c07088f77288463e3123fb70b65542db",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4597989",
+      "company": "大悦城",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4597989.pdf",
+      "exists": true,
+      "actual_sha256": "8ecf9fec687b97cadb4466ffff7915420b07f93e7a731b8ea00aa1106e1ab5e5",
+      "expected_actual_sha256": "8ecf9fec687b97cadb4466ffff7915420b07f93e7a731b8ea00aa1106e1ab5e5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4598008",
+      "company": "富临精工",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4598008.pdf",
+      "exists": true,
+      "actual_sha256": "0ff4496c171ce6f246d6b5309c5a6eb630f88b52d546153bd146d1926c0e543b",
+      "expected_actual_sha256": "0ff4496c171ce6f246d6b5309c5a6eb630f88b52d546153bd146d1926c0e543b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4598057",
+      "company": "中控技术",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4598057.pdf",
+      "exists": true,
+      "actual_sha256": "0fdd8087f678a2bf134777c93891c285b10b4392f2ce5074cefb53f3b2fd870d",
+      "expected_actual_sha256": "0fdd8087f678a2bf134777c93891c285b10b4392f2ce5074cefb53f3b2fd870d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4598058",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4598058.pdf",
+      "exists": true,
+      "actual_sha256": "853ce267925b6bad41d7d0a186823132d9264ec00621791397eb083553a6d48b",
+      "expected_actual_sha256": "853ce267925b6bad41d7d0a186823132d9264ec00621791397eb083553a6d48b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4599279",
+      "company": "中国重汽",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4599279.pdf",
+      "exists": true,
+      "actual_sha256": "d30d09fd82363a50a0656009884128c3a00290e168d45890b99fed615d04e414",
+      "expected_actual_sha256": "d30d09fd82363a50a0656009884128c3a00290e168d45890b99fed615d04e414",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4599321",
+      "company": "众生药业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4599321.pdf",
+      "exists": true,
+      "actual_sha256": "f78ae30757857d8746cbc0315a25ed4aab30d9169fb4c3b49908dae964b41cf7",
+      "expected_actual_sha256": "f78ae30757857d8746cbc0315a25ed4aab30d9169fb4c3b49908dae964b41cf7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4599339",
+      "company": "卓胜微",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4599339.pdf",
+      "exists": true,
+      "actual_sha256": "f65375d46c0a557a53346ce6745e6e273f6ff69e71e2cd499cebfad0be633e63",
+      "expected_actual_sha256": "f65375d46c0a557a53346ce6745e6e273f6ff69e71e2cd499cebfad0be633e63",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4599366",
+      "company": "中国中铁",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4599366.pdf",
+      "exists": true,
+      "actual_sha256": "249df4581034c043cb67162088c3270302fefa5cab49d537cba427696267ae52",
+      "expected_actual_sha256": "249df4581034c043cb67162088c3270302fefa5cab49d537cba427696267ae52",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4599379",
+      "company": "上海港湾",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4599379.pdf",
+      "exists": true,
+      "actual_sha256": "4114d05c0fdec02df56a8c5fccf74999aa62463fae9f5357b8d76163941088ea",
+      "expected_actual_sha256": "4114d05c0fdec02df56a8c5fccf74999aa62463fae9f5357b8d76163941088ea",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4600581",
+      "company": "海尔智家",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4600581.pdf",
+      "exists": true,
+      "actual_sha256": "e12117c1eb7b41896966e6a99ab2422e85062173fcbc07be8452af73bed18bbe",
+      "expected_actual_sha256": "e12117c1eb7b41896966e6a99ab2422e85062173fcbc07be8452af73bed18bbe",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4600585",
+      "company": "广汽集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4600585.pdf",
+      "exists": true,
+      "actual_sha256": "7594d783a5de36baae420bfccbc4f648c51a2596621ad63ef1592862131d94b4",
+      "expected_actual_sha256": "7594d783a5de36baae420bfccbc4f648c51a2596621ad63ef1592862131d94b4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4600639",
+      "company": "浩洋股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4600639.pdf",
+      "exists": true,
+      "actual_sha256": "9a60d2da71909c0ae19e49f627a31ed1038e6abfb44b99a10da6fe30f43dd78d",
+      "expected_actual_sha256": "9a60d2da71909c0ae19e49f627a31ed1038e6abfb44b99a10da6fe30f43dd78d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4600695",
+      "company": "中国能建",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4600695.pdf",
+      "exists": true,
+      "actual_sha256": "c2e66edd8d7491abd8fe40f9ca2d6362937a098e27969d533dfef92eefc60227",
+      "expected_actual_sha256": "c2e66edd8d7491abd8fe40f9ca2d6362937a098e27969d533dfef92eefc60227",
+      "sha_matches": true
+    },
+    {
+      "report_id": "4969058",
+      "company": "天融信",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/4969058.pdf",
+      "exists": true,
+      "actual_sha256": "f6db9ddee8a73a522b3d0bc0bfd48453d387f8058daae73196cce7a472b2b511",
+      "expected_actual_sha256": "f6db9ddee8a73a522b3d0bc0bfd48453d387f8058daae73196cce7a472b2b511",
+      "sha_matches": true
+    },
+    {
+      "report_id": "5008250",
+      "company": "锦江酒店",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/5008250.pdf",
+      "exists": true,
+      "actual_sha256": "9866609174bbab81c2419bfe85eeaaa379a0c485e2b796325c1d8882e5fbfbe9",
+      "expected_actual_sha256": "9866609174bbab81c2419bfe85eeaaa379a0c485e2b796325c1d8882e5fbfbe9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "5150385",
+      "company": "美凯龙",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/5150385.pdf",
+      "exists": true,
+      "actual_sha256": "0b023616c4aad63325fee55579b28eea1c42d6fc7a9d0522e21013484efad3db",
+      "expected_actual_sha256": "0b023616c4aad63325fee55579b28eea1c42d6fc7a9d0522e21013484efad3db",
+      "sha_matches": true
+    },
+    {
+      "report_id": "5511538",
+      "company": "北新建材",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/5511538.pdf",
+      "exists": true,
+      "actual_sha256": "1a45cf402030903e5de0357db59385e485dcc3f4324c3bb946f84ca7a9bf87fd",
+      "expected_actual_sha256": "1a45cf402030903e5de0357db59385e485dcc3f4324c3bb946f84ca7a9bf87fd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "5515376",
+      "company": "飞沃科技",
+      "groups": [
+        "原文硬冲突"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/5515376.pdf",
+      "exists": true,
+      "actual_sha256": "3f410bb810c756c0cd0933d3a5ec3817d7ff394901ade6246caeb542bcad6880",
+      "expected_actual_sha256": "3f410bb810c756c0cd0933d3a5ec3817d7ff394901ade6246caeb542bcad6880",
+      "sha_matches": true
+    },
+    {
+      "report_id": "5515390",
+      "company": "值得买",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/5515390.pdf",
+      "exists": true,
+      "actual_sha256": "deedeb6870bc69ff83744fbbccdea25bed131c7e13f06d43348f61df1732155c",
+      "expected_actual_sha256": "deedeb6870bc69ff83744fbbccdea25bed131c7e13f06d43348f61df1732155c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6040038",
+      "company": "蓝色光标",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6040038.pdf",
+      "exists": true,
+      "actual_sha256": "86b68d4aadf3580529b1062c9e37997167a3aeb11854f57c2adfc4bda7602bed",
+      "expected_actual_sha256": "86b68d4aadf3580529b1062c9e37997167a3aeb11854f57c2adfc4bda7602bed",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6040046",
+      "company": "小商品城",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6040046.pdf",
+      "exists": true,
+      "actual_sha256": "ec0b9d2d8f2ba662f09003272dba187844f4d1e67b957567fc688aacbf808740",
+      "expected_actual_sha256": "ec0b9d2d8f2ba662f09003272dba187844f4d1e67b957567fc688aacbf808740",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6040061",
+      "company": "银轮股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6040061.pdf",
+      "exists": true,
+      "actual_sha256": "3774c86bfc61b47cf016050b274e4830ecafe8579987eaac180dc4496f89271b",
+      "expected_actual_sha256": "3774c86bfc61b47cf016050b274e4830ecafe8579987eaac180dc4496f89271b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6040118",
+      "company": "兆易创新",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6040118.pdf",
+      "exists": true,
+      "actual_sha256": "144ebc9a85a4b2d9795c1033272089c77f43cd121981b1a3ba6c7d5ac732ebef",
+      "expected_actual_sha256": "144ebc9a85a4b2d9795c1033272089c77f43cd121981b1a3ba6c7d5ac732ebef",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6272444",
+      "company": "格林达",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6272444.pdf",
+      "exists": true,
+      "actual_sha256": "dc1b5e3b6bfa711acf4aa6ac9ed3b8efa737da3b652a4859a00d861563a24a0c",
+      "expected_actual_sha256": "dc1b5e3b6bfa711acf4aa6ac9ed3b8efa737da3b652a4859a00d861563a24a0c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "6976455",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/6976455.pdf",
+      "exists": true,
+      "actual_sha256": "c759db6548bed22efef5f19a7364e9c50903b73b2ad2d2c81c7ff05d298fa030",
+      "expected_actual_sha256": "c759db6548bed22efef5f19a7364e9c50903b73b2ad2d2c81c7ff05d298fa030",
+      "sha_matches": true
+    },
+    {
+      "report_id": "8238064",
+      "company": "格蕾丝纺织科技有限公司",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/8238064.pdf",
+      "exists": true,
+      "actual_sha256": "cfcdf4da2ac56dfb3eb1a091cef3c92954e4a4aa97b93eb65a3cb31fef797ec8",
+      "expected_actual_sha256": "cfcdf4da2ac56dfb3eb1a091cef3c92954e4a4aa97b93eb65a3cb31fef797ec8",
+      "sha_matches": true
+    },
+    {
+      "report_id": "8379362",
+      "company": "欧伦电气",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/8379362.pdf",
+      "exists": true,
+      "actual_sha256": "764afe689b871c02ca00eb2e195d71620e468d19a85e6f1dd12a6cc314dbc2cb",
+      "expected_actual_sha256": "764afe689b871c02ca00eb2e195d71620e468d19a85e6f1dd12a6cc314dbc2cb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "9409162",
+      "company": "中航重机",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9409162.pdf",
+      "exists": true,
+      "actual_sha256": "9f3025031f350cf42e4914ed6601fd5a1c6f8d210118c2ed1ad63abf4427b439",
+      "expected_actual_sha256": "9f3025031f350cf42e4914ed6601fd5a1c6f8d210118c2ed1ad63abf4427b439",
+      "sha_matches": true
+    },
+    {
+      "report_id": "9435988",
+      "company": "中航重机",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9435988.pdf",
+      "exists": true,
+      "actual_sha256": "afe5310e1e070c77955ce61023b80a6711f22792c60934d10c6815c20d2a330b",
+      "expected_actual_sha256": "afe5310e1e070c77955ce61023b80a6711f22792c60934d10c6815c20d2a330b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "9456496",
+      "company": "领益智造",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9456496.pdf",
+      "exists": true,
+      "actual_sha256": "40414a7acf228934ff1df6068bc7c1c9271c5b136eb97a44677824574838b3df",
+      "expected_actual_sha256": "40414a7acf228934ff1df6068bc7c1c9271c5b136eb97a44677824574838b3df",
+      "sha_matches": true
+    },
+    {
+      "report_id": "9494354",
+      "company": "传音控股",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9494354.pdf",
+      "exists": true,
+      "actual_sha256": "33cefff7c3d656e6c347def662a8dc3a566a32864762865aeeeefee8191c46a0",
+      "expected_actual_sha256": "33cefff7c3d656e6c347def662a8dc3a566a32864762865aeeeefee8191c46a0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "9925734",
+      "company": "中文在线",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/9925734.pdf",
+      "exists": true,
+      "actual_sha256": "15ee50483e4d8b4176970f3744b05d64446aa73a36c63e81a40e7de86c47af91",
+      "expected_actual_sha256": "15ee50483e4d8b4176970f3744b05d64446aa73a36c63e81a40e7de86c47af91",
+      "sha_matches": true
+    },
+    {
+      "report_id": "11063012",
+      "company": "宏桥控股",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/11063012.pdf",
+      "exists": true,
+      "actual_sha256": "92d7d349e9a588c427adbc7b62ec6ba5dfb46bdca969a6607554dbdb00033ff9",
+      "expected_actual_sha256": "92d7d349e9a588c427adbc7b62ec6ba5dfb46bdca969a6607554dbdb00033ff9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "12326847",
+      "company": "尚太科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/12326847.pdf",
+      "exists": true,
+      "actual_sha256": "eb0ee5aa9b1533028af7e8912a2db76ccf1469cc55fefe4b5d4252a46de88f32",
+      "expected_actual_sha256": "eb0ee5aa9b1533028af7e8912a2db76ccf1469cc55fefe4b5d4252a46de88f32",
+      "sha_matches": true
+    },
+    {
+      "report_id": "12982668",
+      "company": "润泽科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/12982668.pdf",
+      "exists": true,
+      "actual_sha256": "0e27137e326e2496af6dcb0b3a917999ee5315d9327c608b3c3a0dc870b40639",
+      "expected_actual_sha256": "0e27137e326e2496af6dcb0b3a917999ee5315d9327c608b3c3a0dc870b40639",
+      "sha_matches": true
+    },
+    {
+      "report_id": "13042091",
+      "company": "新易盛",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/13042091.pdf",
+      "exists": true,
+      "actual_sha256": "ad2baf6c8b464cb19073792355c7935a508ce969820fb9e8851d9f8391864c8a",
+      "expected_actual_sha256": "ad2baf6c8b464cb19073792355c7935a508ce969820fb9e8851d9f8391864c8a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "13099594",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/13099594.pdf",
+      "exists": true,
+      "actual_sha256": "ad474a8d766ae3861ed63195185ce7d0f549f2f103d715b475f97404150993c4",
+      "expected_actual_sha256": "ad474a8d766ae3861ed63195185ce7d0f549f2f103d715b475f97404150993c4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "13524315",
+      "company": "澳华内镜",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/13524315.pdf",
+      "exists": true,
+      "actual_sha256": "26290641838a484cc1e3c5aafba5025072dc3a4780e397fcae4971ebce09cd3a",
+      "expected_actual_sha256": "26290641838a484cc1e3c5aafba5025072dc3a4780e397fcae4971ebce09cd3a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "15228500",
+      "company": "三人行",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/15228500.pdf",
+      "exists": true,
+      "actual_sha256": "c919f6f195f05103086fbb9906e66e23771e170ab8cd719ccb40f95a1ecf3578",
+      "expected_actual_sha256": "c919f6f195f05103086fbb9906e66e23771e170ab8cd719ccb40f95a1ecf3578",
+      "sha_matches": true
+    },
+    {
+      "report_id": "15551193",
+      "company": "华海药业",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/15551193.pdf",
+      "exists": true,
+      "actual_sha256": "c2e791a66b6ad9ce8b670c996c474a590f42497c40cbbeb8f5c0a87222628cf8",
+      "expected_actual_sha256": "c2e791a66b6ad9ce8b670c996c474a590f42497c40cbbeb8f5c0a87222628cf8",
+      "sha_matches": true
+    },
+    {
+      "report_id": "15730224",
+      "company": "九号公司",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/15730224.pdf",
+      "exists": true,
+      "actual_sha256": "c1b0e012ba816e414c1f9c081b6e0a15ab6044d62fb525cbadac315488d0e7d3",
+      "expected_actual_sha256": "c1b0e012ba816e414c1f9c081b6e0a15ab6044d62fb525cbadac315488d0e7d3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "15732435",
+      "company": "松发股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/15732435.pdf",
+      "exists": true,
+      "actual_sha256": "5b2ddd5a01b2c1e0b371397bc28fb3fc3274d7edcd82157fded0f301110e3c26",
+      "expected_actual_sha256": "5b2ddd5a01b2c1e0b371397bc28fb3fc3274d7edcd82157fded0f301110e3c26",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272731",
+      "company": "源杰科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272731.pdf",
+      "exists": true,
+      "actual_sha256": "f64f590aa8655f8fee408b5f491c48f01453580940c7ee0b14c9ce6710690628",
+      "expected_actual_sha256": "f64f590aa8655f8fee408b5f491c48f01453580940c7ee0b14c9ce6710690628",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272745",
+      "company": "锦华新材",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272745.pdf",
+      "exists": true,
+      "actual_sha256": "10f7bcb1cc28668b9587b7551e1269b39fc85b4a5dd31a270f95754937feea71",
+      "expected_actual_sha256": "10f7bcb1cc28668b9587b7551e1269b39fc85b4a5dd31a270f95754937feea71",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272796",
+      "company": "尚太科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272796.pdf",
+      "exists": true,
+      "actual_sha256": "e556fa72e8d9b905fb688451c521b17b8dd7d9c922c246571523c30b46ae11de",
+      "expected_actual_sha256": "e556fa72e8d9b905fb688451c521b17b8dd7d9c922c246571523c30b46ae11de",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272797",
+      "company": "三花智控",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272797.pdf",
+      "exists": true,
+      "actual_sha256": "c265943ce0671a3ea66fa54ccd993f221b39978f224749698202651465e3ff77",
+      "expected_actual_sha256": "c265943ce0671a3ea66fa54ccd993f221b39978f224749698202651465e3ff77",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272802",
+      "company": "恩捷股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272802.pdf",
+      "exists": true,
+      "actual_sha256": "ce52aed86b1a70397371f6e355c71fc6705fc36413892911b2b1021814ca1c5e",
+      "expected_actual_sha256": "ce52aed86b1a70397371f6e355c71fc6705fc36413892911b2b1021814ca1c5e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272805",
+      "company": "中科电气",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272805.pdf",
+      "exists": true,
+      "actual_sha256": "071d0e813f1797e0eb10db3b452b658fb098efce047602c13547c6c404e6d2c4",
+      "expected_actual_sha256": "071d0e813f1797e0eb10db3b452b658fb098efce047602c13547c6c404e6d2c4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272843",
+      "company": "贝特瑞",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272843.pdf",
+      "exists": true,
+      "actual_sha256": "710b12ebbf6a8a02acc515cd7e8c6009529aee88a7ec466a2f551422b738d824",
+      "expected_actual_sha256": "710b12ebbf6a8a02acc515cd7e8c6009529aee88a7ec466a2f551422b738d824",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272955",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272955.pdf",
+      "exists": true,
+      "actual_sha256": "707ef7f2c5ffc3b8c465c177f33f93e63bdf9ee6a4fe53b61a665a43494879e0",
+      "expected_actual_sha256": "707ef7f2c5ffc3b8c465c177f33f93e63bdf9ee6a4fe53b61a665a43494879e0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16272974",
+      "company": "盐津铺子",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16272974.pdf",
+      "exists": true,
+      "actual_sha256": "1ce5eca0f6dbbbc53e83697f2e42b005cc321a24c9b48f31af62c592787fad7c",
+      "expected_actual_sha256": "1ce5eca0f6dbbbc53e83697f2e42b005cc321a24c9b48f31af62c592787fad7c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273020",
+      "company": "新产业",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273020.pdf",
+      "exists": true,
+      "actual_sha256": "c0b9b7420a0b664e5a2a7b1a52b75efaffe61297b4c5ff24421f1b0f208cb583",
+      "expected_actual_sha256": "c0b9b7420a0b664e5a2a7b1a52b75efaffe61297b4c5ff24421f1b0f208cb583",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273039",
+      "company": "神火股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273039.pdf",
+      "exists": true,
+      "actual_sha256": "84f3f19d3af931987c12e590ff173ce500eb3369604c854abb985736afad5f48",
+      "expected_actual_sha256": "84f3f19d3af931987c12e590ff173ce500eb3369604c854abb985736afad5f48",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273057",
+      "company": "永吉股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273057.pdf",
+      "exists": true,
+      "actual_sha256": "1e1a1d21afdd1b86c15f4ba9167601786d468e7f5605ed49c40f916884ed27f7",
+      "expected_actual_sha256": "1e1a1d21afdd1b86c15f4ba9167601786d468e7f5605ed49c40f916884ed27f7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273065",
+      "company": "安克创新",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273065.pdf",
+      "exists": true,
+      "actual_sha256": "cf76a991e71750c4c628466f00fe4b4078f59dec0054c1b58c3fc1dc77aad50f",
+      "expected_actual_sha256": "cf76a991e71750c4c628466f00fe4b4078f59dec0054c1b58c3fc1dc77aad50f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273071",
+      "company": "航宇科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273071.pdf",
+      "exists": true,
+      "actual_sha256": "c78f7e3fb786162cfef5c97ebb157655371988f0d2fa11526684e7e934f7019c",
+      "expected_actual_sha256": "c78f7e3fb786162cfef5c97ebb157655371988f0d2fa11526684e7e934f7019c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273102",
+      "company": "阳光电源",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273102.pdf",
+      "exists": true,
+      "actual_sha256": "6f7e03d2255f7ac07ecdb8ad4cf890e41bff9c6f6295494a1d2d7e26a97c319a",
+      "expected_actual_sha256": "6f7e03d2255f7ac07ecdb8ad4cf890e41bff9c6f6295494a1d2d7e26a97c319a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273119",
+      "company": "拓普集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273119.pdf",
+      "exists": true,
+      "actual_sha256": "8f7ea523869d49ae1dce62b137e18e7fc6592e4d5159f13d0e15427207f90136",
+      "expected_actual_sha256": "8f7ea523869d49ae1dce62b137e18e7fc6592e4d5159f13d0e15427207f90136",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273136",
+      "company": "恒瑞医药",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273136.pdf",
+      "exists": true,
+      "actual_sha256": "8d6bb7d7d066af953aacd26382e0d07fa7dbfeab0f81e5fbcab5013f213b110a",
+      "expected_actual_sha256": "8d6bb7d7d066af953aacd26382e0d07fa7dbfeab0f81e5fbcab5013f213b110a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273150",
+      "company": "昊华能源",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273150.pdf",
+      "exists": true,
+      "actual_sha256": "d7634b9d7c37738622964b14d9fc2fbcf449ed62e26c361f49b90ba8e1b9748e",
+      "expected_actual_sha256": "d7634b9d7c37738622964b14d9fc2fbcf449ed62e26c361f49b90ba8e1b9748e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273182",
+      "company": "仕佳光子",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273182.pdf",
+      "exists": true,
+      "actual_sha256": "16950eb1bf785b9f9e11692b58976ecadb0b91a01fdc83fa7257df9dbac98964",
+      "expected_actual_sha256": "16950eb1bf785b9f9e11692b58976ecadb0b91a01fdc83fa7257df9dbac98964",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273203",
+      "company": "炜冈科技",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273203.pdf",
+      "exists": true,
+      "actual_sha256": "525db5f7bc68fe3f38f3d76191f378ad752ca09d6dbf3e1666edacb0d0882a81",
+      "expected_actual_sha256": "525db5f7bc68fe3f38f3d76191f378ad752ca09d6dbf3e1666edacb0d0882a81",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273225",
+      "company": "银轮股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273225.pdf",
+      "exists": true,
+      "actual_sha256": "ce937dfc40f44565b99ab96307ecb614d4ff7536f940cf258fd4a6ff93eca507",
+      "expected_actual_sha256": "ce937dfc40f44565b99ab96307ecb614d4ff7536f940cf258fd4a6ff93eca507",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273294",
+      "company": "开创电气",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273294.pdf",
+      "exists": true,
+      "actual_sha256": "373b02d197c6f24b76881813bcfdb27194793de4a6d19ea3eea057d46b67d538",
+      "expected_actual_sha256": "373b02d197c6f24b76881813bcfdb27194793de4a6d19ea3eea057d46b67d538",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273329",
+      "company": "芒果超媒",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273329.pdf",
+      "exists": true,
+      "actual_sha256": "8ba178ac2dba57153709a2ffa378c6f37ec0bce836260a93a498340c04854b8f",
+      "expected_actual_sha256": "8ba178ac2dba57153709a2ffa378c6f37ec0bce836260a93a498340c04854b8f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273334",
+      "company": "海光信息",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273334.pdf",
+      "exists": true,
+      "actual_sha256": "9cbb4fbbe5e4bc58f21b0b8fa66baead4c0dd215ba7a720b961b7a61216c2641",
+      "expected_actual_sha256": "9cbb4fbbe5e4bc58f21b0b8fa66baead4c0dd215ba7a720b961b7a61216c2641",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273340",
+      "company": "南网储能",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273340.pdf",
+      "exists": true,
+      "actual_sha256": "50c60047f6df7ad6471db4cd9dd2dd823dae77381b61478ff4d78eb78741630d",
+      "expected_actual_sha256": "50c60047f6df7ad6471db4cd9dd2dd823dae77381b61478ff4d78eb78741630d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273405",
+      "company": "五洲特纸",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273405.pdf",
+      "exists": true,
+      "actual_sha256": "2361ef93b200383df1f948d8c2273e41e836deb2896f3d3c3174c76a5fd62dda",
+      "expected_actual_sha256": "2361ef93b200383df1f948d8c2273e41e836deb2896f3d3c3174c76a5fd62dda",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273442",
+      "company": "中国核建",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273442.pdf",
+      "exists": true,
+      "actual_sha256": "b878965a906506d00c6afce05327ff3e1cfc26f6452e6347fe51160adcec85c7",
+      "expected_actual_sha256": "b878965a906506d00c6afce05327ff3e1cfc26f6452e6347fe51160adcec85c7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273445",
+      "company": "密尔克卫",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273445.pdf",
+      "exists": true,
+      "actual_sha256": "dcf97a7d681e17ed77b930325c8fd1bdaa737fc0fc73c876283ded93a905063d",
+      "expected_actual_sha256": "dcf97a7d681e17ed77b930325c8fd1bdaa737fc0fc73c876283ded93a905063d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273472",
+      "company": "东方精工",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273472.pdf",
+      "exists": true,
+      "actual_sha256": "e097594e843131d6b047054a451b078eaac88c5663287aa0501ff38bcbdc5bd1",
+      "expected_actual_sha256": "e097594e843131d6b047054a451b078eaac88c5663287aa0501ff38bcbdc5bd1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273502",
+      "company": "美邦科技",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273502.pdf",
+      "exists": true,
+      "actual_sha256": "0f9727f1ca9277f8698d63f1c3bc07256ee92c4be5b3b5427726a756654622f7",
+      "expected_actual_sha256": "0f9727f1ca9277f8698d63f1c3bc07256ee92c4be5b3b5427726a756654622f7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273514",
+      "company": "万向钱潮",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273514.pdf",
+      "exists": true,
+      "actual_sha256": "74a70f75296b626d0d427317d81a08f497c28b96aa6c47d3f583675703b249aa",
+      "expected_actual_sha256": "74a70f75296b626d0d427317d81a08f497c28b96aa6c47d3f583675703b249aa",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273627",
+      "company": "远东股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273627.pdf",
+      "exists": true,
+      "actual_sha256": "44bf6149b36038ba560edc60adbdffb50501a3ec686f45e3d2f68da484eec44e",
+      "expected_actual_sha256": "44bf6149b36038ba560edc60adbdffb50501a3ec686f45e3d2f68da484eec44e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273628",
+      "company": "新坐标",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273628.pdf",
+      "exists": true,
+      "actual_sha256": "1332adbb49a50b861aaab31451772e674060af67d534f5b2457c0ad459bdb730",
+      "expected_actual_sha256": "1332adbb49a50b861aaab31451772e674060af67d534f5b2457c0ad459bdb730",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273782",
+      "company": "蓝晓科技",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273782.pdf",
+      "exists": true,
+      "actual_sha256": "a01855e75ef4d9be024b8b307b99ff31ee7c83a52711f7f34a4e80345dbc7ddb",
+      "expected_actual_sha256": "a01855e75ef4d9be024b8b307b99ff31ee7c83a52711f7f34a4e80345dbc7ddb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273852",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273852.pdf",
+      "exists": true,
+      "actual_sha256": "efc5ce3399118a41a50f3120ab423acb9ee06bf5e0eb0aa92ab0fc717fafaf6f",
+      "expected_actual_sha256": "efc5ce3399118a41a50f3120ab423acb9ee06bf5e0eb0aa92ab0fc717fafaf6f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16273874",
+      "company": "长鑫科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16273874.pdf",
+      "exists": true,
+      "actual_sha256": "10afda1b80b9c06a8a827edeebb87cd38f67236a79cc61406285b9dfb2bd020f",
+      "expected_actual_sha256": "10afda1b80b9c06a8a827edeebb87cd38f67236a79cc61406285b9dfb2bd020f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16551752",
+      "company": "东方雨虹",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16551752.pdf",
+      "exists": true,
+      "actual_sha256": "6bd3d3441f5a917f0dbc123222fd99495867a9af2a7d4f7ead08cd71b9146df0",
+      "expected_actual_sha256": "6bd3d3441f5a917f0dbc123222fd99495867a9af2a7d4f7ead08cd71b9146df0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "16866565",
+      "company": "福耀玻璃",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/16866565.pdf",
+      "exists": true,
+      "actual_sha256": "84298301109c53a9436cdf11385bf7bca46a4e836441494256960707540713cb",
+      "expected_actual_sha256": "84298301109c53a9436cdf11385bf7bca46a4e836441494256960707540713cb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "17210952",
+      "company": "林洋能源",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/17210952.pdf",
+      "exists": true,
+      "actual_sha256": "67b70193dcbff59121f509c647c97c4025a3f4e4ba7017674867d1059c82ca08",
+      "expected_actual_sha256": "67b70193dcbff59121f509c647c97c4025a3f4e4ba7017674867d1059c82ca08",
+      "sha_matches": true
+    },
+    {
+      "report_id": "17557863",
+      "company": "视源股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/17557863.pdf",
+      "exists": true,
+      "actual_sha256": "2194631e9b980bb9225b156f1c2c72ee4a23bf0a32d606a702e44eb77154f63b",
+      "expected_actual_sha256": "2194631e9b980bb9225b156f1c2c72ee4a23bf0a32d606a702e44eb77154f63b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "17572626",
+      "company": "NULL",
+      "groups": [
+        "缺必要标识"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/17572626.pdf",
+      "exists": true,
+      "actual_sha256": "2d19ccdccd43b82bce0315545b26ab9db76afac46877e2fa0a21a15855460e88",
+      "expected_actual_sha256": "2d19ccdccd43b82bce0315545b26ab9db76afac46877e2fa0a21a15855460e88",
+      "sha_matches": true
+    },
+    {
+      "report_id": "17715336",
+      "company": "迪安诊断",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/17715336.pdf",
+      "exists": true,
+      "actual_sha256": "70e49f57c764ffc2d39dddb18c29a4171aaed98a4ace81e7d7fb11af1ddcc358",
+      "expected_actual_sha256": "70e49f57c764ffc2d39dddb18c29a4171aaed98a4ace81e7d7fb11af1ddcc358",
+      "sha_matches": true
+    },
+    {
+      "report_id": "18150916",
+      "company": "飞亚达",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/18150916.pdf",
+      "exists": true,
+      "actual_sha256": "a4c8cab1427162b90fdfeb41d7d2789fab3ad9eac4e091877371a42e07a1cad5",
+      "expected_actual_sha256": "a4c8cab1427162b90fdfeb41d7d2789fab3ad9eac4e091877371a42e07a1cad5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "18219810",
+      "company": "宁德时代",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/18219810.pdf",
+      "exists": true,
+      "actual_sha256": "a5edf11a9506ac1e49476acbda8f43b1a98ddc04034df9d4da49832d7b52c015",
+      "expected_actual_sha256": "a5edf11a9506ac1e49476acbda8f43b1a98ddc04034df9d4da49832d7b52c015",
+      "sha_matches": true
+    },
+    {
+      "report_id": "18219812",
+      "company": "爱旭股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/18219812.pdf",
+      "exists": true,
+      "actual_sha256": "2ec579c1878f7d4a6b5116b852b431807b5d23454b2bf43ffc03b8031957b5a6",
+      "expected_actual_sha256": "2ec579c1878f7d4a6b5116b852b431807b5d23454b2bf43ffc03b8031957b5a6",
+      "sha_matches": true
+    },
+    {
+      "report_id": "18862127",
+      "company": "影石创新",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/18862127.pdf",
+      "exists": true,
+      "actual_sha256": "a30a16acb710943af4321c0757bc734f738bb1fba2adff54d09662f8b17dbbfd",
+      "expected_actual_sha256": "a30a16acb710943af4321c0757bc734f738bb1fba2adff54d09662f8b17dbbfd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19787950",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19787950.pdf",
+      "exists": true,
+      "actual_sha256": "a78ae92d4cb345c5e48cb79a4ae028b2e1f049240accee48b42ee8f5227c5524",
+      "expected_actual_sha256": "a78ae92d4cb345c5e48cb79a4ae028b2e1f049240accee48b42ee8f5227c5524",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19807653",
+      "company": "艾德生物",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19807653.pdf",
+      "exists": true,
+      "actual_sha256": "3b86240d2e114ea494efb456886c833965ef2c3b6b5a1a3bc95d2536840d5242",
+      "expected_actual_sha256": "3b86240d2e114ea494efb456886c833965ef2c3b6b5a1a3bc95d2536840d5242",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19861913",
+      "company": "苏泊尔",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19861913.pdf",
+      "exists": true,
+      "actual_sha256": "7102a27b31b774b2048633e3428d9b93f828227b801bedef626f8b04e81db686",
+      "expected_actual_sha256": "7102a27b31b774b2048633e3428d9b93f828227b801bedef626f8b04e81db686",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19861920",
+      "company": "九阳股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19861920.pdf",
+      "exists": true,
+      "actual_sha256": "39703ebe94ea546e50cfbfad77c5c33ed5acbc1822a48a77d37e5bff3e515e3b",
+      "expected_actual_sha256": "39703ebe94ea546e50cfbfad77c5c33ed5acbc1822a48a77d37e5bff3e515e3b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19861927",
+      "company": "宏桥控股",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19861927.pdf",
+      "exists": true,
+      "actual_sha256": "cf18769f621359c4f2ea6d55c6fe8f970fbe6cf873004361bcfa4e8942f42bf5",
+      "expected_actual_sha256": "cf18769f621359c4f2ea6d55c6fe8f970fbe6cf873004361bcfa4e8942f42bf5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19861945",
+      "company": "乐普医疗",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19861945.pdf",
+      "exists": true,
+      "actual_sha256": "035fde7ac6586c993e8c41fcab288bc60b9bc574685995068ec66a76b385effb",
+      "expected_actual_sha256": "035fde7ac6586c993e8c41fcab288bc60b9bc574685995068ec66a76b385effb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19867046",
+      "company": "亿纬锂能",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19867046.pdf",
+      "exists": true,
+      "actual_sha256": "61985c825022d6a273fe2afa4eb601faa3013cc31642111c978f8a73f458f34b",
+      "expected_actual_sha256": "61985c825022d6a273fe2afa4eb601faa3013cc31642111c978f8a73f458f34b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19869669",
+      "company": "中信证券",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19869669.pdf",
+      "exists": true,
+      "actual_sha256": "1adae02cd344f8be3fcaa58bc7c0fef1a19f2b16b9e817366f377cf7ec6a344e",
+      "expected_actual_sha256": "1adae02cd344f8be3fcaa58bc7c0fef1a19f2b16b9e817366f377cf7ec6a344e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917071",
+      "company": "中国建筑",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917071.pdf",
+      "exists": true,
+      "actual_sha256": "8f80003a5ef0e7873f8c02e37a93f3ac4357e7cad867123d719eeee89df7f207",
+      "expected_actual_sha256": "8f80003a5ef0e7873f8c02e37a93f3ac4357e7cad867123d719eeee89df7f207",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917154",
+      "company": "晋控煤业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917154.pdf",
+      "exists": true,
+      "actual_sha256": "5e8ae33872ac115d78e467aa54593fbfe32dbb8638b277d7f313d3e2ae37a1bb",
+      "expected_actual_sha256": "5e8ae33872ac115d78e467aa54593fbfe32dbb8638b277d7f313d3e2ae37a1bb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917168",
+      "company": "埃科光电",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917168.pdf",
+      "exists": true,
+      "actual_sha256": "4be9404920d8d831e6d8e2e727bd5a080d34300cbb81a7dd068934c1cde7c63c",
+      "expected_actual_sha256": "4be9404920d8d831e6d8e2e727bd5a080d34300cbb81a7dd068934c1cde7c63c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917183",
+      "company": "华峰化学",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917183.pdf",
+      "exists": true,
+      "actual_sha256": "da32f4dedf7b2c7f37097a27fd2bd3002708f9fa5b4ab1d8b469f0d23cd04ef2",
+      "expected_actual_sha256": "da32f4dedf7b2c7f37097a27fd2bd3002708f9fa5b4ab1d8b469f0d23cd04ef2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917191",
+      "company": "国瓷材料",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917191.pdf",
+      "exists": true,
+      "actual_sha256": "320637d085ab062e24167fe7c90085f4e9acc82f6e9cb34688448f08d1b6e6fe",
+      "expected_actual_sha256": "320637d085ab062e24167fe7c90085f4e9acc82f6e9cb34688448f08d1b6e6fe",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917277",
+      "company": "华阳股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917277.pdf",
+      "exists": true,
+      "actual_sha256": "cac4926af7dd68a3ad7a8ab32d7a33f7168d07181861ab5be4d684605a74d55b",
+      "expected_actual_sha256": "cac4926af7dd68a3ad7a8ab32d7a33f7168d07181861ab5be4d684605a74d55b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917292",
+      "company": "联讯仪器",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917292.pdf",
+      "exists": true,
+      "actual_sha256": "f46fc090e2ce0eb61ae2a99ac8a6495fc5f7cf095b5b19df9d4d3e773404928f",
+      "expected_actual_sha256": "f46fc090e2ce0eb61ae2a99ac8a6495fc5f7cf095b5b19df9d4d3e773404928f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917310",
+      "company": "欧派家居",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917310.pdf",
+      "exists": true,
+      "actual_sha256": "7b205303178b48b9137e6ded560c5d2e8ab0a5732c9475ed7ba564bf4f01a72e",
+      "expected_actual_sha256": "7b205303178b48b9137e6ded560c5d2e8ab0a5732c9475ed7ba564bf4f01a72e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917376",
+      "company": "奥浦迈",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917376.pdf",
+      "exists": true,
+      "actual_sha256": "0a6365f154cd96c7ba381f5a2669cad36a24e417b53f996ff1bccb8498876bf9",
+      "expected_actual_sha256": "0a6365f154cd96c7ba381f5a2669cad36a24e417b53f996ff1bccb8498876bf9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917385",
+      "company": "瑞尔特",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917385.pdf",
+      "exists": true,
+      "actual_sha256": "4e47c2108fb2d6e11c169f87e9f79aeb7a25597ad1e9daf4e52587c1f4263883",
+      "expected_actual_sha256": "4e47c2108fb2d6e11c169f87e9f79aeb7a25597ad1e9daf4e52587c1f4263883",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917451",
+      "company": "苏农银行",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917451.pdf",
+      "exists": true,
+      "actual_sha256": "c766b593c933d192fae7077c1f86608c689f41dcb972cd352bbd92f31914458e",
+      "expected_actual_sha256": "c766b593c933d192fae7077c1f86608c689f41dcb972cd352bbd92f31914458e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917512",
+      "company": "华能国际",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917512.pdf",
+      "exists": true,
+      "actual_sha256": "94abe0ad46c34db4e922ef23f1b20894d158ede96c47a15516179c3b0774a916",
+      "expected_actual_sha256": "94abe0ad46c34db4e922ef23f1b20894d158ede96c47a15516179c3b0774a916",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917562",
+      "company": "立讯精密",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917562.pdf",
+      "exists": true,
+      "actual_sha256": "ba1a5e78c5a4fc81a6d068f731bfc0c009c6f56255fe537d93697fb32b34486a",
+      "expected_actual_sha256": "ba1a5e78c5a4fc81a6d068f731bfc0c009c6f56255fe537d93697fb32b34486a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917635",
+      "company": "豪威集团",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917635.pdf",
+      "exists": true,
+      "actual_sha256": "6a12962118b28d19486c02e3bbd15f89ab0d3ace524b809ee1ebc078034aadc9",
+      "expected_actual_sha256": "6a12962118b28d19486c02e3bbd15f89ab0d3ace524b809ee1ebc078034aadc9",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19917979",
+      "company": "工业富联",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19917979.pdf",
+      "exists": true,
+      "actual_sha256": "95ee0c3f633f6ce72ac1a7bb127753abfff1b11977dff556ffc08104ab97fca5",
+      "expected_actual_sha256": "95ee0c3f633f6ce72ac1a7bb127753abfff1b11977dff556ffc08104ab97fca5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918029",
+      "company": "长沙银行",
+      "groups": [
+        "单位研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918029.pdf",
+      "exists": true,
+      "actual_sha256": "c9992488292d576b80a2ef43cfd4f48616eeb5d5f7f3873c63c940257da50dda",
+      "expected_actual_sha256": "c9992488292d576b80a2ef43cfd4f48616eeb5d5f7f3873c63c940257da50dda",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918076",
+      "company": "润丰股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918076.pdf",
+      "exists": true,
+      "actual_sha256": "2224b2e721b8edb78e5ab220fddeee5d3067778150d6e26d1cf295bb8238a1ef",
+      "expected_actual_sha256": "2224b2e721b8edb78e5ab220fddeee5d3067778150d6e26d1cf295bb8238a1ef",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918084",
+      "company": "晨光股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918084.pdf",
+      "exists": true,
+      "actual_sha256": "f51be4bcc47c47a61aeecb200c9733cededb769694f4bad737bc802b05556a54",
+      "expected_actual_sha256": "f51be4bcc47c47a61aeecb200c9733cededb769694f4bad737bc802b05556a54",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918092",
+      "company": "欧克科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918092.pdf",
+      "exists": true,
+      "actual_sha256": "528ebb1cf7ae19f0ccc55c089629190bb38feceeaad28cc7f4997949d10775b1",
+      "expected_actual_sha256": "528ebb1cf7ae19f0ccc55c089629190bb38feceeaad28cc7f4997949d10775b1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918233",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918233.pdf",
+      "exists": true,
+      "actual_sha256": "2d154d9869f76aec5bec24dd489bbbcc67c7dc3cbd3f484551cb5dd9e67d1e91",
+      "expected_actual_sha256": "2d154d9869f76aec5bec24dd489bbbcc67c7dc3cbd3f484551cb5dd9e67d1e91",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918392",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918392.pdf",
+      "exists": true,
+      "actual_sha256": "4a4f2184056fe8efd3a003c6b62a37fca8e18439df29a5639b1a0067a86fd569",
+      "expected_actual_sha256": "4a4f2184056fe8efd3a003c6b62a37fca8e18439df29a5639b1a0067a86fd569",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918479",
+      "company": "永吉股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918479.pdf",
+      "exists": true,
+      "actual_sha256": "193d4bce3c485d052f2b1b3e253721a4042478bb8e23abb30e093e1c5b1e8960",
+      "expected_actual_sha256": "193d4bce3c485d052f2b1b3e253721a4042478bb8e23abb30e093e1c5b1e8960",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918566",
+      "company": "浩洋股份",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918566.pdf",
+      "exists": true,
+      "actual_sha256": "c69a0c44ba1c1a6faf73ac5f3c556a8842f7ff268fc102d73315f2b4917e02da",
+      "expected_actual_sha256": "c69a0c44ba1c1a6faf73ac5f3c556a8842f7ff268fc102d73315f2b4917e02da",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918576",
+      "company": "宝钢包装",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918576.pdf",
+      "exists": true,
+      "actual_sha256": "d34eec4a9c86e45e28fa8902293086499d7449d7da771abccac8912901fe52e2",
+      "expected_actual_sha256": "d34eec4a9c86e45e28fa8902293086499d7449d7da771abccac8912901fe52e2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918642",
+      "company": "居然智家",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918642.pdf",
+      "exists": true,
+      "actual_sha256": "3c49f360d40e3ed192115aba7b36408fa02b7dfd2a5e3bfc032560aec8f69675",
+      "expected_actual_sha256": "3c49f360d40e3ed192115aba7b36408fa02b7dfd2a5e3bfc032560aec8f69675",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918743",
+      "company": "康希诺",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918743.pdf",
+      "exists": true,
+      "actual_sha256": "d5afcac8e3429bced22b315deff98f7bf818e43de10a058d9d5bda114212ef75",
+      "expected_actual_sha256": "d5afcac8e3429bced22b315deff98f7bf818e43de10a058d9d5bda114212ef75",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918807",
+      "company": "龙旗科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918807.pdf",
+      "exists": true,
+      "actual_sha256": "8f50cdfaf0fc97baf7736319232e479a38706e87c7cbac132a8be1f14f4a6296",
+      "expected_actual_sha256": "8f50cdfaf0fc97baf7736319232e479a38706e87c7cbac132a8be1f14f4a6296",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918810",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918810.pdf",
+      "exists": true,
+      "actual_sha256": "ab8586ff44b4dbc813cd00d439fca9d90c20c303475819eaa9166ce229fb3676",
+      "expected_actual_sha256": "ab8586ff44b4dbc813cd00d439fca9d90c20c303475819eaa9166ce229fb3676",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918969",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918969.pdf",
+      "exists": true,
+      "actual_sha256": "cf55d0a51fe5fe2e0c293f28bb2ddd4d2ad14d4a423c4146f67f252870fe92c3",
+      "expected_actual_sha256": "cf55d0a51fe5fe2e0c293f28bb2ddd4d2ad14d4a423c4146f67f252870fe92c3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19918988",
+      "company": "东方钽业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19918988.pdf",
+      "exists": true,
+      "actual_sha256": "4ba8bbc67998ecb647094a8338822e7ff56ce136dc55ff2fc8609dbe14daee78",
+      "expected_actual_sha256": "4ba8bbc67998ecb647094a8338822e7ff56ce136dc55ff2fc8609dbe14daee78",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919016",
+      "company": "兆易创新",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919016.pdf",
+      "exists": true,
+      "actual_sha256": "7aaf5e66ba8978c480fac87993dec1364a956fd831fb5e5233eb94a15a88e626",
+      "expected_actual_sha256": "7aaf5e66ba8978c480fac87993dec1364a956fd831fb5e5233eb94a15a88e626",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919019",
+      "company": "中微公司",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919019.pdf",
+      "exists": true,
+      "actual_sha256": "2b1d7cbd51dec83d40314b35ecd643d8fdfdefdac4e3bd2d52b60a195e750f47",
+      "expected_actual_sha256": "2b1d7cbd51dec83d40314b35ecd643d8fdfdefdac4e3bd2d52b60a195e750f47",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919023",
+      "company": "九号公司",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919023.pdf",
+      "exists": true,
+      "actual_sha256": "64812b453433fcb504711494b40b59a031b55bc4469664531aa8dde8191480c3",
+      "expected_actual_sha256": "64812b453433fcb504711494b40b59a031b55bc4469664531aa8dde8191480c3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919032",
+      "company": "天坛生物",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919032.pdf",
+      "exists": true,
+      "actual_sha256": "583f56725525445f2b30aa0f6d5f6653690efaf9990861dc4ea2b9b4dfaffb5c",
+      "expected_actual_sha256": "583f56725525445f2b30aa0f6d5f6653690efaf9990861dc4ea2b9b4dfaffb5c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919265",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919265.pdf",
+      "exists": true,
+      "actual_sha256": "2ee624c2787e7c867ddb294c26d00470649b12a9a2cbed800b285062596d970f",
+      "expected_actual_sha256": "2ee624c2787e7c867ddb294c26d00470649b12a9a2cbed800b285062596d970f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919441",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919441.pdf",
+      "exists": true,
+      "actual_sha256": "76a2ce1b4340f118156236c6007fa5e14332a487afd34272c98028a4fe751ab6",
+      "expected_actual_sha256": "76a2ce1b4340f118156236c6007fa5e14332a487afd34272c98028a4fe751ab6",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919446",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919446.pdf",
+      "exists": true,
+      "actual_sha256": "93354f4ceb6822a3dee555fd13f9e1845a96ff2a02dcce122dab2823758b92bd",
+      "expected_actual_sha256": "93354f4ceb6822a3dee555fd13f9e1845a96ff2a02dcce122dab2823758b92bd",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919503",
+      "company": "柏诚股份",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919503.pdf",
+      "exists": true,
+      "actual_sha256": "f13ab99c3496a3b5811a3f6ca82af1bdb163fcaf8c361df1d5028978a02a563c",
+      "expected_actual_sha256": "f13ab99c3496a3b5811a3f6ca82af1bdb163fcaf8c361df1d5028978a02a563c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919586",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919586.pdf",
+      "exists": true,
+      "actual_sha256": "ce9cb917b56e1fcccacb57b246eb70a52ddaaa534d6146cdc7806def2946a40e",
+      "expected_actual_sha256": "ce9cb917b56e1fcccacb57b246eb70a52ddaaa534d6146cdc7806def2946a40e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919642",
+      "company": "杰瑞股份",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919642.pdf",
+      "exists": true,
+      "actual_sha256": "eb1ce7e13b96c713609c0f21c399cdc6ea3d77119aa9d7010b1a47ab7ac9610c",
+      "expected_actual_sha256": "eb1ce7e13b96c713609c0f21c399cdc6ea3d77119aa9d7010b1a47ab7ac9610c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919654",
+      "company": "中国中冶",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919654.pdf",
+      "exists": true,
+      "actual_sha256": "e7737d261c69a72607c78ec1f8e1d1f7eee4651d01b885d810106acb18acb2ac",
+      "expected_actual_sha256": "e7737d261c69a72607c78ec1f8e1d1f7eee4651d01b885d810106acb18acb2ac",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919921",
+      "company": "百联股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919921.pdf",
+      "exists": true,
+      "actual_sha256": "12a63dd911cd43280c77b495f43883140bc9c8cbfa9f02374f2015d086b8ffea",
+      "expected_actual_sha256": "12a63dd911cd43280c77b495f43883140bc9c8cbfa9f02374f2015d086b8ffea",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919938",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919938.pdf",
+      "exists": true,
+      "actual_sha256": "30a218649c489e365a2894dde3ed7994a0271f7775cc09bd41244e8cf4dde64a",
+      "expected_actual_sha256": "30a218649c489e365a2894dde3ed7994a0271f7775cc09bd41244e8cf4dde64a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919971",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919971.pdf",
+      "exists": true,
+      "actual_sha256": "36d19a6bde5989edb2878bba06bc58dd582ac8e5c0115922c3efe19b1b681eac",
+      "expected_actual_sha256": "36d19a6bde5989edb2878bba06bc58dd582ac8e5c0115922c3efe19b1b681eac",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19919990",
+      "company": "东鹏饮料",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19919990.pdf",
+      "exists": true,
+      "actual_sha256": "413d9bf264cd5db93e2560abe72c8414b97c0bb730b6aec23dd259196e2f56ce",
+      "expected_actual_sha256": "413d9bf264cd5db93e2560abe72c8414b97c0bb730b6aec23dd259196e2f56ce",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920004",
+      "company": "先导智能",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920004.pdf",
+      "exists": true,
+      "actual_sha256": "75efe28dbcce8dd8c8321b972976aa400199ffdfdcb47d84ebd5dcff5aceb1a2",
+      "expected_actual_sha256": "75efe28dbcce8dd8c8321b972976aa400199ffdfdcb47d84ebd5dcff5aceb1a2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920315",
+      "company": "中国交建",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920315.pdf",
+      "exists": true,
+      "actual_sha256": "80f5e24000131f196776d2da0d19afdfda6edd4aa800c768433c7cc05227693b",
+      "expected_actual_sha256": "80f5e24000131f196776d2da0d19afdfda6edd4aa800c768433c7cc05227693b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920321",
+      "company": "豪威集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920321.pdf",
+      "exists": true,
+      "actual_sha256": "8bf91fa16c02d601acc3adfb2dbb1651dc355334c6f692cd322d8f1bf7f98c2c",
+      "expected_actual_sha256": "8bf91fa16c02d601acc3adfb2dbb1651dc355334c6f692cd322d8f1bf7f98c2c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920463",
+      "company": "华兰生物",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920463.pdf",
+      "exists": true,
+      "actual_sha256": "29345e4de18a461a6fa9d8d869e5ba0e1d62030d26e8a43fed0e478a138df511",
+      "expected_actual_sha256": "29345e4de18a461a6fa9d8d869e5ba0e1d62030d26e8a43fed0e478a138df511",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920522",
+      "company": "海信家电",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920522.pdf",
+      "exists": true,
+      "actual_sha256": "a35839fe27516e7b5dc596294fded9169772ee9733469054d12a3930b1ed9609",
+      "expected_actual_sha256": "a35839fe27516e7b5dc596294fded9169772ee9733469054d12a3930b1ed9609",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19920565",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19920565.pdf",
+      "exists": true,
+      "actual_sha256": "688bd291b27f30582a257e593573db3d5c584c76f4b9e055205c6f9186b95e0b",
+      "expected_actual_sha256": "688bd291b27f30582a257e593573db3d5c584c76f4b9e055205c6f9186b95e0b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19921097",
+      "company": "恒勃股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19921097.pdf",
+      "exists": true,
+      "actual_sha256": "dbffe4ed389f903560e8d5bea3d8a97857e1d13814cc888c913eb878ce794ceb",
+      "expected_actual_sha256": "dbffe4ed389f903560e8d5bea3d8a97857e1d13814cc888c913eb878ce794ceb",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19921120",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19921120.pdf",
+      "exists": true,
+      "actual_sha256": "002e8e991afc5bb52d58cae6efdc832c8aaea1e1e1a4204c21f47842e79f5f82",
+      "expected_actual_sha256": "002e8e991afc5bb52d58cae6efdc832c8aaea1e1e1a4204c21f47842e79f5f82",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19921172",
+      "company": "华峰测控",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19921172.pdf",
+      "exists": true,
+      "actual_sha256": "ae4912daaf631f9b37b8df4f32cbc4f028ef09a9bb8f7dba09142ceea60b8e53",
+      "expected_actual_sha256": "ae4912daaf631f9b37b8df4f32cbc4f028ef09a9bb8f7dba09142ceea60b8e53",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19921801",
+      "company": "圣湘生物",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19921801.pdf",
+      "exists": true,
+      "actual_sha256": "22f7b38e772a3bec0df291988dcc799598c4104fbbc9293bc3f4ee37d2f3bcaf",
+      "expected_actual_sha256": "22f7b38e772a3bec0df291988dcc799598c4104fbbc9293bc3f4ee37d2f3bcaf",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922627",
+      "company": "海亮股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922627.pdf",
+      "exists": true,
+      "actual_sha256": "1cbb2fcf9d90ec0b0b8c2d56ce8986dc5f08b4a619915eb6b39392245307924d",
+      "expected_actual_sha256": "1cbb2fcf9d90ec0b0b8c2d56ce8986dc5f08b4a619915eb6b39392245307924d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922662",
+      "company": "科达利",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922662.pdf",
+      "exists": true,
+      "actual_sha256": "2085ccb12cf9828848abec0667189255931c350bea28649d8d0fe6a9fb28af0c",
+      "expected_actual_sha256": "2085ccb12cf9828848abec0667189255931c350bea28649d8d0fe6a9fb28af0c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922682",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922682.pdf",
+      "exists": true,
+      "actual_sha256": "d7e1feb7ea85f8d72a22722c582a9ebde160b256b38ecdc4412ba2ec838ae4d7",
+      "expected_actual_sha256": "d7e1feb7ea85f8d72a22722c582a9ebde160b256b38ecdc4412ba2ec838ae4d7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922689",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922689.pdf",
+      "exists": true,
+      "actual_sha256": "42d8bfc06d59a989dddee5f871c2c8fc667db405c58499e970a197232a8c928e",
+      "expected_actual_sha256": "42d8bfc06d59a989dddee5f871c2c8fc667db405c58499e970a197232a8c928e",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922750",
+      "company": "蔚蓝锂芯",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922750.pdf",
+      "exists": true,
+      "actual_sha256": "520a8f75a6fa86994ea03d926d2045f384157211d4463df93dcfb104f2023bd3",
+      "expected_actual_sha256": "520a8f75a6fa86994ea03d926d2045f384157211d4463df93dcfb104f2023bd3",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922756",
+      "company": "迈瑞医疗",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922756.pdf",
+      "exists": true,
+      "actual_sha256": "1a68ee6674bb79dbea7d91e7031b3eca6506357582af001a36a46a5ca4981213",
+      "expected_actual_sha256": "1a68ee6674bb79dbea7d91e7031b3eca6506357582af001a36a46a5ca4981213",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922793",
+      "company": "西部矿业",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922793.pdf",
+      "exists": true,
+      "actual_sha256": "321175b8ce2b97325195be425d187e9a7e66bf77600f62545512e78fa53b67ee",
+      "expected_actual_sha256": "321175b8ce2b97325195be425d187e9a7e66bf77600f62545512e78fa53b67ee",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922887",
+      "company": "沧州大化",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922887.pdf",
+      "exists": true,
+      "actual_sha256": "aa1cc7449d81c9199d8f84bc184cd9e30dc9d51dbcb419ee765d0e28422665e4",
+      "expected_actual_sha256": "aa1cc7449d81c9199d8f84bc184cd9e30dc9d51dbcb419ee765d0e28422665e4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922916",
+      "company": "鼎捷数智",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922916.pdf",
+      "exists": true,
+      "actual_sha256": "cab8a24a34ca37b72b860b76c16326ef3bde575acf447760c3642efaf596bd2a",
+      "expected_actual_sha256": "cab8a24a34ca37b72b860b76c16326ef3bde575acf447760c3642efaf596bd2a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922924",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922924.pdf",
+      "exists": true,
+      "actual_sha256": "4edf9e05e5e679be0cb2754cfef0c1902f3b382585ad1b9081142a95e0014d7c",
+      "expected_actual_sha256": "4edf9e05e5e679be0cb2754cfef0c1902f3b382585ad1b9081142a95e0014d7c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922940",
+      "company": "赛力斯",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922940.pdf",
+      "exists": true,
+      "actual_sha256": "24f0ac1b4723d3727439244e2dbf8c55af10edfdcce3025efb8fdcd802c2f5a5",
+      "expected_actual_sha256": "24f0ac1b4723d3727439244e2dbf8c55af10edfdcce3025efb8fdcd802c2f5a5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922944",
+      "company": "豪威集团",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922944.pdf",
+      "exists": true,
+      "actual_sha256": "8b4073fec70707cf13c819fb79fe29a36b289d141bcf2b16afb489010b47892c",
+      "expected_actual_sha256": "8b4073fec70707cf13c819fb79fe29a36b289d141bcf2b16afb489010b47892c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922946",
+      "company": "极米科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922946.pdf",
+      "exists": true,
+      "actual_sha256": "092aa854ac0b94637979a2ca890cf90b92a521ecd5777e853093a5e70f22d9d1",
+      "expected_actual_sha256": "092aa854ac0b94637979a2ca890cf90b92a521ecd5777e853093a5e70f22d9d1",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19922972",
+      "company": "中芯国际",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19922972.pdf",
+      "exists": true,
+      "actual_sha256": "fe2b10e644fe0f9bd1a95ec9c05e8e97a74cad90cdf1281f3968558ae29912a7",
+      "expected_actual_sha256": "fe2b10e644fe0f9bd1a95ec9c05e8e97a74cad90cdf1281f3968558ae29912a7",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923096",
+      "company": "荣昌生物",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923096.pdf",
+      "exists": true,
+      "actual_sha256": "33db83874e8b3465992137ab9beb38838eba6fd2c4b8e6332800203db0343d4b",
+      "expected_actual_sha256": "33db83874e8b3465992137ab9beb38838eba6fd2c4b8e6332800203db0343d4b",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923174",
+      "company": "伊利股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923174.pdf",
+      "exists": true,
+      "actual_sha256": "cc653fbc94944830e706a690ed86e7c5501506f0a727054e14a39da14a786b94",
+      "expected_actual_sha256": "cc653fbc94944830e706a690ed86e7c5501506f0a727054e14a39da14a786b94",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923197",
+      "company": "长盈通",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923197.pdf",
+      "exists": true,
+      "actual_sha256": "652764a0ecc5de19d7a44d87a104e26342414a3978d0d8ddbb68275eb64224e4",
+      "expected_actual_sha256": "652764a0ecc5de19d7a44d87a104e26342414a3978d0d8ddbb68275eb64224e4",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923213",
+      "company": "新宙邦",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923213.pdf",
+      "exists": true,
+      "actual_sha256": "bf0aa9884ce7cdd5665ae9088481cfe857b1d31234a189b62e5f74b4afa09f11",
+      "expected_actual_sha256": "bf0aa9884ce7cdd5665ae9088481cfe857b1d31234a189b62e5f74b4afa09f11",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923220",
+      "company": "宁德时代",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923220.pdf",
+      "exists": true,
+      "actual_sha256": "f195cc75dfef038bf5305ac1a13e0cb58e590339be18fca3b5a87fc28a85ae4a",
+      "expected_actual_sha256": "f195cc75dfef038bf5305ac1a13e0cb58e590339be18fca3b5a87fc28a85ae4a",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923245",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923245.pdf",
+      "exists": true,
+      "actual_sha256": "0e01fc0784aa533d81970e7a42d956c7da253a5bad5a565847e556cd7c557332",
+      "expected_actual_sha256": "0e01fc0784aa533d81970e7a42d956c7da253a5bad5a565847e556cd7c557332",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923354",
+      "company": "沪电股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923354.pdf",
+      "exists": true,
+      "actual_sha256": "f7d73bc0f8b5f715fe9955bcb359504ad667247bc7e05ed8462940de36488dfc",
+      "expected_actual_sha256": "f7d73bc0f8b5f715fe9955bcb359504ad667247bc7e05ed8462940de36488dfc",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923369",
+      "company": "百济神州",
+      "groups": [
+        "币种或单位使用限制"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923369.pdf",
+      "exists": true,
+      "actual_sha256": "678e22779048117d8900b73641f64a1fdac37b202c49c4d0d08d65cd63e4b42f",
+      "expected_actual_sha256": "678e22779048117d8900b73641f64a1fdac37b202c49c4d0d08d65cd63e4b42f",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923376",
+      "company": "居然智家",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923376.pdf",
+      "exists": true,
+      "actual_sha256": "20075e401aec4d2519ae0d5c7f2f4797824b05d4fe3bb1dce04faad420f31890",
+      "expected_actual_sha256": "20075e401aec4d2519ae0d5c7f2f4797824b05d4fe3bb1dce04faad420f31890",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923398",
+      "company": "美凯龙",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923398.pdf",
+      "exists": true,
+      "actual_sha256": "cd26aa440cd1244c7fcc9147afd7a1ca75bf8dd8e1f23b2ce9e2c898a4fe046d",
+      "expected_actual_sha256": "cd26aa440cd1244c7fcc9147afd7a1ca75bf8dd8e1f23b2ce9e2c898a4fe046d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923454",
+      "company": "国瓷材料",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923454.pdf",
+      "exists": true,
+      "actual_sha256": "9ab751da92fb38d8f70bc3a513e7242ffa0f4203e312476566be3de1cfe23a28",
+      "expected_actual_sha256": "9ab751da92fb38d8f70bc3a513e7242ffa0f4203e312476566be3de1cfe23a28",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923680",
+      "company": "中国石油",
+      "groups": [
+        "来源取舍研究假定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923680.pdf",
+      "exists": true,
+      "actual_sha256": "ef1a29883c952754f1ff0d6488e320b00767d41af337801ab3dedb39f1adeca5",
+      "expected_actual_sha256": "ef1a29883c952754f1ff0d6488e320b00767d41af337801ab3dedb39f1adeca5",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923742",
+      "company": "蓝晓科技",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923742.pdf",
+      "exists": true,
+      "actual_sha256": "5bdb0d448917261b294385a08a5479aed4751a1419331860f689d5f3025fb266",
+      "expected_actual_sha256": "5bdb0d448917261b294385a08a5479aed4751a1419331860f689d5f3025fb266",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923846",
+      "company": "海信视像",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923846.pdf",
+      "exists": true,
+      "actual_sha256": "f69a062f26efb62bc0a8b0dce1206f138fde39e669975f31830d1043fae1bc04",
+      "expected_actual_sha256": "f69a062f26efb62bc0a8b0dce1206f138fde39e669975f31830d1043fae1bc04",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923937",
+      "company": "古井贡酒",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923937.pdf",
+      "exists": true,
+      "actual_sha256": "08c72d0d622df90019c977730ea6e14df745607caa728c7366586286e1cdc4c2",
+      "expected_actual_sha256": "08c72d0d622df90019c977730ea6e14df745607caa728c7366586286e1cdc4c2",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923940",
+      "company": "五粮液",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923940.pdf",
+      "exists": true,
+      "actual_sha256": "ca769072575c775ff3e1643e8f1b5f7bff911a05091b8867ba07891bf8e96eea",
+      "expected_actual_sha256": "ca769072575c775ff3e1643e8f1b5f7bff911a05091b8867ba07891bf8e96eea",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19923996",
+      "company": "李子园",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19923996.pdf",
+      "exists": true,
+      "actual_sha256": "5b6c6c3f4b8b97cea149edc0a6f4df78438a9ab34632eeff8f7b4eece73ccd7c",
+      "expected_actual_sha256": "5b6c6c3f4b8b97cea149edc0a6f4df78438a9ab34632eeff8f7b4eece73ccd7c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924020",
+      "company": "九阳股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924020.pdf",
+      "exists": true,
+      "actual_sha256": "1486b20c90f0d4edf49b4c3cdc68ef1df370e6f9691ed02b55b354474fa9eba6",
+      "expected_actual_sha256": "1486b20c90f0d4edf49b4c3cdc68ef1df370e6f9691ed02b55b354474fa9eba6",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924062",
+      "company": "恒瑞医药",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924062.pdf",
+      "exists": true,
+      "actual_sha256": "707306b7413c1ffa3fbaeb5f5c0ea15e3587ce291e38c61e653903e7462b863d",
+      "expected_actual_sha256": "707306b7413c1ffa3fbaeb5f5c0ea15e3587ce291e38c61e653903e7462b863d",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924071",
+      "company": "海尔智家",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924071.pdf",
+      "exists": true,
+      "actual_sha256": "73b399df8f3e03d61649def5a3aff4cc7a5a57dd460ab20b2659bd68cb84c557",
+      "expected_actual_sha256": "73b399df8f3e03d61649def5a3aff4cc7a5a57dd460ab20b2659bd68cb84c557",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924112",
+      "company": "泽璟制药",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924112.pdf",
+      "exists": true,
+      "actual_sha256": "826cd2e2b56a7caa1e0efd37f46352bd915df196815e979857176e9cb09cc3b0",
+      "expected_actual_sha256": "826cd2e2b56a7caa1e0efd37f46352bd915df196815e979857176e9cb09cc3b0",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924142",
+      "company": "豪迈科技",
+      "groups": [
+        "归母研究推定"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924142.pdf",
+      "exists": true,
+      "actual_sha256": "df31fdfa7625c99d09dd91497eaab8cee27c0e365425e02b90ee87ae9dd4995c",
+      "expected_actual_sha256": "df31fdfa7625c99d09dd91497eaab8cee27c0e365425e02b90ee87ae9dd4995c",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924249",
+      "company": "沃森生物",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924249.pdf",
+      "exists": true,
+      "actual_sha256": "268482b75362ee9ef6c983a5fd86839689e5e65a9e3e3e71ae8820dc66eb2047",
+      "expected_actual_sha256": "268482b75362ee9ef6c983a5fd86839689e5e65a9e3e3e71ae8820dc66eb2047",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924321",
+      "company": "新宝股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924321.pdf",
+      "exists": true,
+      "actual_sha256": "6a66282f30f73c447a394a1b7a008cc0b4c5203aaee15aa42a1c4c6e91831540",
+      "expected_actual_sha256": "6a66282f30f73c447a394a1b7a008cc0b4c5203aaee15aa42a1c4c6e91831540",
+      "sha_matches": true
+    },
+    {
+      "report_id": "19924332",
+      "company": "百润股份",
+      "groups": [
+        "归属未闭合"
+      ],
+      "pdf": "/Users/shengenli/Documents/ChatGPT/策略/outputs/profit_original_census_20261201/全部原件/19924332.pdf",
+      "exists": true,
+      "actual_sha256": "0ca070504dd5afe72683e0e37d5381b66cff4789a7c77d73d8e4c0bf60b28ee8",
+      "expected_actual_sha256": "0ca070504dd5afe72683e0e37d5381b66cff4789a7c77d73d8e4c0bf60b28ee8",
+      "sha_matches": true
+    }
+  ],
+  "main_ids": [
+    "23",
+    "39",
+    "117",
+    "205",
+    "229",
+    "285",
+    "461",
+    "467",
+    "471",
+    "506",
+    "535",
+    "689",
+    "730",
+    "750",
+    "780",
+    "821",
+    "841",
+    "911",
+    "916",
+    "949",
+    "989",
+    "1041",
+    "1080",
+    "1088",
+    "1096",
+    "1107",
+    "1131",
+    "1194",
+    "1219",
+    "1252",
+    "1306",
+    "1378",
+    "1394",
+    "1437",
+    "1441",
+    "1471",
+    "1475",
+    "1509",
+    "1511",
+    "1532",
+    "1533",
+    "1633",
+    "1644",
+    "1656",
+    "1688",
+    "1699",
+    "1739",
+    "1750",
+    "1759",
+    "1806",
+    "1861",
+    "1868",
+    "1880",
+    "1909",
+    "1921",
+    "1928",
+    "1961",
+    "2028",
+    "2101",
+    "2190",
+    "2198",
+    "2203",
+    "2287",
+    "2327",
+    "2405",
+    "2499",
+    "2510",
+    "2515",
+    "2553",
+    "96138",
+    "185532",
+    "201168",
+    "231502",
+    "234697",
+    "427620",
+    "617085",
+    "628428",
+    "679641",
+    "1376444",
+    "1409037",
+    "1658827",
+    "1702193",
+    "1956330",
+    "2105588",
+    "2158992",
+    "2473398",
+    "2489148",
+    "2510809",
+    "2521638",
+    "2524592",
+    "2524593",
+    "2565931",
+    "2804979",
+    "2825784",
+    "2880911",
+    "3039543",
+    "3356254",
+    "3460712",
+    "4083831",
+    "4112241",
+    "4120534",
+    "4176212",
+    "4216480",
+    "4468761",
+    "4550547",
+    "4550549",
+    "4550556",
+    "4550609",
+    "4572008",
+    "4572067",
+    "4572076",
+    "4573331",
+    "4573340",
+    "4574621",
+    "4574623",
+    "4574626",
+    "4575841",
+    "4575847",
+    "4575849",
+    "4575868",
+    "4575904",
+    "4575925",
+    "4575935",
+    "4575968",
+    "4577167",
+    "4577169",
+    "4577312",
+    "4579820",
+    "4581049",
+    "4581144",
+    "4583659",
+    "4584883",
+    "4585005",
+    "4586206",
+    "4586230",
+    "4586288",
+    "4590070",
+    "4590075",
+    "4590089",
+    "4590135",
+    "4590184",
+    "4590204",
+    "4591392",
+    "4591444",
+    "4591456",
+    "4591534",
+    "4592724",
+    "4592729",
+    "4592733",
+    "4594142",
+    "4594173",
+    "4594175",
+    "4595452",
+    "4595465",
+    "4597924",
+    "4597925",
+    "4597989",
+    "4598008",
+    "4598057",
+    "4599279",
+    "4599321",
+    "4599339",
+    "4599366",
+    "4599379",
+    "4600581",
+    "4600585",
+    "4600639",
+    "4600695",
+    "4969058",
+    "5008250",
+    "5150385",
+    "5511538",
+    "5515376",
+    "5515390",
+    "6040038",
+    "6040046",
+    "6040061",
+    "6040118",
+    "6272444",
+    "8238064",
+    "8379362",
+    "9409162",
+    "9435988",
+    "9456496",
+    "9494354",
+    "9925734",
+    "11063012",
+    "12326847",
+    "12982668",
+    "13042091",
+    "13524315",
+    "15228500",
+    "15551193",
+    "15730224",
+    "15732435",
+    "16272731",
+    "16272745",
+    "16272796",
+    "16272797",
+    "16272802",
+    "16272805",
+    "16272843",
+    "16272974",
+    "16273020",
+    "16273039",
+    "16273057",
+    "16273065",
+    "16273071",
+    "16273102",
+    "16273119",
+    "16273136",
+    "16273150",
+    "16273182",
+    "16273203",
+    "16273225",
+    "16273294",
+    "16273329",
+    "16273334",
+    "16273340",
+    "16273405",
+    "16273442",
+    "16273445",
+    "16273472",
+    "16273502",
+    "16273514",
+    "16273627",
+    "16273628",
+    "16273782",
+    "16273874",
+    "16551752",
+    "16866565",
+    "17210952",
+    "17557863",
+    "17715336",
+    "18150916",
+    "18219810",
+    "18219812",
+    "18862127",
+    "19807653",
+    "19861913",
+    "19861920",
+    "19861927",
+    "19861945",
+    "19867046",
+    "19869669",
+    "19917071",
+    "19917154",
+    "19917168",
+    "19917183",
+    "19917191",
+    "19917277",
+    "19917292",
+    "19917310",
+    "19917376",
+    "19917385",
+    "19917451",
+    "19917512",
+    "19917562",
+    "19917635",
+    "19917979",
+    "19918029",
+    "19918076",
+    "19918084",
+    "19918092",
+    "19918479",
+    "19918566",
+    "19918576",
+    "19918642",
+    "19918743",
+    "19918807",
+    "19918988",
+    "19919016",
+    "19919019",
+    "19919023",
+    "19919032",
+    "19919503",
+    "19919642",
+    "19919654",
+    "19919921",
+    "19919990",
+    "19920004",
+    "19920315",
+    "19920321",
+    "19920463",
+    "19920522",
+    "19921097",
+    "19921172",
+    "19921801",
+    "19922627",
+    "19922662",
+    "19922750",
+    "19922756",
+    "19922793",
+    "19922887",
+    "19922916",
+    "19922940",
+    "19922944",
+    "19922946",
+    "19923096",
+    "19923174",
+    "19923197",
+    "19923213",
+    "19923220",
+    "19923354",
+    "19923376",
+    "19923398",
+    "19923454",
+    "19923680",
+    "19923742",
+    "19923846",
+    "19923937",
+    "19923940",
+    "19923996",
+    "19924020",
+    "19924062",
+    "19924071",
+    "19924112",
+    "19924142",
+    "19924249",
+    "19924321",
+    "19924332"
+  ],
+  "extra_ids": [
+    "168",
+    "455",
+    "1144",
+    "1387",
+    "1418",
+    "2009",
+    "687630",
+    "808398",
+    "1022893",
+    "2442880",
+    "3778883",
+    "3778978",
+    "4575980",
+    "4594199",
+    "4598058",
+    "6976455",
+    "13099594",
+    "16272955",
+    "16273852",
+    "17572626",
+    "19787950",
+    "19918233",
+    "19918392",
+    "19918810",
+    "19918969",
+    "19919265",
+    "19919441",
+    "19919446",
+    "19919586",
+    "19919938",
+    "19919971",
+    "19920565",
+    "19921120",
+    "19922682",
+    "19922689",
+    "19922924",
+    "19922972",
+    "19923245",
+    "19923369"
+  ],
+  "groups": {
+    "归属未闭合": [
+      "117",
+      "467",
+      "471",
+      "535",
+      "1096",
+      "1219",
+      "1252",
+      "1378",
+      "1394",
+      "1437",
+      "1509",
+      "1511",
+      "1532",
+      "1533",
+      "1644",
+      "1688",
+      "1880",
+      "1909",
+      "1921",
+      "2028",
+      "2101",
+      "2327",
+      "2405",
+      "2510",
+      "2553",
+      "96138",
+      "185532",
+      "201168",
+      "234697",
+      "2105588",
+      "2510809",
+      "2521638",
+      "2524592",
+      "2524593",
+      "2565931",
+      "2880911",
+      "3356254",
+      "4083831",
+      "4112241",
+      "4120534",
+      "4176212",
+      "4216480",
+      "4550547",
+      "4550556",
+      "4575904",
+      "4577167",
+      "4577169",
+      "4577312",
+      "4579820",
+      "4581049",
+      "4583659",
+      "4585005",
+      "4586230",
+      "4586288",
+      "4590070",
+      "4590075",
+      "4590089",
+      "4590204",
+      "4592724",
+      "4592729",
+      "4595452",
+      "4595465",
+      "4597924",
+      "4597925",
+      "4597989",
+      "4599339",
+      "4599379",
+      "4600581",
+      "4600585",
+      "4600695",
+      "5511538",
+      "5515390",
+      "6040038",
+      "6040046",
+      "8238064",
+      "9456496",
+      "9494354",
+      "9925734",
+      "12326847",
+      "13042091",
+      "15228500",
+      "15551193",
+      "15730224",
+      "15732435",
+      "16272731",
+      "16272796",
+      "16272797",
+      "16272802",
+      "16272805",
+      "16272843",
+      "16272974",
+      "16273065",
+      "16273119",
+      "16273182",
+      "16273329",
+      "16273442",
+      "16273514",
+      "16273627",
+      "16273628",
+      "16273874",
+      "17715336",
+      "18862127",
+      "19807653",
+      "19861913",
+      "19861920",
+      "19861945",
+      "19917071",
+      "19917183",
+      "19917191",
+      "19917292",
+      "19918076",
+      "19918807",
+      "19919016",
+      "19919654",
+      "19919921",
+      "19920315",
+      "19920321",
+      "19920463",
+      "19921097",
+      "19921172",
+      "19922627",
+      "19922662",
+      "19922750",
+      "19922756",
+      "19922887",
+      "19922940",
+      "19922944",
+      "19922946",
+      "19923174",
+      "19923213",
+      "19923354",
+      "19923742",
+      "19923846",
+      "19923937",
+      "19923940",
+      "19923996",
+      "19924020",
+      "19924062",
+      "19924071",
+      "19924112",
+      "19924249",
+      "19924321",
+      "19924332"
+    ],
+    "原文硬冲突": [
+      "780",
+      "1956330",
+      "5515376"
+    ],
+    "归母研究推定": [
+      "205",
+      "229",
+      "285",
+      "506",
+      "750",
+      "821",
+      "841",
+      "916",
+      "989",
+      "1041",
+      "1080",
+      "1088",
+      "1107",
+      "1194",
+      "1306",
+      "1441",
+      "1471",
+      "1475",
+      "1633",
+      "1656",
+      "1699",
+      "1739",
+      "1750",
+      "1759",
+      "1806",
+      "1861",
+      "1868",
+      "1928",
+      "1961",
+      "2190",
+      "2198",
+      "2203",
+      "2287",
+      "2499",
+      "2515",
+      "427620",
+      "617085",
+      "628428",
+      "1409037",
+      "1702193",
+      "2158992",
+      "2473398",
+      "2804979",
+      "2825784",
+      "3039543",
+      "3460712",
+      "4468761",
+      "4550549",
+      "4550609",
+      "4572008",
+      "4573331",
+      "4574621",
+      "4574623",
+      "4574626",
+      "4575841",
+      "4575847",
+      "4575849",
+      "4575868",
+      "4575925",
+      "4575935",
+      "4575968",
+      "4581144",
+      "4584883",
+      "4590135",
+      "4590184",
+      "4591444",
+      "4591456",
+      "4591534",
+      "4598008",
+      "4599279",
+      "4599321",
+      "4599366",
+      "4600639",
+      "4969058",
+      "5150385",
+      "6040061",
+      "6272444",
+      "8379362",
+      "9409162",
+      "9435988",
+      "12982668",
+      "16272745",
+      "16273039",
+      "16273057",
+      "16273071",
+      "16273102",
+      "16273225",
+      "16273294",
+      "16273340",
+      "16273445",
+      "16273472",
+      "17210952",
+      "17557863",
+      "18150916",
+      "18219810",
+      "18219812",
+      "19867046",
+      "19917154",
+      "19917277",
+      "19917310",
+      "19917385",
+      "19917512",
+      "19917635",
+      "19918084",
+      "19918092",
+      "19918479",
+      "19918566",
+      "19918576",
+      "19918642",
+      "19918988",
+      "19919019",
+      "19919023",
+      "19919032",
+      "19920004",
+      "19920522",
+      "19922793",
+      "19922916",
+      "19923096",
+      "19923197",
+      "19923220",
+      "19923376",
+      "19923398",
+      "19923454",
+      "19924142"
+    ],
+    "来源取舍研究假定": [
+      "39",
+      "461",
+      "689",
+      "911",
+      "949",
+      "1131",
+      "231502",
+      "679641",
+      "1376444",
+      "1658827",
+      "4572067",
+      "4572076",
+      "4586206",
+      "4591392",
+      "4594142",
+      "4594173",
+      "4594175",
+      "4598057",
+      "5008250",
+      "6040118",
+      "11063012",
+      "13524315",
+      "16273020",
+      "16273136",
+      "16273150",
+      "16273203",
+      "16273334",
+      "16273405",
+      "16273502",
+      "16866565",
+      "19861927",
+      "19869669",
+      "19917376",
+      "19917562",
+      "19917979",
+      "19918743",
+      "19919503",
+      "19919642",
+      "19919990",
+      "19921801",
+      "19923680"
+    ],
+    "单位研究推定": [
+      "23",
+      "730",
+      "2489148",
+      "4573340",
+      "4592733",
+      "16273782",
+      "16551752",
+      "19917168",
+      "19917451",
+      "19918029"
+    ],
+    "币种或单位使用限制": [
+      "168",
+      "455",
+      "1144",
+      "1387",
+      "1418",
+      "2009",
+      "687630",
+      "808398",
+      "1022893",
+      "2442880",
+      "3778883",
+      "3778978",
+      "4575980",
+      "4594199",
+      "4598058",
+      "6976455",
+      "13099594",
+      "16272955",
+      "16273852",
+      "19787950",
+      "19918233",
+      "19918392",
+      "19918810",
+      "19918969",
+      "19919265",
+      "19919441",
+      "19919446",
+      "19919586",
+      "19919938",
+      "19919971",
+      "19920565",
+      "19921120",
+      "19922682",
+      "19922689",
+      "19922924",
+      "19922972",
+      "19923245",
+      "19923369"
+    ],
+    "缺必要标识": [
+      "17572626"
+    ]
+  }
+}
